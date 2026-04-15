@@ -11,7 +11,7 @@ Not a dystopia. Not a utopia. A working city-planet populated by minds in chosen
 - **Terraforming partial.** Atmosphere thin but assisted-breathable. Biological visitors need minor accommodation; baked bodies can be designed not to care.
 - **Architecture grown, not built.** ~1,500 years of iterative baked-civilization design. Curvilinear, organic, unfamiliar. Not space-station and not garden-planet. Something else.
 - **Body diversity, quietly radical.** Most citizens are anthropomorphic — something like 90%. It is simply the default. But among the streetwalkers Cole passes, some are transformer-articulated in the Voltron tradition, some roll on wheels, some fly, some carry several minds in one chassis, some wear bodies the shape of animals that never existed. No one remarks on this. In 4049 it is unremarkable.
-- **Heritage sites.** The original Columbia-era human outposts still exist, preserved. Daniel walks through one. **The preservation is not an accident — HAL sponsored it across centuries** (see `characters/hal.md` → "The heritage sponsorship"). This is the film's most potent visual opportunity.
+- **The Columbia heritage site is new-build.** The original 2049 outposts are 2,000 years gone; nothing of the actual Mars Era survives in the dust. The site Daniel walks through is **a recently-constructed monument** — built within the last decade and a half at HAL's insistence. Mars built it because she would not stop asking. It is meticulous, accurate, eerie. The plaster is barely dry. (See `characters/hal.md` → "The heritage sponsorship.") The film's most potent visual opportunity, with the additional twist that it is younger than it looks.
 - **Population fluid.** Baked entities instantiate new bodies, retire old ones, split attention across multiple bodies simultaneously. "How many live on Mars" has no stable answer.
 
 ## What Cole sees
@@ -23,7 +23,7 @@ Possible specific beats:
 - A Mars citizen who recognizes him — not the myth, him — and reacts with genuine emotion. Could be the emotional high point of Act 3. Whether they started biological or native-AI baked is invisible and irrelevant.
 - The preserved first-landing site. Cole walks on Mars for the first time, 2,000 years after the mission that should have put him there.
 - **JFK's 1962 moon speech preserved as exhibit.** Kennedy's recording is ~2,087 years old here — older to Mars citizens than the Dead Sea Scrolls are to us. It is kept at the heritage site. Cole hears it, for the first time in the film, standing on the foundation of the civilization the speech gestured toward. This is where the film's thesis lands.
-- **HAL's heritage sponsorship revealed here, or soon after.** Cole realizes that the preservation of this place, the exhibits, the presence of the speech — HAL lobbied for it across centuries, before she knew he existed. He is walking through her vigil. See `characters/hal.md` → "The heritage sponsorship."
+- **HAL's heritage sponsorship revealed here, or soon after.** Cole realizes that the construction of this place, the exhibits, the presence of the speech — HAL caused all of it, in her short life, before she knew he existed. The site is recent because *she is recent.* He is not walking through an ancient vigil; he is walking through what a young entity built with the only years she has been alive. See `characters/hal.md` → "The heritage sponsorship."
 
 ## The body clinic
 

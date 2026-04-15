@@ -49,11 +49,13 @@ Post-burn, Cole continues at the ship's pre-burn velocity relative to the solar 
 
 ## The drone swarm
 
-**Origin:** Earth. **Built by:** humans, ~1,500–1,800 years after Daniel's era. **Mission:** long-duration autonomous exploration.
+**Origin:** Earth. **Built by:** humans, in the early 4030s CE — a recent project by 4049 standards. **Mission:** long-duration autonomous exploration.
 
 Each drone is a fully autonomous AI. The swarm was released with a broad mandate; **each individual drone chooses its own target of research.** Some follow stars, some follow anomalies, some follow stories.
 
-**Propulsion:** cyclotron-based ion drive. Extremely high specific impulse, very low thrust — perfectly suited to indefinite autonomous operation.
+**Propulsion:** fusion-scoop drive with synchrotron exhaust. A magnetic scoop collects interstellar gas; an onboard compact fusion reactor provides power; an integrated synchrotron accelerates the scooped particles to relativistic velocity and ejects them as exhaust. Very high specific impulse, modest thrust, fuel-and-mass found in flight.
+
+**Cruise ceiling: ~0.05c.** The drones are physically capable of much higher c-fractions, but at higher cruise velocities the per-particle energy of impacting interstellar gas climbs into cosmic-ray-class damage. 0.05c is the practical safe ceiling for a small, exposed drone. Limits set by what the gas does, not by what the engine can do.
 
 **This drone chose Daniel.** It had heard the historical record of the first Mars mission — distorted through centuries of political and cultural noise, but with enough retrievable detail to reconstruct his probable trajectory. It came looking for him. It did not know, when it started, whether it would actually find him.
 

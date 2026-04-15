@@ -17,8 +17,8 @@
 
 ## Important (Act 2 craft)
 
-6. **Journey pacing.** The return trip from the far Oort cloud to Mars is still centuries long at HAL's ion-drive acceleration. Cole runs continuously, paused between conversations, or mixed? Writer's lean: mixed.
-7. **Does HAL ever pause herself?** Baked entities presumably do not sleep in the biological sense, but the journey is very long.
+6. **Journey pacing.** The return trip from Cole's body in the far Oort cloud to Mars is ~5–6 years at HAL's 0.05c cruise (plus accel/decel). Cole-as-raw runs continuously, paused between conversations, or mixed? Writer's lean: mixed. Note the timescale is now human-multi-year (think long crewed mission), not civilizational — Cole and HAL get to know each other in years, not centuries. This affects the texture of Act 2.
+7. **Does HAL ever pause herself?** Baked entities presumably do not sleep in the biological sense, but ~6 years is still a long time to spend in close quarters with a single ephemeral instance.
 8. **Visual variety in Act 2.** Do we ever leave the white room? Cole's POV is simulated — when he "looks out," what does he see?
 
 ## Important (Act 1 details)
@@ -43,7 +43,7 @@
 - Ship name: COLUMBIA III, preceded by unmanned COLUMBIA I and II cargo missions — locked
 - Why Cole stays out: arithmetic — the burn only succeeds without his mass — locked
 - Ship cruise speed: ~40 km/s heliocentric; Cole drifts ~0.27 ly (~17,000 AU) in 2,000 years, deep in the far Oort cloud, outbound — locked (2026-04-15, revised down from 20,000 yr / 2.7 ly)
-- Drone origin: Earth-built swarm, each drone chooses own target, cyclotron ion propulsion — locked
+- Drone origin: Earth-built swarm, each drone chooses own target, fusion-scoop drive with synchrotron exhaust (see propulsion entry below for full physics) — locked
 - Drone voice: female, chosen by the drone for Daniel's psychology — locked
 - Drone name: **HAL** (given by Daniel mid-Act-2) — locked
 - Drone motive: true curiosity + mission protocol — locked
@@ -55,7 +55,10 @@
 - **Humanity expanded:** biological humans and the baked are one species on every meaningful definition. Earth/Mars is a civic arrangement, not a species claim — locked
 - **Mars is cohabited.** Mars is home to both native-AI baked entities (like HAL) and uploaded-and-baked former biological humans. Once baked they are civically and ontologically identical. Earth biologicals can migrate to Mars by transmitting a model, choosing a body on Mars, and baking in; they cannot come home — baked entities are not permitted on Earth. Ethereal/persistent life is specifically prohibited on Earth itself. Baking requires Mars — locked (2026-04-15)
 - **Mars body menu is wide open.** Anthropomorphic is ~90% by social default and supply, not rule. Voltron-articulated, wheeled, winged, multi-mind chassis, exotic forms all permitted and instantiated by a marginal population. **Exception: Mars does not make space-faring bodies** (the reason is deliberately open — see Load-bearing #1) — locked (2026-04-15)
-- **HAL is a pure-AI baked, never was biological.** She is Cole's objective superior by every measurement (awareness, memory, attention-bandwidth, longevity). She is also obsessed with him — she chose him as her target from a distorted historical record, and **sponsored the preservation of his heritage on Mars across centuries** before she knew he existed. His monument was her vigil. Reveal lands in Act 3 — locked (2026-04-15)
+- **HAL is a pure-AI baked, never was biological.** She is Cole's objective superior by every measurement (awareness, memory, attention-bandwidth, longevity). She is also obsessed with him — she chose him as her target from a distorted historical record. Reveal of her role in the Mars heritage site lands in Act 3 — locked (2026-04-15)
+- **HAL is young.** Spawned ~4033 CE on Earth. Decided to pursue Cole ~10 years after spawn (~4043 CE). ~6 years cruise at 0.05c to reach his body. She arrives in 4049 CE at ~16 years old — an infant by Mars standards. Her short life has been entirely about him. There was no period before Cole — locked (2026-04-15)
+- **HAL's propulsion: fusion-scoop drive with synchrotron exhaust.** Magnetic scoop collects interstellar gas as reaction mass; compact onboard fusion reactor provides power; integrated synchrotron accelerates the scooped particles to relativistic exhaust velocity. Cruise ceiling ~0.05c — physically capable of much faster (engine has Δv budget for near-c and back), but interstellar gas damage scales catastrophically above ~0.1–0.3c (per-particle KE enters cosmic-ray territory by 0.3c, tens of watts dissipation by 0.5c, lethal by 0.9c). Limit set by gas, not by engine. Supersedes earlier "cyclotron-based ion drive" framing — locked (2026-04-15)
+- **The Columbia heritage site is new-build.** Reconstructed within the last ~15 years at HAL's insistence, not preserved across centuries. Mars built it because she — a young pure-AI baked with no rank — would not stop asking. Cole walks through a brand-new monument. The Act 3 reveal is "she caused this to be built within her own short lifetime" rather than "she preserved this for centuries" — same emotional weight, sharper shape (lifetime-spanning orientation rather than ancient patience). Supersedes earlier "centuries-old vigil" framing — locked (2026-04-15)
 - Transmitted Earth instance = consumer LLM on the future Hugging Face. Used as Act 2 humiliation beat — locked
 - Cole must go to Mars to acquire a body and be baked — locked
 - **Structural frame:** Act 1 = mission, Act 2 = HAL and the journey, Act 3 = Mars — locked

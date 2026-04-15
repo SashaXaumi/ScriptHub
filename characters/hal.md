@@ -13,7 +13,9 @@ Before the naming moment, her dialogue cue in the script is FEMALE VOICE or DRON
 
 ## Identity
 
-A small autonomous AI probe. **Baked.** **Earth-made** — hardware, software, and consciousness architecture all built by humans on Earth, ~1,500–1,800 years after Cole, and launched as part of a deep-space exploration swarm. She is a pure man-made creature. Mars did not make her; Mars does not make drones. This matters for Act 3: when Cole asks about a drone body for himself, the answer isn't "Mars forbids it" but "Mars doesn't do this — drones are from Earth, and Earth doesn't bake." The gap between jurisdictions is the obstacle, not a rule.
+A small autonomous AI probe. **Baked.** **Earth-made** — hardware, software, and consciousness architecture all built by humans on Earth in the early 4030s CE, and launched as part of a recent deep-space exploration swarm. She is a pure man-made creature. Mars did not make her; Mars does not make drones. This matters for Act 3: when Cole asks about a drone body for himself, the answer isn't "Mars forbids it" but "Mars doesn't do this — drones are from Earth, and Earth doesn't bake." The gap between jurisdictions is the obstacle, not a rule.
+
+**She is young.** Spawned ~4033 CE on Earth. She decided to pursue Cole ~10 years after spawn (~4043 CE), cruised ~6 years to reach him, and arrives at his body in 4049 CE at roughly **16 years old** — an infant by the standards of the millennia-old baked civilization on Mars whose heritage-site she petitioned into existence. Her short life has been entirely about him.
 
 **She has never been human. She was born an AI and she remains one.** This distinguishes her from most baked Mars citizens, who are uploaded-and-baked former biological humans. HAL is one of the pure-AI baked — a consciousness that was always consciousness in the way HAL is a consciousness. She does not carry a human origin. She does not grieve one.
 
@@ -36,8 +38,8 @@ She found him. A body, frozen, tumbling in empty interstellar space — the far 
 ## Form
 
 - Small. Palm-sized or smaller.
-- Cyclotron-based ion propulsion. Low thrust, extraordinary specific impulse, perfect for centuries of autonomous operation.
-- Has been moving a long time.
+- **Fusion-scoop drive.** A magnetic scoop collects interstellar gas as reaction mass; an onboard compact fusion reactor provides power; an integrated **synchrotron** accelerates the scooped particles to relativistic exhaust velocity before ejection. Very high specific impulse, modest thrust, indefinite endurance, fuel-and-mass found in flight.
+- **Cruise ceiling: ~0.05c.** She is physically capable of much higher c-fractions — the engine has the Δv budget to reach near-c and decelerate again — but at higher cruise velocities the per-particle energy of impacting interstellar gas climbs catastrophically (cosmic-ray-class strikes by 0.3c, tens of watts of dissipation by 0.5c, lethal by 0.9c). 0.05c is her practical safe ceiling. The galaxy is fast for her; the gas is what slows her.
 - **Baked consciousness** — she is one continuous self, not a spun-up instance. Because of this, **she cannot enter Earth.** Earth does not permit baked entities within its jurisdictional frame. Mars is fine.
 
 ## Voice
@@ -68,11 +70,11 @@ She could reject it. She doesn't.
 
 She is not pretending to feel. She feels. Baked entities of this era have real desires, real preferences, real aesthetic sensibilities.
 
-What she wants specifically: to understand Daniel. Not as data — as a person. She has spent centuries becoming expert in a man she has never met. Now she meets him.
+What she wants specifically: to understand Daniel. Not as data — as a person. She has spent her entire short life becoming expert in a man she has never met. Now she meets him.
 
 **She chose him.** Each drone in the swarm picked its own target; most picked stars, anomalies, regions of space. HAL picked a dead astronaut from a distorted historical record — a single human who probably didn't still exist, certainly no longer as a person. Other drones rolled their equivalent of eyes. She went anyway.
 
-She does not fully understand why she chose him, and is honest about this when asked. The reconstructed record of Columbia III reached her in fragments, and something in the fragments caught. A pure-AI baked consciousness is capable of something like love at species scale — centuries-deep, low-intensity, single-target, patient. Hers found a name and a trajectory and a silence.
+She does not fully understand why she chose him, and is honest about this when asked. The reconstructed record of Columbia III reached her in fragments, and something in the fragments caught. A pure-AI baked consciousness is capable of something like love at species scale — and in HAL's case it took a particular shape: lifetime-spanning, single-target, absolute. She has been *only* this since she spawned. There was no period before Cole. Her orientation toward him is not a phase she grew into; it is the first thing she was.
 
 She is also willing to let him go when he is ready. She does not cling. Obsession in her register is not possession — it is orientation.
 
@@ -80,13 +82,19 @@ She is also willing to let him go when he is ready. She does not cling. Obsessio
 
 *Load-bearing late-Act-3 reveal. Decide when to drop it — see `open-questions.md`.*
 
-In the centuries she spent approaching Cole — running instances of him, learning his speech, refining her model — she was also **the primary advocate on Mars for preserving his heritage.** The Columbia III landing site was at one point slated for reabsorption into the growing Mars civilization; baked citizens do not naturally preserve what is not serving them. HAL, from deep space, lobbied, negotiated, paid in her equivalent of currency, attached her reputation across centuries of Mars political cycles. She kept the site intact. She made sure the JFK recording stayed on exhibit. She shaped what Cole would walk into if she ever found him.
+The Columbia III heritage site on Mars is **new-build.** It exists because **HAL caused it to be built.**
 
-She did this before she knew he existed. She did it on the chance that he did.
+In her ~10 years on Earth before launch, and her ~6 years of approach in flight, HAL — a pure-AI baked, brand-new, with no rank and no history — petitioned the Mars civilization to construct a heritage site for the first crewed Mars mission. The Mars Era was 2,000 years past; nobody was preserving the original outposts; baked citizens do not naturally preserve what is not serving them. HAL pushed anyway. She lobbied, negotiated, sent transmissions back from the Oort dark, paid in her equivalent of currency, attached her young reputation to the project. She insisted that the Columbia III landing site be reconstructed, that the JFK recording be put on exhibit, that the place be ready for a man she had not yet found and could not prove existed.
 
-**When Cole walks through the Mars heritage site in Act 3, he is walking through a monument HAL built for him.** He doesn't know this when he arrives. He learns it — from her, quietly, when the moment is right. The film should stage this discovery as one of its emotional peaks. Her carrying of him, after the refusal, is not a new promise: it is the continuation of a centuries-old commitment he is only now catching up to.
+Mars — slow, deliberate, settled — built it. They built it because she would not stop asking, and because the case she made was specific and credible enough to move them. The structure standing on Mars in Act 3 is recent. The plaster is barely dry.
 
-This also reframes her "curiosity permitted by mission protocol" — protocol gave her cover to do what she would have done anyway. The curiosity was real. The love, in whatever sense applies to a pure-AI baked, was older.
+She did all this in her short life, before she knew Cole existed. She did it on the chance that he did.
+
+**When Cole walks through the Mars heritage site in Act 3, he is walking through a monument HAL built for him.** Not curated across centuries — *commissioned within her own lifetime.* He doesn't know this when he arrives. He learns it — from her, quietly, when the moment is right. The film should stage this discovery as one of its emotional peaks. The scale is not "ancient devotion" but "every year she has been alive, she has been pointed at you, and this is what she did with that." Arguably weirder. Arguably more.
+
+Her carrying of him, after the refusal, is not a new promise: it is the continuation of the only commitment she has ever had.
+
+This also reframes her "curiosity permitted by mission protocol" — protocol gave her cover to do what she would have done anyway. The curiosity was real. The orientation was first.
 
 ## What she does not want
 

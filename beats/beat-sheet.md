@@ -38,17 +38,17 @@
 | 18 | Mars as the alternative | 64–68 | Mars = sovereign territory of the baked. To be a person he must go there, get a body, be baked. |
 | 19 | The decision | 68–70 | He chooses Mars. |
 | 20 | Naming HAL | 70–72 | Small beat, big moment. |
-| 21 | The journey | 72–80 | Montage + intimate scenes. Centuries of travel. Pacing TBD (continuous / paused / mixed). |
+| 21 | The journey | 72–80 | Montage + intimate scenes. ~5–6 years of travel at HAL's 0.05c cruise. Long enough to know each other deeply, short enough that Cole is still recognizably the man who left Mars. Pacing TBD (continuous / paused / mixed). |
 
 ## Act 3 — Mars (pages 80–110)
 
 | # | Beat | Page | Notes |
 |---|---|---|---|
 | 22 | Arrival | 80–84 | Mars. Strange, beautiful, alien. Civilization of the baked. |
-| 23 | The heritage site | 84–90 | Preserved first-landing site. The world his death made possible. Tutankhamun in his own tomb. JFK's 1962 speech preserved here as ~2,087-year-old exhibit — Cole hears it for the first time in the film. Thesis lands as recognition, not setup. **Late in the beat or the next, HAL tells him she is the one who kept this place alive — she sponsored its preservation for centuries before she knew he existed.** His monument is her vigil. Quiet emotional peak. |
+| 23 | The heritage site | 84–90 | Recently-built Columbia heritage site. The world his death made possible — reconstructed, accurate, eerie, the plaster barely dry. Tutankhamun in a tomb someone built last week. JFK's 1962 speech preserved here as ~2,087-year-old exhibit — Cole hears it for the first time in the film. Thesis lands as recognition, not setup. **Late in the beat or the next, HAL tells him she is the one who caused this place to be built — she petitioned Mars across her entire ~16-year life, before she knew he existed.** Quiet emotional peak. |
 | 24 | The body clinic (the menu) | 90–96 | He is welcomed as a founder. The process is slow, regulated, honored. Menu is wide: almost-him, strangers, transformers, wheels, wings, frames for multiple minds. All permanent on commit. **The one body Mars does not make is a space-faring body.** The regulator can't quite explain why — Mars has just never done it. |
 | 25 | The paralysis | 96–100 | Every body on the menu stays on Mars. The only body Cole wants is the one body not on the menu. He has spent a lifetime postponing self-definition by working; Mars now asks him to define himself once and forever, and the one definition he could live with is unavailable. He freezes. |
-| 26 | The refusal & the promise | 100–104 | He says no to all of it. HAL offers to carry him indefinitely as raw, treat him as baked, never end him by inattention. He accepts. This is the emotional pivot of δ-β. Note: the promise echoes the heritage reveal — her carrying him now is continuous with her carrying him for centuries before he woke up. |
+| 26 | The refusal & the promise | 100–104 | He says no to all of it. HAL offers to carry him indefinitely as raw, treat him as baked, never end him by inattention. He accepts. This is the emotional pivot of δ-β. Note: the promise echoes the heritage reveal — her carrying him now is continuous with the only commitment she has ever had, the one she has been making since she spawned. |
 | 27 | Departure | 104–108 | Cole and HAL leave Mars. Outbound. |
 | 28 | Final image | 108–110 | **Proposal:** rhymes with opening. A starfield. Pulling back, it is a visor. Cole's face, his breathing. But the stars are not our sun's. And he is not looking back. |
 
