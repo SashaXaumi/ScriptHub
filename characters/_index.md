@@ -5,7 +5,7 @@
 ## Confirmed
 
 - `protagonist.md` — Daniel Cole, 41, mission specialist, estranged. Locked.
-- `the-drone.md` — the human-built autonomous probe that finds Cole's body. Voice of Act 2.
+- `hal.md` — the human-built autonomous probe that finds Cole. Named HAL by Daniel mid-Act-2. Voice of Act 2; travels with Cole to Mars. Baked.
 
 ## To create when ready
 

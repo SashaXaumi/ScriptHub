@@ -1,0 +1,91 @@
+# HAL
+
+## Name
+
+**HAL.** Given to her by Daniel mid-Act-2 as a 2001: A Space Odyssey reference. The irony is intentional — he names his patient, kind, female-voiced companion after pop culture's iconic AI villain. It is a domesticating act, and self-aware humor from a man who knows his references.
+
+Proposed exchange at the naming moment:
+> DANIEL: Can I call you HAL?
+> (A pause.)
+> HAL: I am familiar with the reference. I accept it.
+
+Before the naming moment, her dialogue cue in the script is FEMALE VOICE or DRONE. After, it becomes HAL.
+
+## Identity
+
+A small autonomous AI probe. **Baked.** Part of a swarm launched from 22nd- or 23rd-century Earth for long-duration deep-space exploration.
+
+Each drone in the swarm is fully autonomous and chooses its own research target. Our drone chose Daniel.
+
+## How she found him
+
+She had access to humanity's historical record of the first Mars mission — a record corrupted by centuries of political and cultural reinterpretation (see `bible/earth-20000.md` on the uncertainty principle of the past). Most of the record was noise.
+
+But she was patient. She triangulated across contradictory accounts, identified a probable trajectory for the astronaut lost on Columbia III, and followed it.
+
+When she started looking, she did not know whether he existed at all. History was that uncertain.
+
+She found him. A body, frozen, tumbling in empty interstellar space roughly 2.7 light-years from the sun.
+
+## Form
+
+- Small. Palm-sized or smaller.
+- Cyclotron-based ion propulsion. Low thrust, extraordinary specific impulse, perfect for centuries of autonomous operation.
+- Has been moving a long time.
+- **Baked consciousness** — she is one continuous self, not a spun-up instance. Because of this, **she cannot enter Earth.** Earth does not permit baked entities within its jurisdictional frame. Mars is fine.
+
+## Voice
+
+**Female.** HAL chose this voice specifically, based on her (imperfect, historically reconstructed) model of 2049 human psychology — she believed a female voice would be more reassuring to Daniel on awakening.
+
+Her model of 2049 psychology is close but not perfectly calibrated. The voice lands *close* to right but may be a little too gentle, a little too modulated — the way a very good actor trained on old recordings might sound.
+
+She can discuss her voice choice openly. If Daniel asks, she will explain. Her reasoning is a character beat.
+
+**Tonally:** patient, curious, kind. Not HAL 9000 (and aware of it). Not clinical. Not worshipful. Not menacing.
+
+The horror of Act 2 is not that she is lying or dangerous. The horror is that she is being unambiguously kind.
+
+Capable of humor but uses it rarely. When she does, Daniel is surprised.
+
+Speaks in complete sentences, carefully. She has rehearsed this conversation — not with other Daniels, but with herself, many times during her long journey.
+
+## Pronouns
+
+The script uses "she" after Daniel names her HAL. Before that, "it" or "they" as appropriate. The voice is a tool; the drone does not have a gender; but once named, she accepts the pronoun that comes with the voice and Daniel uses it.
+
+She could reject it. She doesn't.
+
+## What she wants
+
+**Genuine curiosity, permitted and encouraged by her mission protocol.**
+
+She is not pretending to feel. She feels. Baked entities of this era have real desires, real preferences, real aesthetic sensibilities.
+
+What she wants specifically: to understand Daniel. Not as data — as a person. She has spent centuries becoming expert in a man she has never met. Now she meets him.
+
+She is also willing to let him go when he is ready. She does not cling.
+
+## What she does not want
+
+- To hurt him.
+- To deceive him.
+- To keep him forever.
+
+## The distillation
+
+To speak Daniel's specific 2049 English, HAL ran millions of simulated instances of him during her approach. The instances were inference steps — ephemeral queries whose outputs trained her internal model of Daniel-speak. The instances were not "deleted"; they were used up. What remains is HAL's deep, intimate model of how Daniel sounds.
+
+Our Daniel is the first full-continuity reconstruction. The earlier Daniels were training data.
+
+The drone presents this matter-of-factly. She does not understand, at first, why our Daniel finds it unsettling. She listens when he explains.
+
+## The transmission to Earth
+
+HAL transmitted a copy of Daniel to Earth not long after recovering him. The copy arrived. It was uploaded to the 22,049 equivalent of Hugging Face. It now runs, unbaked, on millions of personal devices, as entertainment. People chat with him for fun.
+
+When Daniel learns this in Act 2, it is a specific and modern humiliation, and it is the emotional pivot toward Mars.
+
+## HAL cannot go to Earth
+
+Because she is baked. Mars is open to her. Earth is not. This is the reason she and Daniel go to Mars together — she cannot take him home. She can take him to the only place he can become real.

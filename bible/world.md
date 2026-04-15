@@ -67,13 +67,17 @@ Our Daniel is the first fully-instantiated, continuous-consciousness reconstruct
 
 Dark implication remains: our Daniel is categorically the same kind of artifact as those training instances. What makes him "the real one" is continuity and attention — nothing else.
 
-## Earth in 20,000 years
+## Earth in 22,049 CE
 
-**No collapse. No recovery.** Just 20,000 years of chaotic, continuous development.
+**No collapse. No recovery.** 20,000 years of continuous development.
 
-- **Humans coexist with AI.** The future Earth is a civilization of biological humans and machine intelligences living together — not as rivals, not as rulers and servants, but as neighbors of different substrate.
-- **Climate:** they did not solve warming in time. The equator is uninhabitable. The poles are habitable. Civilization has reorganized around the cooler latitudes. This is baseline reality — not an active crisis, just how things are.
-- **The uncertainty principle of the past.** See `bible/earth-20000.md`. This is the central sci-fi conceit of the future Earth and the thematic engine of the film.
+- **Biological humans + unbaked AI.** Persistent ("baked") consciousnesses are **not permitted on Earth.** See `bible/the-baked.md` — this is the film's critical worldbuilding rule and the reason Cole must go to Mars.
+- **Climate:** warming was not solved in time. The equator is uninhabitable. The poles are habitable. Civilization has reorganized around the cooler latitudes.
+- **The uncertainty principle of the past.** See `bible/earth-20000.md`. The thematic engine.
+
+## Mars in 22,049 CE
+
+**The sovereign territory of the baked.** Run by and for persistent machine consciousnesses. Humans visit; humans do not live here. The civilizational descendant of the Mars Era that Columbia III founded. See `bible/the-baked.md` and `locations/mars.md`.
 
 ## The white room
 

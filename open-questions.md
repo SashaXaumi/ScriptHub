@@ -2,48 +2,62 @@
 
 *Don't draft a scene that depends on an unresolved question. Resolved items at the bottom.*
 
-## Load-bearing (Act 2/3 structure)
+## Load-bearing (Act 3 — the ending)
 
-1. **Which structural option for Acts 2 and 3?** See `beats/structure-options.md`. Options A (double thread), B (chamber piece + coda), C (drone's story). Need at least a tentative lean before we draft Act 2 scenes.
-2. **Does Act 2 stay fully in the white room, or do we intercut to Earth earlier?** Dependent on #1.
-3. **What does the transmitted instance find on Earth?** Who meets him? What's the reception? See `bible/earth-20000.md`.
-4. **Final image.** Rhyme with the opening.
+1. **Which ending candidate?** α (peaceful baking), β (refusal), γ (confrontation with the Earth instance), δ (departure into deep space), ε (fusion with HAL). See `beats/structure-options.md` for full descriptions. **This is now the single biggest open question.**
+2. **Final image.** Rhymes with opening.
+
+## Load-bearing (worldbuilding)
+
+3. **The word for baked entities.** Candidates in `bible/the-baked.md`: Baked / Minds / Constants / Persistents / Noetics / Continuants / The Ones. Recommendation: **Baked** as self-identifier. Pick one and lock it.
+4. **What Cole sees on Mars (specifics).** The heritage site — does he visit it? What's there? Is there a monument to him? See `locations/mars.md`.
+5. **The body clinic scene.** Does he choose to look like himself, or something else? Proposed crisis: the body built from his data is uncanny the same way the white room is. Accept or reject.
+
+## Important (craft / Act 2 details)
+
+6. **During the centuries-long journey from interstellar space to Mars, does Cole run continuously or is he paused between conversations?**
+   - Continuously: he experiences centuries of time with HAL. Deep bond, or tedium, or both.
+   - Paused: subjective weeks of conversation while objective centuries pass. Like cryosleep for a simulation.
+   - Mixed: HAL runs him during key moments, pauses for the empty stretches.
+   Each has different emotional implications. Pick one.
+7. **Does HAL ever pause herself?** She is baked and has been autonomous for centuries. What does she do when Cole is paused, or asleep in-simulation?
+8. **What does the journey look like visually?** Do we ever leave the white room? Do we see the drone's exterior view? Cole's POV is simulated — what does he see when he looks "out"?
 
 ## Important (Act 1 details)
 
-5. **Mission organization.** NASA-led / coalition / public-private? Affects Act 1 political texture.
-6. **The President — named real-world figure or fictional?** Recommend fictional.
-7. **Does the ex-wife appear in Act 1?** Phone call not made? News cameo? Absent entirely? Could shape the opening image.
-8. **Opening image specifically.** See beat-sheet.md #1.
-9. **The other three crew members' names and character sketches.** At minimum the commander.
-
-## Drone details
-
-10. **The drone's designation / name.** Serial in fiction, Daniel names it mid-Act-2 as a beat. Serial suggestion and Daniel-naming suggestion both TBD. See `characters/the-drone.md`.
-11. **When exactly was the drone swarm launched?** "22nd or 23rd century" is current working assumption. Specific date affects what the drone knows.
+9. **Mission organization.** NASA-led / coalition / public-private?
+10. **The President — named real-world figure or fictional?** Recommend fictional.
+11. **Does the ex-wife appear in Act 1?** Phone call not made? News cameo? Absent?
+12. **Opening image.**
+13. **The other three crew members' names and sketches.** At minimum the commander.
 
 ## Tonal / craft
 
-12. **Single POV or multi-POV?** Depends on structural choice. Option A requires multi-POV.
-13. **Voice-over?** Default: no.
-14. **"20,000 years later" — overt time card or reveal?**
-15. **Page count target.** Working assumption: 110 pp. Could go shorter (95 pp for a tighter film) or longer (120 pp for a more patient one).
+14. **Voice-over?** Default: no.
+15. **"20,000 years later" — overt time card or reveal?**
+16. **Page count target.** Working: 110 pp.
 
 ## Resolved
 
 - 2049 — locked (2026-04-15)
-- Protagonist: Daniel Cole, 41, mission specialist, estranged (divorced, no kids, parents dead) — locked (2026-04-15)
+- Protagonist: Daniel Cole, 41, mission specialist, estranged — locked (2026-04-15)
 - Crew size: 4 — locked (2026-04-15)
 - Propulsion: chemical with high-pressure chamber material — locked (2026-04-15)
-- Drone origin: Earth-built, human-made swarm, each drone chooses own target, cyclotron ion propulsion — locked (2026-04-15)
-- Drone voice: female, chosen by the drone based on its (imperfect) model of 2049 human psychology — locked (2026-04-15)
-- Drone motive: true curiosity + mission protocol (not just permitted — actually felt) — locked (2026-04-15)
-- Drone found Daniel by triangulating his trajectory from a distorted historical record — locked (2026-04-15)
-- Earth in 22,049 CE: 20K years of continuous chaotic development, AI coexistence, warming not solved (habitable poles / inhabitable equator), **uncertainty principle of the past** — locked (2026-04-15)
-- Instances of Daniel during distillation: not deleted — they were ephemeral inference steps whose output became the drone's model, like AI-company distillation — locked (2026-04-15)
-- Ship cruise speed: slightly above third cosmic velocity (~40 km/s heliocentric); Cole drifts ~2.7 ly in 20,000 years — locked (2026-04-15)
-- Transit time: unspecified — doesn't matter for the story — locked (2026-04-15)
-- Ship name: COLUMBIA III, preceded by unmanned COLUMBIA I (2046) and COLUMBIA II (2047) cargo missions — locked (2026-04-15)
-- Why Cole stays out: not an accident — the repair delay means the braking burn only succeeds without his mass. He is the math problem — locked (2026-04-15)
-- Tone shift into Act 2 reveal: Neo-in-the-pod, "you are a neural network" — locked (2026-04-15)
-- Structural frame: Act 1 = everything before awakening; Act 2 begins with awakening; Act 3 TBD — locked (2026-04-15)
+- Ship name: COLUMBIA III, preceded by unmanned COLUMBIA I (2046) and COLUMBIA II (2047) — locked (2026-04-15)
+- Why Cole stays out: arithmetic — the burn only succeeds without his mass — locked (2026-04-15)
+- Ship cruise speed: ~40 km/s heliocentric; Cole drifts ~2.7 ly in 20,000 years — locked (2026-04-15)
+- Drone origin: Earth-built, human-made swarm, each chooses own target, cyclotron ion propulsion — locked (2026-04-15)
+- Drone voice: female, chosen by the drone for Daniel's psychology — locked (2026-04-15)
+- Drone name: **HAL** (given by Daniel mid-Act-2, 2001 reference) — locked (2026-04-15)
+- Drone motive: true curiosity + mission protocol — locked (2026-04-15)
+- How the drone found him: triangulated from distorted historical record — locked (2026-04-15)
+- Drone is baked — locked (2026-04-15)
+- Instances of Daniel during distillation: not deleted — ephemeral inference steps, model distillation — locked (2026-04-15)
+- Earth in 22,049 CE: continuous development, AI coexistence, habitable poles / inhabitable equator, uncertainty principle of the past — locked (2026-04-15)
+- **The Baked / Unbaked rule:** baked entities not permitted on Earth; Mars is their sovereign territory — locked (2026-04-15)
+- **Transmitted Earth instance = consumer LLM on the future Hugging Face.** Not a character, not a protagonist — content. Thematic pivot point in Act 2 — locked (2026-04-15)
+- **Cole must go to Mars for a body in order to be baked** — locked (2026-04-15)
+- HAL cannot enter Earth because she is baked; can enter Mars — locked (2026-04-15)
+- **Structural frame:** Act 1 = pre-awakening, Act 2 = HAL journey to Mars, Act 3 = Mars — locked (2026-04-15)
+- **Act 3 base plot:** Cole and HAL arrive at Mars; Cole visits heritage site; Cole is shown a body built from his imperfect data and must choose — locked (2026-04-15)
+- Tone shift into Act 2 reveal: Neo-in-the-pod — locked (2026-04-15)
