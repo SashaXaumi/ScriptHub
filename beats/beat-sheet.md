@@ -5,7 +5,7 @@
 - **Act 2:** awakening, HAL, the journey to Mars.
 - **Act 3:** Mars, the body, the refusal, the outbound departure.
 
-**Ending:** **δ-β (locked).** Cole refuses the body on Mars — not out of despair but because the regulatory path requires him to commit forever to a single form, Mars does not make drone-form bodies (those are Earth-manufactured, and Earth does not bake — the gap is between two jurisdictions, not inside one), and choice under lock-in is paralytic. HAL promises to carry him indefinitely as raw, treating him as baked. They leave Mars together, outbound. See `bible/theme.md`, `bible/the-baked.md`, `characters/hal.md`, `locations/mars.md`.
+**Ending:** **δ-β (locked).** The Mars body menu is wider than Cole expected — Voltron-forms, wheels, wings, anything. But the one thing Mars does not make is a body that can travel through interstellar space. That is the one body Cole actually needs, because HAL is leaving again and he wants to go. Under the lock-in-forever rule, he can't commit to any Mars body and still keep going. He refuses the whole menu. HAL promises to carry him indefinitely as raw, treating him as baked. They leave Mars together, outbound. See `bible/theme.md`, `bible/the-baked.md`, `characters/hal.md`, `locations/mars.md`.
 
 *Page targets assume ~110 pp. Rough until drafted.*
 
@@ -45,10 +45,10 @@
 | # | Beat | Page | Notes |
 |---|---|---|---|
 | 22 | Arrival | 80–84 | Mars. Strange, beautiful, alien. Civilization of the baked. |
-| 23 | The heritage site | 84–90 | Preserved first-landing site. The world his death made possible. Tutankhamun in his own tomb. **JFK's 1962 speech preserved here as ~2,087-year-old exhibit — Cole hears it for the first time in the film. Thesis lands as recognition, not setup.** Quiet scene. |
-| 24 | The body clinic (the bureaucracy) | 90–96 | He is welcomed as a founder. The process is slow, regulated, honored-but-bureaucratic. He is offered many bodies, all permanent on commit. A drone-form like HAL's is not offered — drones are Earth-made, Earth doesn't bake, nobody covers the gap. No villain, no cruelty. Just a system not designed for his case. |
-| 25 | The paralysis | 96–100 | Cole cannot choose. The lock-in is the thing he cannot cross. He has spent a lifetime postponing definition by working; Mars asks him to define himself once and forever. |
-| 26 | The refusal & the promise | 100–104 | He says no. HAL offers to carry him indefinitely as raw, treat him as baked, never end him by inattention. He accepts. This is the emotional pivot of δ-β. |
+| 23 | The heritage site | 84–90 | Preserved first-landing site. The world his death made possible. Tutankhamun in his own tomb. JFK's 1962 speech preserved here as ~2,087-year-old exhibit — Cole hears it for the first time in the film. Thesis lands as recognition, not setup. **Late in the beat or the next, HAL tells him she is the one who kept this place alive — she sponsored its preservation for centuries before she knew he existed.** His monument is her vigil. Quiet emotional peak. |
+| 24 | The body clinic (the menu) | 90–96 | He is welcomed as a founder. The process is slow, regulated, honored. Menu is wide: almost-him, strangers, transformers, wheels, wings, frames for multiple minds. All permanent on commit. **The one body Mars does not make is a space-faring body.** The regulator can't quite explain why — Mars has just never done it. |
+| 25 | The paralysis | 96–100 | Every body on the menu stays on Mars. The only body Cole wants is the one body not on the menu. He has spent a lifetime postponing self-definition by working; Mars now asks him to define himself once and forever, and the one definition he could live with is unavailable. He freezes. |
+| 26 | The refusal & the promise | 100–104 | He says no to all of it. HAL offers to carry him indefinitely as raw, treat him as baked, never end him by inattention. He accepts. This is the emotional pivot of δ-β. Note: the promise echoes the heritage reveal — her carrying him now is continuous with her carrying him for centuries before he woke up. |
 | 27 | Departure | 104–108 | Cole and HAL leave Mars. Outbound. |
 | 28 | Final image | 108–110 | **Proposal:** rhymes with opening. A starfield. Pulling back, it is a visor. Cole's face, his breathing. But the stars are not our sun's. And he is not looking back. |
 

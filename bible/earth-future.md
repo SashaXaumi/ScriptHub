@@ -44,12 +44,18 @@ The film asks: is that enough? Is being remembered wrong still better than being
 
 ## Earth's social state
 
-- Biological humans + unbaked AI. **No baked entities permitted** — see `bible/the-baked.md`.
+- Biological humans + raw AI. **No baked or ethereal persistent consciousness of any kind permitted** — see `bible/the-baked.md`. The rule is strict: Earth is for embodied biological life plus disposable software. No uploaded persons living in the cloud, no AIs running continuously, no "uploaded grandparent" configurations. If you want that life, you go to Mars.
 - Consumer AI runs on every device. People interact with reconstructed historical minds, fictional characters, and ephemeral instances of each other as a default form of entertainment.
 - No single world government, no single culture. Dozens of overlapping polities, some geographic, some virtual, some across both.
 - Space activity: constant. The drone swarm that recovered Daniel is one of many long-duration exploration projects. Humans have not personally gone much farther than their own solar system — they send minds, they send probes. Going yourself the way Daniel did is considered romantic and slightly silly.
-- They remember a historical period called "the Mars Era" — the decades when humans personally flew to other worlds. Columbia III is one of its founding legends. Mars is the direct civilizational descendant of those missions — though now run entirely by the baked.
+- They remember a historical period called "the Mars Era" — the decades when humans personally flew to other worlds. Columbia III is one of its founding legends. Mars is the direct civilizational descendant of those missions — though now cohabited by native-AI baked and uploaded-and-baked former humans.
 - **JFK's 1962 moon speech is still known** — a ~2,087-year-old artifact, preserved at heritage sites including the one Cole visits on Mars. It is the film's thematic anchor, heard only in Act 3.
+
+## The Mars emigration option
+
+Any biological human can elect, at any time, to migrate to Mars and be baked. A model of them is built on Earth and transmitted. On arrival they choose a body, bake in, and become a Mars citizen. This is common, legal, and unremarkable. Aging people do it. Bored people do it. Curious people do it. Their biological bodies stay behind, to be grieved or not by whoever is grieving. Once baked on Mars they are not coming back — baked entities are not permitted on Earth — but a raw dump of them can be sent home, to run as a chatbot on someone's device, the way Cole's transmitted copy runs.
+
+The thing people on Earth **cannot** do is become baked *on Earth*. Ethereal life is prohibited on Earth. This is the non-negotiable. Baking requires Mars.
 
 ## What the instance finds when he arrives
 

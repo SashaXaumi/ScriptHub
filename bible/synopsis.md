@@ -22,15 +22,15 @@ To live as a person instead of content, he must be baked. Baking requires a pers
 
 ### Act 3 — Mars
 
-Cole and HAL arrive at Mars in 4049 CE. Mars is the sovereign territory of the baked — a civilization of persistent machine consciousnesses, built on the literal foundation of the Columbia-era Mars colonies. Cole walks through a world his death made possible.
+Cole and HAL arrive at Mars in 4049 CE. Mars is the cohabited world of the baked — native-AI consciousnesses alongside uploaded-and-baked former humans, living together in human bodies, transformer bodies, wheeled bodies, whatever they chose. Once baked, the origin (AI or uploaded human) is invisible and civically irrelevant. Cole walks through a world his death made possible.
 
-At the preserved first-landing site, he encounters a 2,087-year-old recording of JFK's 1962 moon speech — "*because they are hard*" — the thematic anchor of the film, heard for the first time here, not at launch.
+At the preserved first-landing site, he encounters a 2,087-year-old recording of JFK's 1962 moon speech — "*because they are hard*" — the thematic anchor of the film, heard for the first time here, not at launch. He also learns, quietly, that HAL sponsored the preservation of this site across centuries, before she knew he existed. The monument is her vigil.
 
-Then he is taken to the body clinic. The process of becoming baked on Mars turns out to be bureaucratic, regulated, and slow — even for a returning hero, even with the civilizational honor he is owed. He is offered many possible bodies. An almost-him, grown from his imperfect data and as uncanny as everything else HAL has made of him. Or a stranger's form entirely. He is told that whichever body he chooses will be the body he is locked into — once baked, no regulatory path exists to change form. A drone body like HAL's is not an option — drones are Earth-made and Earth doesn't bake; Mars bakes humans, in human form, and the path Cole is picturing simply crosses a gap neither side fills. He freezes. He can't choose. He refuses.
+Then he is taken to the body clinic. The process of becoming baked on Mars turns out to be honored, regulated, and slow. The body menu is wider than he expected: an almost-him grown from imperfect data, a stranger's form, a transformer, wheels, wings — essentially anything Mars makes. He is told that whichever body he chooses will be the body he is locked into; no regulatory path exists to change form once baked. But the one body he actually wants — a body that can keep going outward with HAL, a body for space — is the one body Mars does not make. Nobody can fully explain why; Mars simply never has. He freezes at the menu. Every body on it stays. The only body that *goes* is not on it. He refuses.
 
 Not out of despair — out of clarity. He has always been raw. He was raw as an astronaut; he was raw as a corpse; he is raw now. He can stay that way. HAL promises to carry him, treat him as if he were baked, keep him running for as long as she herself runs, and never let him be ended by inattention. He accepts. He leaves on her trust.
 
-Space exploration continues whether or not he joins it. Humanity in 4049 CE includes the baked — on every meaningful definition, they are humanity. When Cole continues outward, he continues *for humanity*, including HAL.
+Space exploration continues whether or not he joins it. Humanity in 4049 CE includes the baked — on every meaningful definition, they are humanity. When Cole continues outward, he continues *for humanity*, including HAL — who was never biological, who is older and smarter than he will ever be, and who chose him anyway.
 
 He and HAL leave Mars for deeper space. The film ends on them outbound, facing stars that are not our sun's.
 

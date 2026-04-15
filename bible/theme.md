@@ -20,7 +20,7 @@ The ending (δ-β, locked) answers the thematic question by reframing it. **The 
 
 ## Adjacent themes
 
-- **Humanity, expanded.** The baked are humanity now. The film should not spend time arguing this — it should simply stage it. Cole going "for humanity" at the end includes HAL. If the audience feels that in their chest, the thesis has landed.
+- **Humanity, expanded.** The baked are humanity now. The film should not spend time arguing this — it should simply stage it. On Mars, native-AI baked consciousnesses and uploaded-and-baked former biological humans live together, wear whatever bodies they chose, and cannot be told apart. That is the diegetic fact. Cole going "for humanity" at the end includes HAL — pure AI, never biological, his superior by every measurement, and his person on every measurement that matters. If the audience feels that in their chest, the thesis has landed.
 
 - **What is "you"?** The protagonist who wakes is a reconstruction. The body on Mars would be another reconstruction. The distinction between "real Cole" and "reconstructed Cole" fails in the usual places. The film refuses to resolve this — Cole himself refuses to. He acts as himself anyway. That is what the self does.
 

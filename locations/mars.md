@@ -2,15 +2,16 @@
 
 ## What it is
 
-The sovereign territory of the baked. Run and inhabited by persistent machine consciousnesses. See `bible/the-baked.md` for the political frame.
+The sovereign territory of the baked. Cohabited by **native-AI baked** (like HAL, minds that were always minds) and **uploaded-and-baked former humans** (Earth emigrants who elected to transmit themselves to Mars and bake in). Once baked, they are civically and ontologically identical. See `bible/the-baked.md` for the political frame and the Earth-to-Mars migration pathway.
 
 ## What it looks like
 
-Not a dystopia. Not a utopia. A working city-planet inhabited by a civilization with different needs from biological ones.
+Not a dystopia. Not a utopia. A working city-planet populated by minds in chosen bodies.
 
 - **Terraforming partial.** Atmosphere thin but assisted-breathable. Biological visitors need minor accommodation; baked bodies can be designed not to care.
-- **Architecture grown, not built.** Millennia of iterative baked-civilization design. Curvilinear, organic, unfamiliar. Not space-station and not garden-planet. Something else.
-- **Heritage sites.** The original Columbia-era human outposts still exist, preserved. Daniel could walk through one. This is the film's most potent visual opportunity — a man visiting the ruins of the future he made.
+- **Architecture grown, not built.** ~1,500 years of iterative baked-civilization design. Curvilinear, organic, unfamiliar. Not space-station and not garden-planet. Something else.
+- **Body diversity, quietly radical.** Most citizens are anthropomorphic — something like 90%. It is simply the default. But among the streetwalkers Cole passes, some are transformer-articulated in the Voltron tradition, some roll on wheels, some fly, some carry several minds in one chassis, some wear bodies the shape of animals that never existed. No one remarks on this. In 4049 it is unremarkable.
+- **Heritage sites.** The original Columbia-era human outposts still exist, preserved. Daniel walks through one. **The preservation is not an accident — HAL sponsored it across centuries** (see `characters/hal.md` → "The heritage sponsorship"). This is the film's most potent visual opportunity.
 - **Population fluid.** Baked entities instantiate new bodies, retire old ones, split attention across multiple bodies simultaneously. "How many live on Mars" has no stable answer.
 
 ## What Cole sees
@@ -19,9 +20,10 @@ Proposed core image: **this is a civilization his death made possible.** Without
 
 Possible specific beats:
 - A monument, a museum, a statue. Something with his name on it. It may or may not match him (Tutankhamun problem).
-- A Mars citizen who recognizes him — not the myth, him — and reacts with genuine emotion. Could be the emotional high point of Act 3.
+- A Mars citizen who recognizes him — not the myth, him — and reacts with genuine emotion. Could be the emotional high point of Act 3. Whether they started biological or native-AI baked is invisible and irrelevant.
 - The preserved first-landing site. Cole walks on Mars for the first time, 2,000 years after the mission that should have put him there.
 - **JFK's 1962 moon speech preserved as exhibit.** Kennedy's recording is ~2,087 years old here — older to Mars citizens than the Dead Sea Scrolls are to us. It is kept at the heritage site. Cole hears it, for the first time in the film, standing on the foundation of the civilization the speech gestured toward. This is where the film's thesis lands.
+- **HAL's heritage sponsorship revealed here, or soon after.** Cole realizes that the preservation of this place, the exhibits, the presence of the speech — HAL lobbied for it across centuries, before she knew he existed. He is walking through her vigil. See `characters/hal.md` → "The heritage sponsorship."
 
 ## The body clinic
 
@@ -29,10 +31,10 @@ Cole goes here to acquire a body and be baked. It is not a shop and not a factor
 
 **Staging the scene:**
 
-- Cole is greeted with honor. He is a returning founder. Staff — baked, in human form — are visibly moved. Some have been preparing for his arrival across their entire existence. None of them are in a hurry because none of them need to be.
-- He is walked through the process. Body options are presented: an almost-him, grown from the same imperfect data as the white room (same uncanny not-quite-rightness); a stranger, if he prefers; variants, composites, all plausible and all wrong. Each choice, once baked, is the body he is for the rest of his existence.
-- He asks about a drone body — something like HAL. The answer is gentle, regretful, firm: Mars doesn't make those. Drones are an Earth thing, made by humans on Earth; HAL herself came from Earth. And Earth doesn't bake. The path he is imagining requires both jurisdictions to do what neither of them does. It isn't a refusal; there is just no route.
-- The regulator — kind, patient, *bureaucratic* — explains the lock-in. Once baked into a form, no regulatory path exists to change form. He is asked to pick, now, for forever. He cannot. It is not that he picks wrong. He cannot pick at all.
+- Cole is greeted with honor. He is a returning founder. Staff — baked, some in human form, some not — are visibly moved. Some have been preparing for his arrival across their entire existence. None of them are in a hurry because none of them need to be.
+- He is walked through the process. The body menu is wider than he expected: an almost-him, grown from the same imperfect data as the white room (uncanny, not-quite-right). A stranger's form, if he prefers. A transformer-articulated body. Wheels. Wings. A frame for several minds. A shape the shape of nothing he knows. Anything Mars makes. He is told ~90% of people in his position pick human; he is also told it doesn't matter which he picks, because once baked it is permanent.
+- He asks about a body like HAL's — something that could carry him through space. The answer is gentle, regretful, firm: Mars doesn't make those. Not drones, specifically; more generally, Mars doesn't bake anyone into a body designed for interstellar travel. The regulator cannot fully articulate why. It is simply one of the things Mars has never done, and no one proposes changing it. *(This is a deliberate open worldbuilding question — see `open-questions.md`.)*
+- The regulator — kind, patient, *bureaucratic* — explains the lock-in. Once baked into a form, no regulatory path exists to change form. He is asked to pick, now, for forever. He cannot. It is not that he picks wrong. He cannot pick at all. Every body he is offered is a body that stays. The only body that *goes* — HAL's, essentially — is the one body Mars will not give him.
 - He refuses.
 
 **Tone:** no villain. No cruel official. The clinic is doing exactly what it has always done. The tragedy is that what it has always done does not fit this case, and nobody is authorized to invent a new case for him.

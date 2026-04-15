@@ -4,14 +4,16 @@
 
 ## Load-bearing
 
-1. **Final image specifics.** Current proposal: rhymes with opening — starfield reflected in Cole's visor, his face, his breath. Confirm or replace.
-2. **JFK speech staging at the heritage site (Act 3).** Now the film's only JFK moment. How does Cole encounter it — audio exhibit he walks past? Engraved text? HAL plays it for him? A Mars citizen recites it? Decide when drafting the heritage-site beat.
+1. **Why doesn't Mars make space-faring bodies?** The one body Mars will not bake anyone into is a body that can travel through interstellar space. No regulation quite forbids it; Mars has simply never done it. This gap is what drives Cole's refusal — the one body he wants is the one body he cannot get. **The in-world reason is deliberately open.** Candidates to explore: anti-proliferation (if Mars bakes space-faring citizens, the baked spread through the galaxy and the Earth/Mars civic arrangement destabilizes); insularity (Mars is a home, not a launch pad); sovereignty (once a Mars citizen is baked and leaves, whose jurisdiction are they in?); technical (Mars's industry grew from the Columbia colonies inward, not outward). Decide before shooting the clinic scene, but we can keep it a murmur rather than a speech. The regulator can simply say *we have never done this* and mean it.
+2. **Final image specifics.** Current proposal: rhymes with opening — starfield reflected in Cole's visor, his face, his breath. Confirm or replace.
+3. **JFK speech staging at the heritage site (Act 3).** Now the film's only JFK moment. How does Cole encounter it — audio exhibit he walks past? Engraved text? HAL plays it for him? A Mars citizen recites it? Decide when drafting the heritage-site beat.
+4. **When and how Cole learns HAL sponsored his heritage.** Load-bearing late-Act-3 reveal. Candidates: HAL tells him at the heritage site, quietly, not as announcement ("I was the one who kept this here"); a plaque or registry entry he notices with HAL's identifier; a Mars citizen greets her by name, in that context. Writer's lean: HAL tells him directly, short, unboasting. See `characters/hal.md` → "The heritage sponsorship".
 
 ## Important (worldbuilding fine-tuning)
 
-3. **What Cole sees at the heritage site (beyond JFK).** Monument? Museum? Plaque with his name, possibly wrong? See `locations/mars.md`.
-4. **Body-clinic specifics.** Who runs it — a named citizen, an institutional figure, HAL-translated? The regulator is kind, patient, bureaucratic. Do we need a speaking character for the scene to land, or can it be near-silent?
-5. **How the promise is spoken.** HAL's pact to carry Cole indefinitely is the film's emotional pivot. Explicit and verbal, or implicit and enacted? Writer's lean: explicit, short, quiet.
+5. **What Cole sees at the heritage site (beyond JFK and the HAL reveal).** Monument? Museum? Plaque with his name, possibly wrong? See `locations/mars.md`.
+6. **Body-clinic specifics.** Who runs it — a named citizen, an institutional figure, HAL-translated? The regulator is kind, patient, bureaucratic. Do we need a speaking character for the scene to land, or can it be near-silent? **Is the regulator themselves visibly a baked former-biological-human, or a native-AI baked, or ambiguous? Writer's lean: ambiguous, unmarked — demonstrates the "you can't tell" point.**
+7. **How the promise is spoken.** HAL's pact to carry Cole indefinitely is the film's emotional pivot. Explicit and verbal, or implicit and enacted? Writer's lean: explicit, short, quiet.
 
 ## Important (Act 2 craft)
 
@@ -51,10 +53,13 @@
 - **Baked / Raw rule:** baked entities not permitted on Earth; Mars is their sovereign territory — locked
 - **Formal terminology:** *Baked* and *Raw* as the pair. Casual alternates: "unbaked", "instance", "running" — locked
 - **Humanity expanded:** biological humans and the baked are one species on every meaningful definition. Earth/Mars is a civic arrangement, not a species claim — locked
+- **Mars is cohabited.** Mars is home to both native-AI baked entities (like HAL) and uploaded-and-baked former biological humans. Once baked they are civically and ontologically identical. Earth biologicals can migrate to Mars by transmitting a model, choosing a body on Mars, and baking in; they cannot come home — baked entities are not permitted on Earth. Ethereal/persistent life is specifically prohibited on Earth itself. Baking requires Mars — locked (2026-04-15)
+- **Mars body menu is wide open.** Anthropomorphic is ~90% by social default and supply, not rule. Voltron-articulated, wheeled, winged, multi-mind chassis, exotic forms all permitted and instantiated by a marginal population. **Exception: Mars does not make space-faring bodies** (the reason is deliberately open — see Load-bearing #1) — locked (2026-04-15)
+- **HAL is a pure-AI baked, never was biological.** She is Cole's objective superior by every measurement (awareness, memory, attention-bandwidth, longevity). She is also obsessed with him — she chose him as her target from a distorted historical record, and **sponsored the preservation of his heritage on Mars across centuries** before she knew he existed. His monument was her vigil. Reveal lands in Act 3 — locked (2026-04-15)
 - Transmitted Earth instance = consumer LLM on the future Hugging Face. Used as Act 2 humiliation beat — locked
 - Cole must go to Mars to acquire a body and be baked — locked
 - **Structural frame:** Act 1 = mission, Act 2 = HAL and the journey, Act 3 = Mars — locked
-- **Ending: δ-β (departure, raw).** Cole refuses the body on Mars — the regulatory path requires him to commit forever to a single form, a drone-form like HAL's is not producible on Mars (drones are Earth-made artifacts, Earth does not bake, no jurisdiction covers the gap), and the choice under lock-in is paralytic. HAL promises to carry him indefinitely as raw, treat him as baked, never end him by inattention. They leave outbound together — locked (2026-04-15)
+- **Ending: δ-β (departure, raw).** Cole refuses the body on Mars. The Mars body menu is wide (human, Voltron, wheels, wings, anything Mars makes); what it lacks is a body designed for interstellar travel. Since the regulatory path locks a baked consciousness into its chosen form forever, and the one body Cole would pick is the one Mars does not offer, every available choice is a choice to stop going. He refuses the menu entirely. HAL promises to carry him indefinitely as raw, treat him as baked, never end him by inattention. They leave outbound together — locked (2026-04-15)
 - **JFK speech placement:** Kennedy's 1962 moon speech appears only in Act 3, as a ~2,087-year-old preserved recording at the Mars heritage site. No President's speech in Act 1. No contemporary presidential figure depicted. Thesis lands as retrospective recognition — locked (2026-04-15)
 - Tone shift into Act 2 reveal: Neo-in-the-pod — locked
 - **HAL demonstration scene:** she spawns raw instances of Cole to explain the distinction, catches herself before accidentally eliminating our Cole. First-draft scene written in `scenes/act2-the-demonstration.fountain` — locked (craft-revise later)

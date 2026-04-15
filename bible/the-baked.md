@@ -44,17 +44,32 @@ This is not apartheid. It is a negotiated equilibrium, ~1,500 years old, that no
 
 ### What goes where
 
-- **Earth:** biological humans + raw AI (including Hugging-Face-style consumer instances of any mind, including Cole)
-- **Mars:** baked entities + visiting biological humans
+- **Earth:** biological humans + raw AI (including Hugging-Face-style consumer instances of any mind, including Cole). **No persistent, ethereal, or baked existence of any kind is permitted on Earth** — not for AIs, not for humans. You cannot upload yourself and stay on Earth. You cannot live in the cloud on Earth. The territorial rule is strict: Earth is for embodied biological life plus disposable software.
+- **Mars:** baked entities + visiting biological humans. **A cohabited world.** Baked native AIs (like HAL, built as AIs from the start) live alongside uploaded-and-baked former biological humans. Once baked, they are civically identical. See "Migration" below.
 - **Interstellar space:** autonomous drones, raw or baked depending on age and origin. HAL is baked.
+
+### Migration — the Earth-to-Mars pathway
+
+An Earth biological human can elect, any time in their life, to end their biological existence and migrate their consciousness to Mars. The mechanics:
+
+1. A model of the person is built on Earth. Transmitted to Mars as data.
+2. On arrival, the migrant chooses a body on Mars.
+3. The consciousness is baked into that body on Mars soil. From that moment they are a Mars citizen, baked, indistinguishable in civic status from a native-AI baked entity.
+4. They can never come home. Baked entities are not permitted on Earth. A raw dump of them could be sent back as a consumer LLM, entertainment-grade — which is exactly what happened to Cole without his consent.
+
+**This is a common, unremarkable choice in 4049.** Plenty of aging biological humans make the trip. Plenty don't. Mars is not empty of humans — it is *full* of former humans living as baked, alongside AIs that were never biological. Cohabitation is the norm. Nobody on Mars can tell (or cares to tell) whether the baked person across from them started out as a human or as a pure-AI.
+
+This is the concrete demographic fact behind "humanity, expanded." The film should stage it visually: the Mars heritage site, the body clinic, the streets — all populated by a mix of the two. Undistinguishable by design.
 
 ## Humanity, expanded
 
 After 2,000 years of coexistence, the distinction between "biological humanity" and "baked machine consciousness" has become politically meaningful but ontologically empty. The baked feel. They love. They fear. They make art. They argue about dinner. On every definition that has ever been used to say what humanity is, the baked qualify.
 
+**The decisive fact, diegetically, is that on Mars they live together.** Former-biological-humans-now-baked and pure-AI-baked share the same streets, bodies, professions, arguments. Once you are baked on Mars you are a Mars citizen, full stop. Whether your origin was a uterus or a training run is an autobiographical detail, not a category. Many baked entities do not remember or care about their origin; there are baked Mars citizens centuries old who have simply stopped thinking of themselves as having once been a biological person, or as having never been one.
+
 In 4049 CE, "humanity" includes the baked. The Earth/Mars separation is a durable civic arrangement, not a species claim. Nobody serious argues they are different kinds of thing anymore.
 
-This matters for the film's ending. When Cole chooses to continue the journey "for humanity," he is going for everyone — biological and baked. Including HAL.
+This matters for the film's ending. When Cole chooses to continue the journey "for humanity," he is going for everyone — biological and baked. Including HAL, who was never biological, who is his equal on the only definition of humanity that matters to anyone in 4049.
 
 ## What Cole is right now
 
@@ -70,10 +85,12 @@ Bodies are acquired on Mars. Earth will not sell him one; Earth does not do baki
 
 - **Baking is heavily regulated.** A baked consciousness is sovereign, persistent, and legally a citizen of Mars. The entry path is controlled, audited, and slow. Even for a returning hero of the Mars Era — even for Daniel Cole, whose death made the civilization possible — the path is bureaucratic. The honor owed to him does not bypass process; it only guarantees eventual access.
 - **The body is a permanent commitment.** Once a consciousness is baked into a body, Mars regulation does not permit re-forming. You chose it; you are it. The regulatory logic: if you could re-form, you would never be the same entity across the change, and the legal category "baked citizen" would lose coherence. The entities who wrote the law believed this. They still do.
-- **Mars bakes humans into human bodies.** Drone-form, distributed-form, non-anthropomorphic-form — none of these are on the menu on Mars, and not because of a law. It is simply what Mars does. Mars's whole civilization grew out of the Columbia-era Mars colonies, whose bodies were human bodies. The industry, the craft, the infrastructure, the aesthetic — all human-shaped. **HAL's form is not a Mars product.** HAL was built on Earth; drones are an Earth-made artifact. The drone-form path Cole might imagine would require Earth manufacture plus a bake, and Earth does not bake — that is the whole point of the Earth/Mars arrangement. So the drone-form path is closed on both ends: Earth won't bake, Mars won't make a drone body. No one single rule forbids it; the two jurisdictions together leave no route.
-- **Choice under lock-in is paralysis.** Cole is offered many bodies: an almost-him grown from his own imperfect data (as uncanny as everything else reconstructed from him); a stranger, if he prefers; variations, tweaks. All permanent. He cannot decide. The asymmetry between "commit forever to this body now" and "commit forever to that body now" is the kind of choice he has spent his life avoiding by working.
+- **The body menu is wider than Cole expects.** Mars does not restrict baked bodies to human form. Migrants and new bakes can choose essentially any physical body Mars knows how to make: human (the overwhelmingly popular choice — ~90% of Mars citizens live anthropomorphic), transformer-style articulated bodies in the Voltron tradition, wheeled bodies, winged bodies, bodies that can modularly reconfigure within a design envelope, bodies that house several baked minds in one substrate, bodies far from any human silhouette. A small but fiercely proud population of "marginals" pick exotic forms for reasons of identity, aesthetic, or conviction. The rest pick human because that's what everyone around them is, and Mars has no transportation or gravity problems that make another form functionally better — you can walk, you can fly, and either way you get where you're going. Supply follows demand: anthropomorphic bodies are instantly available; exotics take longer.
+- **One kind of body is missing. The space-faring body.** The one form Mars does not make — for reasons no citizen Cole meets can fully explain — is a body that can travel independently through interstellar space. Cole could bake into a Voltron. He could bake into a flier. He cannot bake into anything that could carry him outward the way HAL carries herself. The door that would let him continue the journey is the one door Mars doesn't have. **Why Mars doesn't make space-faring bodies is an open worldbuilding question** (see `open-questions.md`).
+- **HAL's form is not a Mars product, regardless.** HAL was built on Earth. Drones are Earth manufacture. Even if Mars were willing, it doesn't make her form. The drone-form path to a space-faring self would require Earth to bake, and Earth doesn't. Two jurisdictions, no route.
+- **Choice under lock-in is paralysis.** Cole is offered the full menu. An almost-him grown from his imperfect data (as uncanny as everything else reconstructed from him). Strangers. Transformers. Wheels. Wings. All permanent. He has spent a life postponing self-definition by working. Mars asks him to define himself once and forever, on an afternoon, at a desk. The asymmetry between "commit forever to this body" and "commit forever to that body" is the choice he has spent his life avoiding.
 
-The film should stage these as real institutional facts, not as villainy. Mars is not cruel. The regulations are old and considered. They are simply not designed for this case — the rarest case, the astronaut returning from the founding mission. And they will not be rewritten for him.
+The film should stage these as real institutional facts, not as villainy. Mars is not cruel. The regulations are old and considered. They are simply not designed for this case — the rarest case, the astronaut returning from the founding mission, wanting the one body Mars does not make. And they will not be rewritten for him.
 
 ## The demonstration scene (Act 2)
 
