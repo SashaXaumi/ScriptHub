@@ -2,9 +2,7 @@
 
 ## Name
 
-**ARES III.** First crewed Mars mission. Ares I (2046) and Ares II (2047) were unmanned cargo missions that pre-positioned habitats, equipment, and return fuel on the Martian surface. Ares III carries the crew to meet that infrastructure.
-
-> Note: this naming echoes The Martian. See `open-questions.md`.
+**COLUMBIA III.** First crewed Mars mission. Columbia I (2046) and Columbia II (2047) were unmanned cargo missions that pre-positioned habitats, equipment, and return fuel on the Martian surface. Columbia III carries the crew to meet that infrastructure.
 
 ## Configuration
 

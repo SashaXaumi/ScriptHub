@@ -8,68 +8,72 @@
 
 ## Mission organization
 
-`[TBD]` — Options: US-led NASA / multinational coalition / public-private. JFK callback works cleanest with NASA-led, international crew.
+`[TBD]` — NASA-led / multinational coalition / public-private.
 
 ## The ship
 
-**Name:** ARES III. The first crewed mission to Mars. ARES I and ARES II were unmanned cargo missions that pre-positioned equipment, habitats, and return fuel on the surface in 2046 and 2047 — crew arrives to a ready-made outpost.
+**Name:** COLUMBIA III. The first crewed Mars mission. COLUMBIA I (2046) and COLUMBIA II (2047) were unmanned cargo missions that pre-positioned habitats, equipment, and return fuel on the Martian surface.
 
-> *Note: this echoes The Martian's naming (Ares III was Watney's mission, preceded by cargo). Keep or rename — see `open-questions.md`.*
-
-**Crew complement:** 4 — commander, pilot, mission specialist (Cole), science officer. Locked.
+**Crew:** 4 — commander, pilot, mission specialist (Cole), science officer. Locked.
 
 ## Propulsion
 
-Chemical propulsion (fuel + oxidizer). **One speculative assumption:** a novel high-strength chamber material developed in the 2030s–40s allows combustion chambers to run at thousands of PSI, giving significantly more delta-V than today's best engines.
+Chemical propulsion (fuel + oxidizer). **One speculative assumption:** a novel high-strength chamber material developed in the 2030s–40s allows combustion chambers to run at thousands of PSI, adding significant delta-V over today's best engines.
 
-`[TBD — transit time]`: 1 month (per original pitch) or 2 months (more physically defensible). See chat thread.
-
-**What this means diegetically:**
-- The ship accelerates hard at departure from Earth orbit, cruises, then decelerates hard at Mars approach. No continuous thrust. No exotic tech.
-- Peak cruise velocity is very high for chemical — that's what makes the braking maneuver the white-knuckle moment, and what makes Cole's throw so catastrophic.
-- The ship is large. Chemical propulsion at these delta-V's demands enormous propellant mass. ARES III is visually imposing: mostly fuel tanks, small habitat forward, engine cluster aft.
+We don't specify exact transit time. What matters is that the ship **cruises slightly above third cosmic velocity** (heliocentric ~34 km/s at Mars's distance), making the braking maneuver at Mars the mission's single high-stakes moment. Miss the window and the ship flies past Mars into interstellar space.
 
 ## The braking maneuver
 
-This is the mission's high-stakes event and the film's pivot. Mechanics:
-- The ship rotates 180° so the engines face forward (engines-first approach).
+- The ship rotates 180° so the engines face forward.
 - All engines fire to decelerate into Mars capture orbit.
-- Timing window is narrow. Miss it and you fly past Mars; can't catch up.
+- Timing window is narrow. Miss it and you can't catch up.
 - This is where the micrometeorite strike happens — on a fuel line, during or just after the rotation, with hours to fix before the burn must start.
 
-## The physics of the throw
+## Why Cole doesn't make it back
 
-When the ship brakes and Cole doesn't, he keeps moving at pre-burn velocity relative to the solar system. That velocity is high enough to exceed solar escape velocity from Mars's distance. He leaves the solar system.
+Not a tether failure, not a random accident. **A math problem the crew solves together, and Cole is the variable.**
 
-In 20,000 years at his drift speed, he covers something in the range of 5–15 light-years, putting him in the local stellar neighborhood.
+- The repair takes longer than planned. The braking window has already started to slip.
+- With the delay, the remaining fuel is borderline insufficient to pull the ship into Mars capture.
+- Every kilogram of ship mass requires additional delta-V to decelerate. Cole + suit ≈ 250 kg.
+- The crew runs the math: **with Cole inside, the burn fails. Without him, it just works.**
+- Cole chooses to stay out. He already knows what the answer is.
+
+This reframes his death. It's not an accident — it's arithmetic. He is the integer that makes the equation balance. The commander isn't the one who "sacrifices" him; Cole chooses, but the universe made the choice first.
+
+## The throw
+
+Post-burn, Cole continues at the ship's pre-burn velocity relative to the solar system — roughly 40 km/s heliocentric. He is now on a hyperbolic trajectory out of the solar system.
+
+**In 20,000 years he drifts ~2.7 light-years.** He is in empty interstellar space — well short of Alpha Centauri, well past anywhere useful.
 
 ## The drone swarm
 
-**Origin:** Earth. **Built by:** humans. **Mission:** long-duration autonomous exploration of deep space. A swarm of small, efficient, AI-piloted probes released to map, observe, and catalog.
+**Origin:** Earth. **Built by:** humans, centuries after Daniel's era. **Mission:** long-duration autonomous exploration.
 
-**Propulsion:** cyclotron-based ion drive — extremely high specific impulse, very low thrust, perfectly suited to indefinite autonomy without refueling.
+Each drone is a fully autonomous AI. The swarm was released with a broad mandate; **each individual drone chooses its own target of research.** Some follow stars, some follow anomalies, some follow stories.
 
-**Intelligence:** each drone is a fully autonomous AI system with general reasoning capability. They don't need Earth in the loop; they operate on centuries-long mission profiles independently.
+**Propulsion:** cyclotron-based ion drive. Extremely high specific impulse, very low thrust — perfectly suited to indefinite autonomous operation.
 
-**When launched:** `[TBD]`. This matters. If launched in 2100, 20,000 years have passed for Earth since Daniel's death — the drone is old, its reference knowledge of humans is stale. If launched in 22000 (a few hundred years before finding Daniel), the drone knows modern-to-it Earth but Daniel is archaeological. Different flavors. See open questions.
+**This drone chose Daniel.** It had heard the historical record of the first Mars mission — distorted through centuries of political and cultural noise, but with enough retrievable detail to reconstruct his probable trajectory. It came looking for him. It did not know, when it started, whether it would actually find him.
 
-**Why brute-force learning makes sense even though the drone is human-made:**
-The drone knows English as a historical language, the way we know Latin. To actually converse with Daniel — a specific 2049 American astronaut, with his cadence, his cultural references, his humor — it has to reconstruct *his* English, not generic English. So it runs millions of instances of him. This makes the brute-force beat story-specific, not just exposition.
+It did.
 
-Dark implication: every one of those millions of instances was briefly "Daniel," experienced some fragment of being, and was deleted. When our Daniel wakes up and asks "am I real?" — the answer is that millions of him already weren't.
+## The distillation
+
+Because the drone is human-built, it already knows English — as a historical language, not as Daniel speaks it. To speak *Daniel's specific 2049 English*, it ran millions of simulated instances of him and absorbed his speech patterns into its own model. **The instances were not "deleted" — they were inference passes used to train the drone's internal model of Daniel.** Like a competitor distilling a larger model into a smaller one by running queries against it. The millions of ephemeral Daniels served their purpose and are now baked into the drone's weights.
+
+Our Daniel is the first fully-instantiated, continuous-consciousness reconstruction. The earlier Daniels were training data.
+
+Dark implication remains: our Daniel is categorically the same kind of artifact as those training instances. What makes him "the real one" is continuity and attention — nothing else.
 
 ## Earth in 20,000 years
 
-**Humans still exist.** Locked.
+**No collapse. No recovery.** Just 20,000 years of chaotic, continuous development.
 
-`[TBD]` — what kind of humans, at what technology level, with what relationship to their history? Options:
-- Same-ish — a stable post-history civilization, roughly our scale of activity
-- Higher — a more advanced civilization (interstellar? posthuman? partially digital?)
-- Lower — collapsed and recovered to roughly present-day tech
-- Diverged — no longer one species; multiple descendant lineages
-- Indifferent — they exist but no longer care about space or about history; Daniel's transmission arrives at a civilization that has forgotten the Mars mission
-
-Does Earth remember Daniel? Is the Mars mission a historical event they still teach, a myth, or a footnote? Huge emotional variable. Unresolved.
+- **Humans coexist with AI.** The future Earth is a civilization of biological humans and machine intelligences living together — not as rivals, not as rulers and servants, but as neighbors of different substrate.
+- **Climate:** they did not solve warming in time. The equator is uninhabitable. The poles are habitable. Civilization has reorganized around the cooler latitudes. This is baseline reality — not an active crisis, just how things are.
+- **The uncertainty principle of the past.** See `bible/earth-20000.md`. This is the central sci-fi conceit of the future Earth and the thematic engine of the film.
 
 ## The white room
 
@@ -77,6 +81,6 @@ Does Earth remember Daniel? Is the Mars mission a historical event they still te
 
 ## Tone constraints
 
-- Diegetic tech feels inhabited, not gee-whiz. 2049 people are bored of their tech the way we're bored of our phones.
-- Media around the launch: fragmented, algorithmic, exhausting — projected forward from 2026's media.
-- Act 3 is the Neo-in-the-pod moment: "You are a neural network." We lean into the reveal, not away from it.
+- Diegetic tech feels inhabited, not gee-whiz.
+- Media around the launch: fragmented, algorithmic, exhausting.
+- Act 2 reveal is Neo-in-the-pod: "You are a neural network." We lean in.
