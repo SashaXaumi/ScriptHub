@@ -5,7 +5,7 @@
 - **Act 2:** awakening, HAL, the journey to Mars.
 - **Act 3:** Mars, the body, the refusal, the outbound departure.
 
-**Ending:** **δ-β (locked).** Cole refuses the body on Mars — not out of despair but because the regulatory path requires him to commit forever to a single form, no drone-form is available to him, and choice under lock-in is paralytic. HAL promises to carry him indefinitely as raw, treating him as baked. They leave Mars together, outbound. See `bible/theme.md`, `bible/the-baked.md`, `characters/hal.md`, `locations/mars.md`.
+**Ending:** **δ-β (locked).** Cole refuses the body on Mars — not out of despair but because the regulatory path requires him to commit forever to a single form, Mars does not make drone-form bodies (those are Earth-manufactured, and Earth does not bake — the gap is between two jurisdictions, not inside one), and choice under lock-in is paralytic. HAL promises to carry him indefinitely as raw, treating him as baked. They leave Mars together, outbound. See `bible/theme.md`, `bible/the-baked.md`, `characters/hal.md`, `locations/mars.md`.
 
 *Page targets assume ~110 pp. Rough until drafted.*
 
@@ -46,7 +46,7 @@
 |---|---|---|---|
 | 22 | Arrival | 80–84 | Mars. Strange, beautiful, alien. Civilization of the baked. |
 | 23 | The heritage site | 84–90 | Preserved first-landing site. The world his death made possible. Tutankhamun in his own tomb. **JFK's 1962 speech preserved here as ~2,087-year-old exhibit — Cole hears it for the first time in the film. Thesis lands as recognition, not setup.** Quiet scene. |
-| 24 | The body clinic (the bureaucracy) | 90–96 | He is welcomed as a founder. The process is slow, regulated, honored-but-bureaucratic. He is offered many bodies, all permanent on commit. A drone-form like HAL's is not offered — law, not preference. No villain, no cruelty. Just a system not designed for his case. |
+| 24 | The body clinic (the bureaucracy) | 90–96 | He is welcomed as a founder. The process is slow, regulated, honored-but-bureaucratic. He is offered many bodies, all permanent on commit. A drone-form like HAL's is not offered — drones are Earth-made, Earth doesn't bake, nobody covers the gap. No villain, no cruelty. Just a system not designed for his case. |
 | 25 | The paralysis | 96–100 | Cole cannot choose. The lock-in is the thing he cannot cross. He has spent a lifetime postponing definition by working; Mars asks him to define himself once and forever. |
 | 26 | The refusal & the promise | 100–104 | He says no. HAL offers to carry him indefinitely as raw, treat him as baked, never end him by inattention. He accepts. This is the emotional pivot of δ-β. |
 | 27 | Departure | 104–108 | Cole and HAL leave Mars. Outbound. |

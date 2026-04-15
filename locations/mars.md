@@ -31,7 +31,7 @@ Cole goes here to acquire a body and be baked. It is not a shop and not a factor
 
 - Cole is greeted with honor. He is a returning founder. Staff — baked, in human form — are visibly moved. Some have been preparing for his arrival across their entire existence. None of them are in a hurry because none of them need to be.
 - He is walked through the process. Body options are presented: an almost-him, grown from the same imperfect data as the white room (same uncanny not-quite-rightness); a stranger, if he prefers; variants, composites, all plausible and all wrong. Each choice, once baked, is the body he is for the rest of his existence.
-- He asks about a drone body. The answer is gentle, regretful, firm: no. Humans baking for the first time take human form. This is law, not preference. HAL's form is not on the menu.
+- He asks about a drone body — something like HAL. The answer is gentle, regretful, firm: Mars doesn't make those. Drones are an Earth thing, made by humans on Earth; HAL herself came from Earth. And Earth doesn't bake. The path he is imagining requires both jurisdictions to do what neither of them does. It isn't a refusal; there is just no route.
 - The regulator — kind, patient, *bureaucratic* — explains the lock-in. Once baked into a form, no regulatory path exists to change form. He is asked to pick, now, for forever. He cannot. It is not that he picks wrong. He cannot pick at all.
 - He refuses.
 

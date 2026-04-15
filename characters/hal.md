@@ -13,7 +13,7 @@ Before the naming moment, her dialogue cue in the script is FEMALE VOICE or DRON
 
 ## Identity
 
-A small autonomous AI probe. **Baked.** Part of a swarm launched from ~36th- or 37th-century Earth (~1,500–1,800 years after Cole) for long-duration deep-space exploration.
+A small autonomous AI probe. **Baked.** **Earth-made** — hardware, software, and consciousness architecture all built by humans on Earth, ~1,500–1,800 years after Cole, and launched as part of a deep-space exploration swarm. She is a pure man-made creature. Mars did not make her; Mars does not make drones. This matters for Act 3: when Cole asks about a drone body for himself, the answer isn't "Mars forbids it" but "Mars doesn't do this — drones are from Earth, and Earth doesn't bake." The gap between jurisdictions is the obstacle, not a rule.
 
 Each drone in the swarm is fully autonomous and chooses its own research target. Our drone chose Daniel.
 

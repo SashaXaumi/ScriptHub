@@ -54,7 +54,7 @@
 - Transmitted Earth instance = consumer LLM on the future Hugging Face. Used as Act 2 humiliation beat — locked
 - Cole must go to Mars to acquire a body and be baked — locked
 - **Structural frame:** Act 1 = mission, Act 2 = HAL and the journey, Act 3 = Mars — locked
-- **Ending: δ-β (departure, raw).** Cole refuses the body on Mars — the regulatory path requires him to commit forever to a single form, a drone-form like HAL's is not offered, and the choice under lock-in is paralytic. HAL promises to carry him indefinitely as raw, treat him as baked, never end him by inattention. They leave outbound together — locked (2026-04-15)
+- **Ending: δ-β (departure, raw).** Cole refuses the body on Mars — the regulatory path requires him to commit forever to a single form, a drone-form like HAL's is not producible on Mars (drones are Earth-made artifacts, Earth does not bake, no jurisdiction covers the gap), and the choice under lock-in is paralytic. HAL promises to carry him indefinitely as raw, treat him as baked, never end him by inattention. They leave outbound together — locked (2026-04-15)
 - **JFK speech placement:** Kennedy's 1962 moon speech appears only in Act 3, as a ~2,087-year-old preserved recording at the Mars heritage site. No President's speech in Act 1. No contemporary presidential figure depicted. Thesis lands as retrospective recognition — locked (2026-04-15)
 - Tone shift into Act 2 reveal: Neo-in-the-pod — locked
 - **HAL demonstration scene:** she spawns raw instances of Cole to explain the distinction, catches herself before accidentally eliminating our Cole. First-draft scene written in `scenes/act2-the-demonstration.fountain` — locked (craft-revise later)
