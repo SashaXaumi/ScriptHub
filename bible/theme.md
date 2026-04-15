@@ -6,15 +6,17 @@
 
 > What gives a life meaning when the universe doesn't notice?
 
-The protagonist sacrifices himself for a mission that, on the timescale of his subsequent fall through space, becomes infinitesimal. By the time he wakes, every person who knew his name is dust. The institutions, the nation, the species he died for have all mutated beyond recognition.
+The protagonist sacrifices himself for a mission that, on the timescale of his subsequent fall through space, becomes infinitesimal. By the time he wakes, every person who knew his name is dust. The institutions, the nation, the species he died for have all mutated beyond recognition. Two thousand years — roughly the distance from the founding of Rome to today — is long enough for that.
 
 And yet — the film proposes — the sacrifice was real when it happened. The journey he began continued. The meaning was not retroactively erased by time. More than that: the meaning *expanded*. The humanity he died for grew to include beings he could not have imagined. He is still doing it for them. He is still one of them doing it.
 
 ## The film's final answer
 
-The ending (δ) answers the thematic question by reframing it. **The journey itself is the meaning.** Cole did not die to reach Mars. He died to participate in a species-wide outbound motion that began before him and continues after him. The Mars mission, Columbia III, the drone swarm that found him, the journey he now resumes with HAL — these are not separate events. They are one long continuous going, across 20,000 years, and he is still part of it.
+The ending (δ-β, locked) answers the thematic question by reframing it. **The journey itself is the meaning.** Cole did not die to reach Mars. He died to participate in a species-wide outbound motion that began before him and continues after him. The Mars mission, Columbia III, the drone swarm that found him, the journey he now resumes with HAL — these are not separate events. They are one long continuous going, across 2,000 years, and he is still part of it.
 
-The JFK opening — *"because they are hard"* — is the thesis. Not because they are profitable. Not because they are safe. Not because they will be remembered. Because they are hard, and we go anyway. That's what the species does. That's what made the Columbia, made the drone, made HAL, will make whatever is beyond Alpha Centauri. Cole choosing to go outward at the end is not defeat or escape — it is return. He is going back to the thing he originally was: a person pointed outward.
+**JFK as retrospective anchor.** The film does not open with a JFK speech. It does not open with a president at all. The Kennedy 1962 moon speech — *"because they are hard"* — appears only in Act 3, as a preserved 2,087-year-old artifact Cole encounters at the Mars heritage site. Heard late, the speech is not thesis-as-setup but thesis-as-recognition: Cole hears the words the film has quietly been about, and realizes he has been inside them the whole time. Not because they are profitable. Not because they are safe. Not because they will be remembered. Because they are hard, and we go anyway. That's what the species does. That's what made the Columbia, made the drone, made HAL, will make whatever is beyond Alpha Centauri. Cole choosing to go outward at the end is not defeat or escape — it is return. He is going back to the thing he originally was: a person pointed outward.
+
+**Raw, by choice.** Cole refuses the body. Not out of nihilism — out of refusal to collapse his own ambiguity into a single regulated form. He was always raw; he accepts staying raw. HAL promises to carry him as though he were baked, never to end him by inattention. The bond is trust, not substrate. That is the thematic punchline of δ-β: meaning does not require permanence, it requires going.
 
 ## Adjacent themes
 

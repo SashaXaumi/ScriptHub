@@ -22,7 +22,7 @@ He is not the commander. He is the second-most-experienced person on the ship, b
 
 ## Family
 
-Estranged. Divorced years ago, no kids, parents dead. The mission is what he has. When he dies, no one on Earth mourns him personally — only a nation mourns a hero. The 20,000-year jump hits differently when home was already abstract for him.
+Estranged. Divorced years ago, no kids, parents dead. The mission is what he has. When he dies, no one on Earth mourns him personally — only a nation mourns a hero. The 2,000-year jump hits differently when home was already abstract for him.
 
 The ex-wife is a candidate to appear, briefly, in Act 1 — a phone call he doesn't make, or a news segment that references her. Or nothing. Decide when we outline Act 1 scenes.
 
@@ -33,6 +33,7 @@ His estrangement is not angry; it is the quiet kind. He is not a bad man. He is 
 - **What he wants:** to do something that will outlast him.
 - **What he needs:** to accept that meaning doesn't require permanence.
 - **The film's irony:** he gets exactly what he wants — he becomes the most outlasting human in history. And it doesn't help.
+- **Why he refuses the body (Act 3):** offered a permanent form, he cannot choose one. His life has been spent postponing definition by working. Mars asks him to define himself once and forever. He says no. He accepts raw existence on HAL's trust instead. He has always been raw. He was raw as an astronaut, raw as a corpse, raw in the white room. That lineage is the thing he keeps being.
 
 ## Voice
 

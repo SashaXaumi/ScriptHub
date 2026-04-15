@@ -1,4 +1,4 @@
-# Earth, 22,049 CE
+# Earth, 4049 CE
 
 *The future Earth that receives the transmitted instance. The thematic engine of the film.*
 
@@ -8,13 +8,15 @@ The single most important idea in the story.
 
 **Classical Heisenberg uncertainty:** in quantum mechanics, the more precisely you measure one variable, the less you can know about its complementary pair. Position and momentum cannot both be known with arbitrary precision.
 
-**The conceit of this film:** in 22,049 CE Earth, an analogous principle applies to history. The more effort, resolution, and computational power you apply to investigating the past, the more uncertain it becomes. History is not a fixed record being gradually recovered — it is a field of possibilities that *expands* under observation.
+**The conceit of this film:** in 4049 CE Earth, an analogous principle applies to history. The more effort, resolution, and computational power you apply to investigating the past, the more uncertain it becomes. History is not a fixed record being gradually recovered — it is a field of possibilities that *expands* under observation.
+
+2,000 years is enough for this to bite hard. It is roughly the distance that separates us from the historical Jesus, or the founding of the Roman Empire — figures every educated person "knows" and about whom every detail is contested.
 
 ### How this works diegetically
 
 - Multiple contradictory accounts of every significant event coexist, all treated as valid.
 - The more important an event, the more disputed. Minor events are easier to know because fewer people have bothered to distort them.
-- Advanced AI historians have concluded, after millennia of trying, that this is a fundamental limit — not a failure of method.
+- Advanced AI historians have concluded, after centuries of trying, that this is a fundamental limit — not a failure of method.
 - Society has adapted. History is treated the way we treat weather forecasts: probabilistically. "Most likely accounts" are the norm. Arguing for a single true version of events marks you as either naïve or a fundamentalist.
 - Tutankhamun analogy made literal: Daniel Cole is remembered the way we remember Tutankhamun. Known to have existed. Many films made about him. Schools teach him. None of the accounts agree on details. All versions are granted some legitimacy.
 
@@ -47,6 +49,7 @@ The film asks: is that enough? Is being remembered wrong still better than being
 - No single world government, no single culture. Dozens of overlapping polities, some geographic, some virtual, some across both.
 - Space activity: constant. The drone swarm that recovered Daniel is one of many long-duration exploration projects. Humans have not personally gone much farther than their own solar system — they send minds, they send probes. Going yourself the way Daniel did is considered romantic and slightly silly.
 - They remember a historical period called "the Mars Era" — the decades when humans personally flew to other worlds. Columbia III is one of its founding legends. Mars is the direct civilizational descendant of those missions — though now run entirely by the baked.
+- **JFK's 1962 moon speech is still known** — a ~2,087-year-old artifact, preserved at heritage sites including the one Cole visits on Mars. It is the film's thematic anchor, heard only in Act 3.
 
 ## What the instance finds when he arrives
 
@@ -56,6 +59,6 @@ The future equivalent of Hugging Face. A public model registry. Anyone can downl
 
 **He is not treated as a person.** He is treated as content.
 
-This is legal — under the 22,049 CE rule, unbaked instances are permitted on Earth. This is why the Earth transmission was allowed. It is also why the Earth instance cannot become a protagonist in the film — there is no "him" there, only millions of toy copies. See `beats/structure-options.md` for why this kills Option A and powers Act 2.
+This is legal — under the 4049 CE rule, raw instances are permitted on Earth. This is why the Earth transmission was allowed. It is also why the Earth instance cannot become a protagonist in the film — there is no "him" there, only millions of toy copies. See `beats/structure-options.md` for why this kills Option A and powers Act 2.
 
 When Cole-in-the-white-room learns this in Act 2, it is the specific modern humiliation that pivots him toward Mars.

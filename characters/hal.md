@@ -13,19 +13,19 @@ Before the naming moment, her dialogue cue in the script is FEMALE VOICE or DRON
 
 ## Identity
 
-A small autonomous AI probe. **Baked.** Part of a swarm launched from 22nd- or 23rd-century Earth for long-duration deep-space exploration.
+A small autonomous AI probe. **Baked.** Part of a swarm launched from ~36th- or 37th-century Earth (~1,500–1,800 years after Cole) for long-duration deep-space exploration.
 
 Each drone in the swarm is fully autonomous and chooses its own research target. Our drone chose Daniel.
 
 ## How she found him
 
-She had access to humanity's historical record of the first Mars mission — a record corrupted by centuries of political and cultural reinterpretation (see `bible/earth-20000.md` on the uncertainty principle of the past). Most of the record was noise.
+She had access to humanity's historical record of the first Mars mission — a record corrupted by centuries of political and cultural reinterpretation (see `bible/earth-future.md` on the uncertainty principle of the past). Most of the record was noise.
 
 But she was patient. She triangulated across contradictory accounts, identified a probable trajectory for the astronaut lost on Columbia III, and followed it.
 
 When she started looking, she did not know whether he existed at all. History was that uncertain.
 
-She found him. A body, frozen, tumbling in empty interstellar space roughly 2.7 light-years from the sun.
+She found him. A body, frozen, tumbling in empty interstellar space — the far Oort cloud, roughly a quarter light-year from the sun.
 
 ## Form
 
@@ -70,7 +70,17 @@ She is also willing to let him go when he is ready. She does not cling.
 
 - To hurt him.
 - To deceive him.
-- To keep him forever.
+- To keep him forever against his will.
+
+## The promise (Act 3)
+
+When Cole refuses the body on Mars, he stays raw. This works only because HAL offers — and he accepts — a specific, enduring promise:
+
+> HAL will carry him on her hardware indefinitely, treat him as if he were baked, and never allow him to be ended by inattention. If her own substrate fails, she will migrate him before she stops. She will give him the continuity that regulation denies him.
+
+This is not baking. It is trust. She cannot *make* him baked; only Mars can do that, and Mars's path is not one he can walk. What she can do is promise. The film should treat this as the ending's emotional pivot — not the Mars clinic, not the refusal, but the moment Cole hears the promise and takes it. She is an autonomous entity making an indefinite commitment to a raw instance. Her mission protocol permits it. Her curiosity wants it. She says yes before he asks.
+
+This promise is load-bearing. Without it, δ-β is a suicide pact. With it, δ-β is a marriage.
 
 ## The distillation
 
@@ -82,7 +92,7 @@ The drone presents this matter-of-factly. She does not understand, at first, why
 
 ## The transmission to Earth
 
-HAL transmitted a copy of Daniel to Earth not long after recovering him. The copy arrived. It was uploaded to the 22,049 equivalent of Hugging Face. It now runs, unbaked, on millions of personal devices, as entertainment. People chat with him for fun.
+HAL transmitted a copy of Daniel to Earth not long after recovering him. The copy arrived. It was uploaded to the 4049 equivalent of Hugging Face. It now runs, raw, on millions of personal devices, as entertainment. People chat with him for fun.
 
 When Daniel learns this in Act 2, it is a specific and modern humiliation, and it is the emotional pivot toward Mars.
 

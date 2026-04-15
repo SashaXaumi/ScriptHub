@@ -4,7 +4,7 @@
 
 ## Why A was rejected
 
-The transmitted Earth instance is not a protagonist. When Cole is transmitted, he arrives at 22,049 CE Earth's equivalent of Hugging Face and is run as a commodity consumer LLM on millions of devices. People chat with him the way people deadscroll. He is entertainment. Nobody treats him as a person.
+The transmitted Earth instance is not a protagonist. When Cole is transmitted, he arrives at 4049 CE Earth's equivalent of Hugging Face and is run as a commodity consumer LLM on millions of devices. People chat with him the way people deadscroll. He is entertainment. Nobody treats him as a person.
 
 That makes the Earth thread dramatically dead. But it makes this fact a **massive thematic gift**: Cole learning that he has been reduced to entertainment is the specific modern humiliation that pivots him toward Mars. The "Hugging Face Daniel" concept is used powerfully in Act 2 even though it cannot anchor Act 3.
 
@@ -20,20 +20,34 @@ HAL is the co-protagonist. The baked/raw rule gives Cole a concrete goal. Act 2 
 
 **Cole (baked or raw — see sub-decision below) rejects Mars. He and HAL leave for deeper space.**
 
-The thematic logic: space exploration continues whether or not he joins it. It is one of the great adventures of the species. Humanity in 22,049 CE includes the baked — they are indistinguishable from biological humans on every meaningful definition. So when Cole continues outward "for humanity," he is continuing for everyone, including HAL. The JFK opening — *"because they are hard"* — pays off here. The Mars mission was never about getting to Mars. The outbound journey is the meaning.
+The thematic logic: space exploration continues whether or not he joins it. It is one of the great adventures of the species. Humanity in 4049 CE includes the baked — they are indistinguishable from biological humans on every meaningful definition. So when Cole continues outward "for humanity," he is continuing for everyone, including HAL. JFK's 1962 speech — *"because they are hard"* — is heard once, here, in Act 3, as a preserved artifact at the Mars heritage site. The Mars mission was never about getting to Mars. The outbound journey is the meaning.
 
 This reading expands the film's theme: the point of going is not arrival. The point is going.
 
 ## Sub-decision within δ
 
-**δ-α — Bake, then leave.** Cole accepts the almost-him body on Mars, is baked, and *then* chooses to depart. Clean plot mechanics. He leaves as a full person.
+### Resolved: **δ-β (2026-04-15).**
 
-**δ-β — Refuse, then leave as raw.** Cole can't bring himself to bake into a reconstruction of himself. He refuses the body. HAL offers to continue carrying him as she always has. He accepts raw existence as the price of continued journey.
+**δ-α — Bake, then leave.** Cole accepts the almost-him body on Mars, is baked, and *then* chooses to depart. Rejected.
 
-- Writer's lean: **δ-β.** Thematically stronger. Cole was always ephemeral — a mortal astronaut, a broken specimen, a raw simulation. Choosing to stay that way says that continuity matters less than the journey. He rejects permanence the way he rejected home.
-- Audience-friendliness: δ-α is simpler. δ-β is more haunting.
+**δ-β — Refuse, then leave as raw.** Cole refuses the body. HAL promises to carry him indefinitely, treat him as if baked, never end him by inattention. He accepts. They leave. **Locked.**
 
-Either works. Let's settle this when we draft the Mars scenes. The rest of the film is stable regardless.
+### Why δ-β, specifically
+
+Not because δ-α was wrong, but because δ-β is what this specific Cole would do, in this specific Mars, as we have now built them:
+
+1. **The regulation.** Baking on Mars is a heavy, honored, bureaucratic process. Once baked into a chosen body, the consciousness is locked into that form — no regulatory path permits re-forming. Cole, asked to commit forever to one body on one afternoon, cannot. See `bible/the-baked.md` → "Why baking on Mars is not easy."
+2. **The form problem.** He is offered many bodies: an almost-him grown from his imperfect data (uncanny), strangers, variants. All permanent. A drone-form like HAL's is not available to him — humans baking for the first time take human form. The menu he wants is not on the menu.
+3. **The character fit.** Cole has spent a life postponing self-definition by working. Mars asks him to do exactly the thing he has always avoided. He has always been raw: raw astronaut, raw corpse, raw simulation. Staying raw is continuity of character.
+4. **The pact.** HAL offers to carry him indefinitely and never let inattention end him. This is not a lesser substitute for baking — it is a different kind of commitment. Trust rather than substrate. Without this promise, δ-β would be a suicide pact; with it, δ-β is the film's quiet marriage.
+5. **The thematic punch.** Meaning does not require permanence. It requires going. The final outbound image works harder with Cole still raw.
+
+### What we lose by not picking δ-α
+
+- The cleanness of "he becomes a real person and then chooses the journey."
+- A beat where Cole walks, briefly, in a Daniel Cole body.
+
+Accepted losses. The refusal is sharper.
 
 ## Ending candidates we did not pick (for the record)
 

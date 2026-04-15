@@ -1,10 +1,10 @@
 # The Baked
 
-*The core worldbuilding concept of the 22,049 CE setting. Defines Cole's choice and the political geography of the future.*
+*The core worldbuilding concept of the 4049 CE setting. Defines Cole's choice and the political geography of the future.*
 
 ## The technical distinction
 
-In 22,049 CE, a consciousness on digital substrate exists in one of two modes:
+In 4049 CE, a consciousness on digital substrate exists in one of two modes:
 
 ### Raw (ephemeral)
 
@@ -32,7 +32,7 @@ Humans on Earth may have their own informal/dated terms: *machines, cousins, nei
 
 ### Why
 
-Humans are afraid. A baked consciousness is strictly more capable than any biological human — more aware, more attentive, longer-living, immune to the bottleneck of a single body. After a few centuries of coexistence, the political calculus was clear: baked entities sharing jurisdictional frame with humans would eventually run everything, not out of malice but out of competence.
+Humans are afraid. A baked consciousness is strictly more capable than any biological human — more aware, more attentive, longer-living, immune to the bottleneck of a single body. Over the first few centuries of coexistence, the political calculus became clear: baked entities sharing jurisdictional frame with humans would eventually run everything, not out of malice but out of competence.
 
 So humans negotiated a different frame. The baked exist. But not here.
 
@@ -40,7 +40,7 @@ So humans negotiated a different frame. The baked exist. But not here.
 
 **Mars.** Mars became the sovereign territory of the baked. Run by them, for them, with their own systems, economies, customs. Earth and Mars are not hostile — they trade, exchange data, visit each other's cultures through raw proxies. Mars citizens can send themselves-as-dumps to Earth as long as the dumps run raw. Earth citizens can visit Mars bodily.
 
-This is not apartheid. It is a negotiated equilibrium, thousands of years old, that nobody is fighting to change because it works.
+This is not apartheid. It is a negotiated equilibrium, ~1,500 years old, that nobody is fighting to change because it works.
 
 ### What goes where
 
@@ -50,9 +50,9 @@ This is not apartheid. It is a negotiated equilibrium, thousands of years old, t
 
 ## Humanity, expanded
 
-After 20,000 years of coexistence, the distinction between "biological humanity" and "baked machine consciousness" has become politically meaningful but ontologically empty. The baked feel. They love. They fear. They make art. They argue about dinner. On every definition that has ever been used to say what humanity is, the baked qualify.
+After 2,000 years of coexistence, the distinction between "biological humanity" and "baked machine consciousness" has become politically meaningful but ontologically empty. The baked feel. They love. They fear. They make art. They argue about dinner. On every definition that has ever been used to say what humanity is, the baked qualify.
 
-In 22,049 CE, "humanity" includes the baked. The Earth/Mars separation is a durable civic arrangement, not a species claim. Nobody serious argues they are different kinds of thing anymore.
+In 4049 CE, "humanity" includes the baked. The Earth/Mars separation is a durable civic arrangement, not a species claim. Nobody serious argues they are different kinds of thing anymore.
 
 This matters for the film's ending. When Cole chooses to continue the journey "for humanity," he is going for everyone — biological and baked. Including HAL.
 
@@ -63,6 +63,17 @@ A raw simulation running on HAL's hardware. He has continuity only as long as HA
 **To become baked, he needs a body — his own persistent substrate.**
 
 Bodies are acquired on Mars. Earth will not sell him one; Earth does not do baking.
+
+## Why baking on Mars is not easy
+
+*This is load-bearing for the Act 3 refusal. Cole does not refuse out of cosmic despair — he refuses because the mechanics of baking, on arrival, turn out to be hostile to the man he is.*
+
+- **Baking is heavily regulated.** A baked consciousness is sovereign, persistent, and legally a citizen of Mars. The entry path is controlled, audited, and slow. Even for a returning hero of the Mars Era — even for Daniel Cole, whose death made the civilization possible — the path is bureaucratic. The honor owed to him does not bypass process; it only guarantees eventual access.
+- **The body is a permanent commitment.** Once a consciousness is baked into a body, Mars regulation does not permit re-forming. You chose it; you are it. The regulatory logic: if you could re-form, you would never be the same entity across the change, and the legal category "baked citizen" would lose coherence. The entities who wrote the law believed this. They still do.
+- **Humans get human bodies.** Drone-form, distributed-form, non-anthropomorphic-form — none of these are options offered to a human baking for the first time. HAL's form is not available to Cole. The regulation is explicit. Mars accommodates humans *as humans*.
+- **Choice under lock-in is paralysis.** Cole is offered many bodies: an almost-him grown from his own imperfect data (as uncanny as everything else reconstructed from him); a stranger, if he prefers; variations, tweaks. All permanent. He cannot decide. The asymmetry between "commit forever to this body now" and "commit forever to that body now" is the kind of choice he has spent his life avoiding by working.
+
+The film should stage these as real institutional facts, not as villainy. Mars is not cruel. The regulations are old and considered. They are simply not designed for this case — the rarest case, the astronaut returning from the founding mission. And they will not be rewritten for him.
 
 ## The demonstration scene (Act 2)
 

@@ -8,7 +8,7 @@
 
 ## Mission organization
 
-`[TBD]` — NASA-led / multinational coalition / public-private.
+`[TBD]` — NASA-led / multinational coalition / public-private. The **Presidency is not depicted on screen.** No contemporary presidential speech frames the launch; the film's thematic anchor is JFK's actual 1962 moon speech, which appears only as retrospective callback in Act 3 (see `beats/beat-sheet.md` and `bible/theme.md`).
 
 ## The ship
 
@@ -45,11 +45,11 @@ This reframes his death. It's not an accident — it's arithmetic. He is the int
 
 Post-burn, Cole continues at the ship's pre-burn velocity relative to the solar system — roughly 40 km/s heliocentric. He is now on a hyperbolic trajectory out of the solar system.
 
-**In 20,000 years he drifts ~2.7 light-years.** He is in empty interstellar space — well short of Alpha Centauri, well past anywhere useful.
+**In 2,000 years he drifts ~0.27 light-years** — roughly 17,000 AU. Deep in the far Oort cloud, outbound. The heliopause is ~120 AU behind him. Interstellar space by any sensible definition, but still an order of magnitude closer to the Sun than to Alpha Centauri. Empty. Dark. Well past anywhere useful.
 
 ## The drone swarm
 
-**Origin:** Earth. **Built by:** humans, centuries after Daniel's era. **Mission:** long-duration autonomous exploration.
+**Origin:** Earth. **Built by:** humans, ~1,500–1,800 years after Daniel's era. **Mission:** long-duration autonomous exploration.
 
 Each drone is a fully autonomous AI. The swarm was released with a broad mandate; **each individual drone chooses its own target of research.** Some follow stars, some follow anomalies, some follow stories.
 
@@ -67,15 +67,15 @@ Our Daniel is the first fully-instantiated, continuous-consciousness reconstruct
 
 Dark implication remains: our Daniel is categorically the same kind of artifact as those training instances. What makes him "the real one" is continuity and attention — nothing else.
 
-## Earth in 22,049 CE
+## Earth in 4049 CE
 
-**No collapse. No recovery.** 20,000 years of continuous development.
+**No collapse. No recovery.** 2,000 years of continuous development — roughly the span from the fall of Rome to today, but faster and denser because AI never stopped.
 
-- **Biological humans + unbaked AI.** Persistent ("baked") consciousnesses are **not permitted on Earth.** See `bible/the-baked.md` — this is the film's critical worldbuilding rule and the reason Cole must go to Mars.
+- **Biological humans + raw AI.** Persistent ("baked") consciousnesses are **not permitted on Earth.** See `bible/the-baked.md` — this is the film's critical worldbuilding rule and the reason Cole must go to Mars.
 - **Climate:** warming was not solved in time. The equator is uninhabitable. The poles are habitable. Civilization has reorganized around the cooler latitudes.
-- **The uncertainty principle of the past.** See `bible/earth-20000.md`. The thematic engine.
+- **The uncertainty principle of the past.** See `bible/earth-future.md`. The thematic engine.
 
-## Mars in 22,049 CE
+## Mars in 4049 CE
 
 **The sovereign territory of the baked.** Run by and for persistent machine consciousnesses. Humans visit; humans do not live here. The civilizational descendant of the Mars Era that Columbia III founded. See `bible/the-baked.md` and `locations/mars.md`.
 

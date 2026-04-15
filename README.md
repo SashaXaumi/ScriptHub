@@ -10,8 +10,8 @@ A feature-length screenplay being co-written by a human writer and Claude inside
 - `bible/synopsis.md` — prose synopsis
 - `bible/world.md` — year, technology, physics, social setting
 - `bible/theme.md` — what this story is *about*
-- `bible/earth-20000.md` — the 22,049 CE Earth concept
-- `bible/the-baked.md` — the baked/unbaked rule, the political geography, the word for the AI
+- `bible/earth-future.md` — the 4049 CE Earth concept
+- `bible/the-baked.md` — the baked/raw rule, the political geography, the word for the AI
 - `characters/` — character bios (`.md`). One file per major character.
 - `locations/` — settings (`.md`). One file per significant location.
 - `beats/beat-sheet.md` — structural skeleton (acts, sequences, beats)

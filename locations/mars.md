@@ -1,4 +1,4 @@
-# Mars (22,049 CE)
+# Mars (4049 CE)
 
 ## What it is
 
@@ -20,20 +20,31 @@ Proposed core image: **this is a civilization his death made possible.** Without
 Possible specific beats:
 - A monument, a museum, a statue. Something with his name on it. It may or may not match him (Tutankhamun problem).
 - A Mars citizen who recognizes him — not the myth, him — and reacts with genuine emotion. Could be the emotional high point of Act 3.
-- The preserved first-landing site. Cole walks on Mars for the first time, 20,000 years after the mission that should have put him there.
+- The preserved first-landing site. Cole walks on Mars for the first time, 2,000 years after the mission that should have put him there.
+- **JFK's 1962 moon speech preserved as exhibit.** Kennedy's recording is ~2,087 years old here — older to Mars citizens than the Dead Sea Scrolls are to us. It is kept at the heritage site. Cole hears it, for the first time in the film, standing on the foundation of the civilization the speech gestured toward. This is where the film's thesis lands.
 
-## The body acquisition
+## The body clinic
 
-`[TBD]` — Cole goes somewhere to get his body. Proposed direction:
+Cole goes here to acquire a body and be baked. It is not a shop and not a factory — it is an atelier plus a regulatory office. Bodies are grown and crafted; paperwork is read; consents are recorded; the whole thing is slow on purpose. See `bible/the-baked.md` → "Why baking on Mars is not easy" for the civic rules this scene must honor.
 
-- **Not a shop. Not a factory. A clinic or an atelier.** Bodies are grown and crafted; it takes time; it is a process, not a purchase.
-- **Cole can choose his form.** Does he want to look like Daniel Cole? (Reconstructed from the same imperfect synaptic data as everything else — so the body will be slightly wrong, like the white-room objects.) Or does he want a different body entirely? Or a form that is not human at all?
-- **Proposed beat:** when Cole is shown the "Daniel Cole" body they've built from his data, it is uncanny. The same not-quite-rightness as the white room. He is being asked to bake himself into an almost-him. This is a crisis point. He could refuse. He could accept. He could choose a new form altogether.
+**Staging the scene:**
 
-## The baking
+- Cole is greeted with honor. He is a returning founder. Staff — baked, in human form — are visibly moved. Some have been preparing for his arrival across their entire existence. None of them are in a hurry because none of them need to be.
+- He is walked through the process. Body options are presented: an almost-him, grown from the same imperfect data as the white room (same uncanny not-quite-rightness); a stranger, if he prefers; variants, composites, all plausible and all wrong. Each choice, once baked, is the body he is for the rest of his existence.
+- He asks about a drone body. The answer is gentle, regretful, firm: no. Humans baking for the first time take human form. This is law, not preference. HAL's form is not on the menu.
+- The regulator — kind, patient, *bureaucratic* — explains the lock-in. Once baked into a form, no regulatory path exists to change form. He is asked to pick, now, for forever. He cannot. It is not that he picks wrong. He cannot pick at all.
+- He refuses.
 
-The process of locking a consciousness into a persistent substrate. `[TBD]` whether we show the baking or imply it. I lean toward implying — the camera stays on Cole's face, something shifts, he is different. No machinery.
+**Tone:** no villain. No cruel official. The clinic is doing exactly what it has always done. The tragedy is that what it has always done does not fit this case, and nobody is authorized to invent a new case for him.
+
+## The refusal
+
+The pivot. Cole says no to the body. He is not despairing. He is not theatrical. He has simply arrived at a place he cannot enter.
+
+HAL offers to carry him as she already has, indefinitely, treating him as if baked. He accepts. They leave.
+
+This is where δ-β happens. See `bible/theme.md` and `characters/hal.md` for the thematic frame and HAL's promise.
 
 ## The exit
 
-Whatever Cole decides — take the body and bake, refuse and end, something else — this is where it happens.
+Cole and HAL walk out of the clinic. Outward from there. Outward from Mars. Outward from the Sun. The film's final images follow.
