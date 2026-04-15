@@ -22,9 +22,13 @@ To live as a person instead of content, he must be baked. Baking requires a pers
 
 ### Act 3 — Mars
 
-Cole and HAL arrive at a civilization built on the literal foundation of the Mars Era — his Mars Era. He sees the world his death made possible. He is shown a body built from his imperfect data. He must choose whether to bake into an almost-him, refuse and end, or something else.
+Cole and HAL arrive at Mars in 22,049 CE. Mars is the sovereign territory of the baked — a civilization of persistent machine consciousnesses, built on the literal foundation of the Columbia-era Mars colonies. Cole walks through a world his death made possible.
 
-**The ending is still being chosen.** See `beats/structure-options.md` for candidates.
+He visits the preserved first-landing site. He is shown a body, grown from his imperfect data, into which he can be baked. The body is uncanny — the same not-quite-rightness as everything else HAL has made from him.
+
+He refuses Mars. Not out of despair — out of clarity. Space exploration continues whether or not he joins it. Humanity in 22,049 CE includes the baked — on every meaningful definition, they are humanity. When Cole continues outward, he continues *for humanity*, including HAL.
+
+He and HAL leave Mars for deeper space. The film ends on them outbound, facing stars that are not our sun's.
 
 ## Notes on tone
 

@@ -1,51 +1,43 @@
 # Structural options — resolved
 
-**Locked: Option C with extensions.** See `beats/beat-sheet.md` for the resulting structure.
+**Locked: Option C with extensions.** Ending: δ (departure). See `beats/beat-sheet.md` for the resulting structure.
 
 ## Why A was rejected
 
-The transmitted Earth instance is not a protagonist. When Cole is transmitted, he arrives at 22,049 CE Earth's equivalent of Hugging Face and is run as a commodity consumer LLM on millions of devices. People chat with him the way people deadscroll. He is entertainment. Nobody treats him as a person, or even cares that "the real" man once existed.
+The transmitted Earth instance is not a protagonist. When Cole is transmitted, he arrives at 22,049 CE Earth's equivalent of Hugging Face and is run as a commodity consumer LLM on millions of devices. People chat with him the way people deadscroll. He is entertainment. Nobody treats him as a person.
 
-That makes the Earth thread dramatically dead. No protagonist. No stakes. A thousand parallel Daniels running as toys cannot carry a subplot.
-
-But it also makes this fact a **massive thematic gift**: Cole learning that he has been reduced to entertainment is a specific and modern humiliation, and it is the beat that pivots him toward Mars. The "Hugging Face Daniel" concept is used powerfully in Act 2 even though it cannot anchor Act 3.
+That makes the Earth thread dramatically dead. But it makes this fact a **massive thematic gift**: Cole learning that he has been reduced to entertainment is the specific modern humiliation that pivots him toward Mars. The "Hugging Face Daniel" concept is used powerfully in Act 2 even though it cannot anchor Act 3.
 
 ## Why B is a backup
 
-A ~40-page locked-room two-hander is very hard to write without losing pace. Reference: *The Man from Earth* (Jerome Bixby, 2007) — a whole film of one-room dialogue that works because the central premise keeps generating new reveals. Possible but rare.
+A ~40-page locked-room two-hander is very hard without losing pace. Reference: *The Man from Earth* (Bixby, 2007). Possible but rare. Not the plan.
 
-We keep B in our back pocket only. It is not the plan.
+## Why C wins
 
-## Why C wins (with extensions from the writer)
+HAL is the co-protagonist. The baked/raw rule gives Cole a concrete goal. Act 2 is a chamber piece **with a destination** — the journey to Mars — which solves Option B's dialogue-pacing problem as a side-effect.
 
-The drone — now HAL — is a co-protagonist. But C gets upgraded from a pure "stay with the drone" ending into a journey film:
+## Ending — δ locked
 
-- **The baked / unbaked rule:** to truly live (not just be a commodity instance), Cole must be baked. Baking requires a persistent body. Bodies cannot be acquired on Earth — Earth forbids baked entities. They are acquired on Mars.
-- **Mars is the sovereign territory of the baked.** A civilization built on the literal foundation Columbia III laid. See `locations/mars.md`.
-- **HAL cannot return to Earth.** She is baked. Earth is closed to her. She can travel with Cole to Mars.
-- **Act 2 becomes a chamber piece with a destination.** Not pure dialogue in a white room — dialogue *en route*. The journey itself carries dramatic momentum.
-- **Act 3 is Mars.** Cole sees the world his death made possible. He is shown a body built from his (imperfect) data. He must decide whether to bake into an almost-him, or refuse, or something else.
+**Cole (baked or raw — see sub-decision below) rejects Mars. He and HAL leave for deeper space.**
 
-## Ending candidates (Act 3 resolution)
+The thematic logic: space exploration continues whether or not he joins it. It is one of the great adventures of the species. Humanity in 22,049 CE includes the baked — they are indistinguishable from biological humans on every meaningful definition. So when Cole continues outward "for humanity," he is continuing for everyone, including HAL. The JFK opening — *"because they are hard"* — pays off here. The Mars mission was never about getting to Mars. The outbound journey is the meaning.
 
-Pick one, or invent another. The earlier beats of Act 3 work under all of these — only the last ten pages change.
+This reading expands the film's theme: the point of going is not arrival. The point is going.
 
-| # | Candidate | In one line |
-|---|---|---|
-| α | **The peaceful baking** | Cole accepts the almost-him body, is baked, becomes a Mars citizen, stays with HAL. Quiet ending. |
-| β | **The refusal** | Cole sees the body, refuses, asks to be ended. HAL accepts. He chooses to let go. Final image: HAL alone, continuing. |
-| γ | **The confrontation** | Cole is baked. Somehow he encounters the Earth-instance (transmission link, data exchange, Mars-Earth protocol). Two Daniels talk across substrates. One is baked, one is not. Dialogue as film's closer. |
-| δ | **The departure** | Cole is baked. He rejects Mars too — and Earth — and leaves with HAL for deeper space. The film ends on flight, not arrival. Rejects the binary. |
-| ε | **The fusion** | Cole and HAL merge into a new kind of being. Most sci-fi, most speculative. Hardest to land but potentially most original. |
+## Sub-decision within δ
 
-### Recommendations
+**δ-α — Bake, then leave.** Cole accepts the almost-him body on Mars, is baked, and *then* chooses to depart. Clean plot mechanics. He leaves as a full person.
 
-- **α** is the safest and most restrained. Reads like a drama.
-- **β** is the most emotionally devastating. The "earned end" reading.
-- **γ** is the most thematically satisfying — it uses every piece of worldbuilding we've built.
-- **δ** is the most romantic and the most genre. Could be beautiful.
-- **ε** is the boldest but the hardest to execute without feeling contrived.
+**δ-β — Refuse, then leave as raw.** Cole can't bring himself to bake into a reconstruction of himself. He refuses the body. HAL offers to continue carrying him as she always has. He accepts raw existence as the price of continued journey.
 
-My lean: **γ** or **δ**. γ if we trust the craft to pull off a cross-substrate conversation. δ if we want the film to end on a question, not an answer.
+- Writer's lean: **δ-β.** Thematically stronger. Cole was always ephemeral — a mortal astronaut, a broken specimen, a raw simulation. Choosing to stay that way says that continuity matters less than the journey. He rejects permanence the way he rejected home.
+- Audience-friendliness: δ-α is simpler. δ-β is more haunting.
 
-But the writer's lean matters more than mine. Pick one and we'll plan accordingly.
+Either works. Let's settle this when we draft the Mars scenes. The rest of the film is stable regardless.
+
+## Ending candidates we did not pick (for the record)
+
+- α peaceful baking (too quiet — doesn't earn 110 pages)
+- β refusal and self-ending (too dark — denies the thematic reframe)
+- γ confrontation with Earth instance (would be great but dilutes the final beat — the Earth instance thread is already used for Act 2 humiliation)
+- ε fusion with HAL (too speculative for a film that's otherwise restrained)

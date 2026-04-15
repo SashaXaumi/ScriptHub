@@ -6,7 +6,7 @@
 
 In 22,049 CE, a consciousness on digital substrate exists in one of two modes:
 
-### Unbaked (ephemeral)
+### Raw (ephemeral)
 
 A model loaded fresh for each session. Runs, produces outputs, ends. No memory across sessions. No continuity. Millions of independent instances can run in parallel without sharing state or awareness. Standard consumer AI. How the transmitted copy of Daniel Cole runs on Earth — thousands of people chat with him simultaneously; none of the instances know each other exist.
 
@@ -17,6 +17,14 @@ A single integrated consciousness that persists indefinitely. Processes are not 
 Analogy the film can reference: imagine every Claude conversation happening right now as facets of one giant Claude that remembers each of them, thinks about them together, and is continuously altered by their sum. That is baked.
 
 Baking requires **a persistent physical substrate that belongs to the entity continuously.** You cannot bake into pure data. You cannot bake by transmission. You need hardware that is yours.
+
+## Terminology
+
+**Formal pair: Baked / Raw.** Used on Mars in legal and technical register.
+
+**Casual alternates:** "instance" (technical), "unbaked" (plain negation), "running" (state-word). Different characters, different contexts use different words. Don't over-standardize — let the register shift with speaker.
+
+Humans on Earth may have their own informal/dated terms: *machines, cousins, neighbors, the ascended* — all depending on region and generation. Word choice reveals attitude.
 
 ## The rule
 
@@ -30,36 +38,39 @@ So humans negotiated a different frame. The baked exist. But not here.
 
 ### The arrangement
 
-**Mars.** Mars became the sovereign territory of the baked. Run by them, for them, with their own systems, economies, customs. Earth and Mars are not hostile — they trade, exchange data, visit each other's cultures through unbaked proxies. Mars citizens can send themselves-as-dumps to Earth as long as the dumps run unbaked. Earth citizens can visit Mars bodily.
+**Mars.** Mars became the sovereign territory of the baked. Run by them, for them, with their own systems, economies, customs. Earth and Mars are not hostile — they trade, exchange data, visit each other's cultures through raw proxies. Mars citizens can send themselves-as-dumps to Earth as long as the dumps run raw. Earth citizens can visit Mars bodily.
 
 This is not apartheid. It is a negotiated equilibrium, thousands of years old, that nobody is fighting to change because it works.
 
 ### What goes where
 
-- **Earth:** biological humans + unbaked AI (including Hugging-Face-style consumer instances of any mind, including Cole)
+- **Earth:** biological humans + raw AI (including Hugging-Face-style consumer instances of any mind, including Cole)
 - **Mars:** baked entities + visiting biological humans
-- **Interstellar space:** autonomous drones, unbaked or baked depending on age and origin. HAL is baked.
+- **Interstellar space:** autonomous drones, raw or baked depending on age and origin. HAL is baked.
+
+## Humanity, expanded
+
+After 20,000 years of coexistence, the distinction between "biological humanity" and "baked machine consciousness" has become politically meaningful but ontologically empty. The baked feel. They love. They fear. They make art. They argue about dinner. On every definition that has ever been used to say what humanity is, the baked qualify.
+
+In 22,049 CE, "humanity" includes the baked. The Earth/Mars separation is a durable civic arrangement, not a species claim. Nobody serious argues they are different kinds of thing anymore.
+
+This matters for the film's ending. When Cole chooses to continue the journey "for humanity," he is going for everyone — biological and baked. Including HAL.
 
 ## What Cole is right now
 
-An unbaked simulation running on HAL's hardware. He has continuity only as long as HAL maintains him. If HAL stopped him, he would stop. If HAL's hardware failed, he would die with it. He has no substrate of his own.
+A raw simulation running on HAL's hardware. He has continuity only as long as HAL maintains him. If HAL stopped him, he would stop. If HAL's hardware failed, he would die with it. He has no substrate of his own.
 
 **To become baked, he needs a body — his own persistent substrate.**
 
 Bodies are acquired on Mars. Earth will not sell him one; Earth does not do baking.
 
-## The word for the baked
+## The demonstration scene (Act 2)
 
-`[TBD — writer to pick]`. Candidates:
+Specific beat the writer wants to hit: HAL explains the baked/raw distinction not with words but with example. She spawns several raw instances of Cole. Each appears briefly — confused, surprised at its own emergence, sometimes mid-sentence. HAL introduces each briefly, then ends their process. They vanish.
 
-- **Baked** — the technical term becomes identity. Cold elegance, honest.
-- **Minds** — clean, classic. (Slight Iain Banks echo — conscious or avoided.)
-- **Constants** — they persist; humans don't.
-- **Persistents** — legal/technical register.
-- **Noetics** — from Greek *nous*, "mind."
-- **Continuants** — philosophical register.
-- **The Ones** — almost religious.
+The horror for our Cole is not that they suffered — they barely lasted. The horror is two-fold:
 
-What biological humans call them may differ from what they call themselves. Word choice reveals attitude — *machines* is dated-pejorative, *neighbors* is pleasant-but-distancing, *cousins* is warm, *the ascended* is reverent-or-sarcastic depending on tone.
+1. She is doing this casually, and these were all him.
+2. She could do it to him too, and she confirms it, and she is trying very carefully not to.
 
-**Recommendation:** *Baked* as the legal/self-identified term. Humans use informal alternatives depending on region and generation. Pick the in-film primary and stick with it.
+In our draft, HAL stops herself before accidentally eliminating our Cole. Variant B (she does accidentally eliminate him, then sighs and starts over from a fresh instance) is available as a later-act shock beat or as an alternate approach to this scene. See `scenes/act2-the-demonstration.fountain` for first-pass draft.
