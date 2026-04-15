@@ -81,6 +81,10 @@ Dark implication remains: our Daniel is categorically the same kind of artifact 
 
 **The sovereign territory of the baked.** Run by and for persistent machine consciousnesses. Humans visit; humans do not live here. The civilizational descendant of the Mars Era that Columbia III founded. See `bible/the-baked.md` and `locations/mars.md`.
 
+## The outer system in 4049 CE
+
+**Mars is not the only inhabited body.** Several moons of Jupiter and Saturn host their own baked polities — separate civilizations, separate customs, all baked, all native to substrate rather than to biology. The film does not visit them; Cole's route is Earth → Mars only. But they exist diegetically and they matter as context: the baked are a system-wide species; biology is an Earth-only species; the multi-polity outer system is what makes the human/baked equilibrium structural rather than a bilateral Earth-Mars deal. The system-wide non-proliferation framework that may keep compact fusion reactors out of every inhabited jurisdiction except Earth (the one polity that doesn't bake) is a candidate explanation for why Mars doesn't manufacture space-faring bodies — see `open-questions.md` → Load-bearing #1.
+
 ## The white room
 
 (See `locations/the-white-room.md`.) Visual signature: the look of early-generation image-AI output. Objects rendered from Daniel's synaptic memory — slightly wrong, plausible at a glance, broken at inspection.
