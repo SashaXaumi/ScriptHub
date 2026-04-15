@@ -19,7 +19,7 @@
 
 ## Drone details
 
-10. **The drone's designation / name.** Serial in fiction, Daniel names it mid-Act-2 as a beat. Serial suggestion and Daniel-naming suggestion both TBD.
+10. **The drone's designation / name.** Serial in fiction, Daniel names it mid-Act-2 as a beat. Serial suggestion and Daniel-naming suggestion both TBD. See `characters/the-drone.md`.
 11. **When exactly was the drone swarm launched?** "22nd or 23rd century" is current working assumption. Specific date affects what the drone knows.
 
 ## Tonal / craft

@@ -4,15 +4,15 @@
 
 ## Confirmed
 
-- `protagonist.fountain` — Daniel Cole, 41, mission specialist, estranged. Locked.
-- `the-drone.fountain` — the human-built autonomous probe that finds Cole's body. Voice of Act Three.
+- `protagonist.md` — Daniel Cole, 41, mission specialist, estranged. Locked.
+- `the-drone.md` — the human-built autonomous probe that finds Cole's body. Voice of Act 2.
 
 ## To create when ready
 
-- `commander.fountain` — mission commander, Cole's superior on the ship
-- `crew.fountain` — the rest of the crew (consolidate or split as we develop)
-- `the-president.fountain` — Act One speech-giver. May or may not need a name.
-- `family.fountain` — protagonist's wife / daughter / parents — IF we decide he has them. Major emotional decision.
+- `commander.md` — mission commander, Cole's superior on the ship
+- `crew.md` — the rest of the crew (consolidate or split as we develop)
+- `the-president.md` — Act 1 speech-giver. May or may not need a name.
+- `family.md` — protagonist's ex-wife, IF she appears in Act 1. Optional.
 
 ## Not yet decided
 

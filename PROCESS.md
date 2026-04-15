@@ -38,7 +38,7 @@ This is the working pipeline. It's not strict — we loop back constantly — bu
 - **Questions before decisions, decisions before drafting.** When a question surfaces mid-draft, write it into `open-questions.md` and either answer it or note a placeholder.
 - **Every session ends with a commit.** Clear message: what changed, what was decided, what's still open.
 - **One scene per file.** Easier to diff, easier to reorder, easier to throw away.
-- **Fountain for screenplay content. Markdown for notes.** The bible isn't a screenplay, so it's `.md`. Character/location files are `.fountain` because they often grow scene fragments and dialogue snippets.
+- **Fountain is only for screenplay content.** The bible, characters, locations, and notes are all Markdown — they read cleanly on phone, GitHub, any viewer. Fountain is reserved for `the-script.fountain` and `scenes/*.fountain`, where scene headings, character cues, and dialogue format actually earn their keep.
 - **Branching:** When exploring a major alternative (different ending, different tone, different protagonist), make a git branch. Let the alternative live until we decide.
 
 ## Session protocol
