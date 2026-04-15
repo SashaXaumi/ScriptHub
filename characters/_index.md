@@ -4,12 +4,12 @@
 
 ## Confirmed
 
-- `protagonist.fountain` — the astronaut. Name TBD (proposed: Daniel Cole).
+- `protagonist.fountain` — Daniel Cole, 41, mission specialist, estranged. Locked.
+- `the-drone.fountain` — the human-built autonomous probe that finds Cole's body. Voice of Act Three.
 
 ## To create when ready
 
-- `the-drone.fountain` — the AI/voice in Act Three. Name? Personality? Pronouns?
-- `commander.fountain` — mission commander, the protagonist's superior on the ship
+- `commander.fountain` — mission commander, Cole's superior on the ship
 - `crew.fountain` — the rest of the crew (consolidate or split as we develop)
 - `the-president.fountain` — Act One speech-giver. May or may not need a name.
 - `family.fountain` — protagonist's wife / daughter / parents — IF we decide he has them. Major emotional decision.

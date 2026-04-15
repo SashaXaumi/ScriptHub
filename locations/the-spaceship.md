@@ -2,16 +2,19 @@
 
 ## Name
 
-`[TBD]`. Candidates listed in `bible/world.md`. Working name: ARES I.
+**ARES III.** First crewed Mars mission. Ares I (2046) and Ares II (2047) were unmanned cargo missions that pre-positioned habitats, equipment, and return fuel on the Martian surface. Ares III carries the crew to meet that infrastructure.
+
+> Note: this naming echoes The Martian. See `open-questions.md`.
 
 ## Configuration
 
 - Long axis ship (think Discovery from 2001 or the Hermes from The Martian, not a saucer)
 - Crew habitat module forward
 - Long truss connecting habitat to engine cluster aft
-- Engine cluster: `[TBD — depends on propulsion decision]`
+- Engine cluster: chemical, high-chamber-pressure engines (see `bible/world.md` — the speculative chamber material is the film's one big tech handwave)
+- Massive propellant tanks dominate the ship's length — chemical propulsion at these delta-V's requires enormous fuel mass. Visually, the ship is mostly fuel.
 - The fuel lines run along the truss. This is where the meteorite hit happens.
-- No spin gravity (1-month transit doesn't justify the engineering)
+- No spin gravity (short transit doesn't justify the engineering)
 
 ## Interiors we see
 
