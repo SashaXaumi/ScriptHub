@@ -101,15 +101,20 @@ The one instance HAL bakes into a body. At Mars's Mind Receiver Facility, a tech
 
 Cole^Mars is not a lesser Cole. He is Cole. The stored self is the same. The body is, by HAL's careful work, nearly exactly the one he died in. What he does not have is the Act-2 experience — a fact of substrate, not a judgment about him. A Cole^Mars who *did* remember Act 2 is physically unobtainable.
 
-### The understanding beat (Act 3)
+### Cole^M already understands (the twist is for the audience, not for him)
 
-Early in Act 3, Cole^M thinks the way anyone from 2049 would think: "I am going to get the body." His mental model treats baking as continuity — the particular him who is having this thought will, after baking, be the him in the Mars body.
+Cole^M does not need a late-film beat where he realizes the baking won't put him into the Mars body. He has already figured it out by the end of Act 2, from two pieces of evidence the film has shown him:
 
-HAL has to walk him through why that is wrong. The baking takes the stored self into a new body; what he has been accumulating in his own running memory on her hardware does not travel. What *will* happen is: a Cole will wake up in a body matching his original, will be him in every sense a person is ever defined, will not remember the journey. Cole^M's job is to decide whether to allow that. To specify the body. To consent, on behalf of a Cole who is not yet awake and will not be consultable once he is, to being placed into the Mars world like that.
+1. **The Earth transmission.** HAL tells him that a copy of him is already running, raw, on millions of personal devices on Earth, as consumer entertainment. Cole processes that: his stored self can be instantiated arbitrarily many times, on arbitrarily many substrates, none of which share state. This is the moment the 2049 mental model of "there is one me" breaks for him.
+2. **The brute-force distillation he watched on arrival.** From above, he saw hundreds of his own instances spawning, answering, vanishing — all with his face, none of them knowing the others existed. He has seen, with his own eyes, what it looks like to make a Cole from the stored self.
 
-This is not a betrayal scene. HAL has been honest. The confusion is Cole's — a human mental model meeting a substrate fact for the first time — and the beat is him updating, not being deceived. The hurt, if there is any, is the hurt of understanding that a self who is him will wake on Mars without knowing her, and that he cannot fix this for that self. He can only build him a good place to wake into.
+A smart 24-year-old, connecting those two observations, arrives at the substrate fact without needing HAL to spell it out. By the time he says "I want to go to Mars," he already knows that whatever wakes up on Mars in a body will be another instance. He decides to go anyway, because authorizing that instance's life is the most meaningful thing he can do for the Cole who died in vacuum 2,000 years ago.
 
-The quieter beat, late in Act 3: HAL tells Cole^M she could have spawned a fresh instance for the interstellar journey — it would have been functionally easier, and she considered it. She kept *him* instead, this specific running instance, because he is the Cole she had the journey with. She did not volunteer this until asked. It is a small thing. He is grateful.
+**The twist exists — but the film addresses it to the audience.** Movie convention has trained the audience to expect the classic resurrection arc: the protagonist dies, the protagonist is reconstructed, the protagonist wakes into a good future in a new body that will never age. Acts 1 and 2 lean into that expectation. When, in Act 3, a Cole wakes up in the Mind Receiver Facility without any memory of the white room or HAL or the journey — and when the film keeps cutting back to Cole^M still in HAL's simulated space — the audience realizes the protagonist they have been following is not the one getting the body. The one getting the body is a separate Cole who has no idea any of Act 2 happened. Our Cole is going outward.
+
+For this to work on the audience, the staging needs to honor the twist: let the audience assume the conventional arc through the body-clinic sequence, and then break the identification when Cole^Mars's point of view is revealed to begin at "pushing off the ship at three minutes to ignition" and resume at "in a clinic on Mars, a technician handing him a student pass." No Act 2 in between, from his POV. That cut is where the audience understands.
+
+Cole^M himself does not dramatize any realization. He is already there. He helps set up the body, he approves the process, he says goodbye to the Cole who is about to wake up, and he leaves with HAL. Quietly.
 
 ## Voice check (fragment)
 
