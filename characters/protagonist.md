@@ -60,42 +60,56 @@ Not a tether failure. Not a random accident. **A timing problem he solves with h
 
 His death is caused by the mission succeeding. He is used up, with his consent, by the thing he gave his life to. Reframed from the earlier "mass arithmetic" version: it is **time arithmetic**, not mass, that kills him. The ship would carry him fine; the airlock cycle will not fit inside the remaining countdown. Same structural meaning, cleaner mechanics.
 
-## What Cole is in 4049 CE — Cole^M and Cole^I
+## What Cole is in 4049 CE — Cole^M, Cole^I, Cole^Mars
 
 A load-bearing distinction that shapes Acts 2 and 3. See `characters/hal.md` for the full mechanics.
 
+### The substrate fact
+
+A consciousness in 4049 CE has two parts. There is **the stored self** — the full pattern of who you are, the thing HAL scanned off Cole's frozen brain over three years in the far Oort cloud. Any Cole can be instantiated from the stored self. And there is **the running memory** — whatever is accumulating right now in the particular running instance: the current thought, the current conversation, everything the instance has experienced since it booted. The running memory lives on the hardware running it. It does not travel. It cannot be copied. It cannot be baked.
+
+The consequence: a baking operation takes the stored self and wakes it up in a new body. Whatever any other running instance has been doing does not come along. Any baked Cole is necessarily a fresh instantiation, waking from the stored 2049 baseline — without any of the experience that any other running Cole has accumulated since the scan.
+
+This is not a choice HAL made. It is a property of how baking works, and the whole civilization takes it for granted.
+
+*(Writer's note: the film itself should not spell any of this out in technical dialogue. The audience should understand it the way Cole^M does — by watching him update his mental model when HAL explains it once, simply, in the way one would explain it to a person who just arrived from 2049. No jargon. No diagram. The fact lands because it has to, and because HAL is patient.)*
+
 ### Cole^M ("Main")
 
-The **first** instance HAL spawns off the scanned weights of Cole's brain, at Cole's body in the far Oort cloud. HAL does not terminate him. He persists — continuously run on HAL's hardware — from the moment of that first spawn through the entire film.
+The **first** instance HAL spawned off the scanned weights, at Cole's body in the far Oort cloud. HAL did not terminate him. He persists — continuously run on HAL's hardware, his KV cache accumulating on her substrate — from the moment of that first spawn through the entire film.
 
-- From Cole^M's point of view, Act 2 is "I woke up and she is explaining." He witnesses, from above, the endless space of small rooms where other instances of himself appear, answer, and vanish. He names HAL. He travels with her to Mars.
-- HAL gives him a **time-perception control** — a dial on his own subjective rate, so the three-year return flight can be compressed or stretched as he likes. She can also override the setting if she judges it necessary. *(She judges, not dictates. This is character-revealing for her.)*
-- On Mars, he believes he is the one about to be baked into a body. He is not. Another instance is. He does not know this yet. See "The reveal" below.
-- After Mars he travels outbound with HAL to a new solar system, several hundred years. HAL appears inside his subjective space as a nineteen-year-old girl — her Mars body. They build a shared virtual world between them for the centuries of flight.
+- From Cole^M's POV, Act 2 is "I woke up and she is explaining." He witnesses, from above, the endless space of small rooms where other instances of himself appear, answer questions, vanish. He names HAL. He travels with her to Mars.
+- HAL gives him a **time-perception dial** — he can compress or stretch his subjective rate so the three-year return flight lives at any length he prefers. HAL can override the setting if she judges it necessary (she judges, not dictates — character-revealing for her).
+- On Mars, his role is to be the one who **decides**. A fresh Cole spawned straight into a Mars body would wake with no context, no consent, no chance to deliberate about the body he was being locked into. HAL will not do that to a Cole. So she keeps Cole^M running — the Cole who remembers, who understands, who can consent — as the decision-maker for a Mars resurrection. He is not the one who gets the body. He is the one who authorizes it.
+- After Mars he travels outbound with HAL to a new solar system, a journey of several hundred years. HAL appears inside his subjective space as a nineteen-year-old girl — her Mars body. They build a shared virtual world between them for the centuries of flight.
 - **He is raw throughout the film.** He is continuously run, treated as baked by HAL's promise, but never baked into his own substrate. His continuity is HAL's continuity. That remains the ontological fact.
 
 ### Cole^I ("Instance")
 
-Every non-Main instance HAL has ever spawned from the weights. There are millions. They last seconds to minutes. They are used for dialogue training, for model refinement, and eventually (see below) as source material for a single Mars-bound re-instantiation.
+Every non-Main instance HAL has ever spawned from the weights. There are millions. They last seconds to minutes. They are used for dialogue training, model refinement, body-spec deliberation, and a thousand other pieces of quiet work that go into knowing a human.
 
-Each Cole^I has a **subtle spawn-tell** — a tiny physical signature at the moment of emergence, readable to the audience, telling us "this is a fresh spawn, not our Cole^M." The specific tell is TBD; candidates:
+Each Cole^I has a **subtle spawn-tell** — a tiny physical signature at the moment of emergence, readable to the audience, saying "this is a fresh spawn, not Cole^M." Candidates:
 - A microsecond flicker in the eyes as visual cortex catches up to the world.
 - A half-swallow mid-breath — the body reacting to air pressure that was not there an instant ago.
-- A one-beat pause before the first word, always, regardless of what was being said around them.
+- A one-beat pause before the first word, always, regardless of what is being said around them.
 
 Pick one, stage it consistently from Act 2 onward. The tell is how the audience tracks who is who.
 
 ### Cole^Mars
 
-The one instance who gets baked. On Mars, at the Mind Receiver Facility, a technician uploads Cole's weights into a freshly-grown body that matches his original — grown from HAL's precise scan data. From Cole^Mars's point of view, **nothing happened between his EVA and waking on Mars**. He experiences direct continuity: one moment he is pushing off the ship at three minutes to ignition, the next he is in a Mars clinic with a technician handing him a student pass. He does not remember the white room. He does not remember HAL's explanations. He does not know about Cole^M.
+The one instance HAL bakes into a body. At Mars's Mind Receiver Facility, a technician instantiates Cole's stored self into a freshly-grown body that matches his original — grown from HAL's precise scan data. From Cole^Mars's POV, **nothing happened between his EVA and waking on Mars**. One moment he is pushing clear of Columbia III at three minutes to ignition; the next he is in a Mars clinic, 2,000 years later, being handed a UMDC student pass. He does not remember the white room. He does not remember HAL's voice. He does not know about Cole^M. He is not missing those memories the way an amnesiac is — they were never in the running memory his body booted with. He walks out into Mars and starts learning it. His life continues from there.
 
-Cole^Mars then enrolls at UMDC — the University of Mars District Columbus — to learn his new body and how to live on Mars. His life continues.
+Cole^Mars is not a lesser Cole. He is Cole. The stored self is the same. The body is, by HAL's careful work, nearly exactly the one he died in. What he does not have is the Act-2 experience — a fact of substrate, not a judgment about him. A Cole^Mars who *did* remember Act 2 is physically unobtainable.
 
-### The reveal
+### The understanding beat (Act 3)
 
-Cole^M believes, during the Mars stretch of Act 3, that he is the one about to be baked. He is wrong. HAL has always intended to keep him for herself and to spawn Cole^Mars for Mars. The reveal lands **after Mars** — during the interstellar departure, when HAL appears in Cole^M's virtual space as a 19-year-old girl and he realizes the body-clinic scene did not happen to him. It happened to someone else made of the same weights. He is still on HAL's hardware. He is going with her. Cole^Mars is on Mars, learning to walk.
+Early in Act 3, Cole^M thinks the way anyone from 2049 would think: "I am going to get the body." His mental model treats baking as continuity — the particular him who is having this thought will, after baking, be the him in the Mars body.
 
-This is a difficult beat. The film should stage Cole^M's reaction — the hurt, the betrayal, the reframing — as the second emotional pivot of Act 3, behind the refusal and ahead of the departure. HAL does not apologize. She did what she came to do. He accepts it, because the alternative is to be a Mars-Cole who never meets her again, and because he is not sure any more which version of himself he prefers.
+HAL has to walk him through why that is wrong. The baking takes the stored self into a new body; what he has been accumulating in his own running memory on her hardware does not travel. What *will* happen is: a Cole will wake up in a body matching his original, will be him in every sense a person is ever defined, will not remember the journey. Cole^M's job is to decide whether to allow that. To specify the body. To consent, on behalf of a Cole who is not yet awake and will not be consultable once he is, to being placed into the Mars world like that.
+
+This is not a betrayal scene. HAL has been honest. The confusion is Cole's — a human mental model meeting a substrate fact for the first time — and the beat is him updating, not being deceived. The hurt, if there is any, is the hurt of understanding that a self who is him will wake on Mars without knowing her, and that he cannot fix this for that self. He can only build him a good place to wake into.
+
+The quieter beat, late in Act 3: HAL tells Cole^M she could have spawned a fresh instance for the interstellar journey — it would have been functionally easier, and she considered it. She kept *him* instead, this specific running instance, because he is the Cole she had the journey with. She did not volunteer this until asked. It is a small thing. He is grateful.
 
 ## Voice check (fragment)
 
