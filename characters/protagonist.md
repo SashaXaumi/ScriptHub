@@ -28,9 +28,9 @@ He has flown suborbital training profiles and one lunar-adjacent orbital certifi
 
 ## Family
 
-Light. Parents alive, supportive, distant. No partner, no kids. He is 24 and on the first crewed Mars mission; he has not had time to accumulate a life outside the work, and the work has not yet asked him to.
+**Not on screen. Not in dialogue.** No parents, no partner, no ex, no children are shown, phoned, mentioned by name, or referenced in any of Cole's lines. The film does not tell the audience whether he has people. The absence is the point — Cole at 24 has not yet accumulated a life outside the work, and the film honors that by leaving the frame clean of any tether he would have had to leave behind.
 
-The ex-wife / divorce beats from earlier drafts are removed. Cole at 24 has not had the Mars assignment long enough to have lost anyone to it. What the film loses in "used-up family man" weight it gains in "first life interrupted" weight — the sacrifice is of a life he has not yet lived, not a life he has already finished.
+The earlier "estranged divorcé" framing is removed. Cole is young enough that the film owes no such backstory, and staging any of it would dilute the purity of the mission-as-whole-life read.
 
 ## Interior life
 

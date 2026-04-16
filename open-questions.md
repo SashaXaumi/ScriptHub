@@ -4,72 +4,67 @@
 
 ## Load-bearing
 
-1. **Why doesn't Mars make space-faring bodies?** The one body Mars will not bake anyone into is a body that can travel through interstellar space. No regulation quite forbids it; Mars has simply never done it. This gap is what drives Cole's refusal — the one body he wants is the one body he cannot get. **The in-world reason is deliberately open.** Candidates to explore:
-   - **Anti-proliferation.** If Mars bakes space-faring citizens, the baked spread through the galaxy and the Earth/Mars civic arrangement destabilizes.
-   - **Insularity.** Mars is a home, not a launch pad.
-   - **Sovereignty.** Once a Mars citizen is baked and leaves, whose jurisdiction are they in?
-   - **Technical.** Mars's industry grew from the Columbia colonies inward, not outward.
-   - **Weapons treaty.** The compact fusion reactor a self-propelling body needs is, by another name, a portable weapon of unprecedented yield. A multi-jurisdiction non-proliferation compact restricts the technology to Earth (which doesn't bake) and to authorized deep-space research drones (built by Earth, like HAL). Mars and the other inhabited bodies in the outer system signed away the right to manufacture compact fusion reactors as a condition of system-wide peace. This dovetails with the broader system geography (see `bible/the-baked.md` → "What goes where"): Mars is not the only baked-inhabited body, and the treaty is what keeps the inhabited solar system from going the way of every prior multi-polity arms race.
-   
-   Decide before shooting the clinic scene, but we can keep it a murmur rather than a speech. The regulator can simply say *we have never done this* and mean it.
-2. **Final image specifics.** Current proposal: rhymes with opening — starfield reflected in Cole's visor, his face, his breath. Confirm or replace.
-3. **JFK speech staging at the heritage site (Act 3).** Now the film's only JFK moment. How does Cole encounter it — audio exhibit he walks past? Engraved text? HAL plays it for him? A Mars citizen recites it? Decide when drafting the heritage-site beat.
-4. **When and how Cole learns HAL sponsored his heritage.** Load-bearing late-Act-3 reveal. Candidates: HAL tells him at the heritage site, quietly, not as announcement ("I was the one who kept this here"); a plaque or registry entry he notices with HAL's identifier; a Mars citizen greets her by name, in that context. Writer's lean: HAL tells him directly, short, unboasting. See `characters/hal.md` → "The heritage sponsorship".
+1. **Final image specifics.** Current proposal: rhymes with opening — starfield reflected in Cole's visor, his face, his breath. In the new ending (Cole^M + HAL outbound to a new solar system) the visor image maps to Cole^M's simulated POV inside HAL. Confirm or replace.
+2. **JFK speech staging at the heritage site (Act 3).** Now the film's only JFK moment. How does Cole^Mars (or Cole^M-via-HAL's-sensorium) encounter it — audio exhibit he walks past? Engraved text? HAL plays it at her UMDC presentation? Decide when drafting the heritage-site beat.
+3. **Cole^I spawn-tell.** The subtle physical signature that tells the audience "this is a fresh instance, not Cole^M." Candidates in `characters/protagonist.md` → Cole^I section. Pick one and stage consistently from Act 2 onward.
+4. **How Cole^M updates his mental model on Mars.** He arrives expecting to be the one baked. He is not. HAL explains the substrate fact once, simply. How does this beat stage — one conversation in the white room? At the Mind Receiver Facility seeing Cole^Mars waking? Split across two moments? Writer's lean: one short conversation before Mars, then the wake of Cole^Mars confirms it visually without dialogue.
 
 ## Important (worldbuilding fine-tuning)
 
-5. **What Cole sees at the heritage site (beyond JFK and the HAL reveal).** Monument? Museum? Plaque with his name, possibly wrong? See `locations/mars.md`.
-6. **Body-clinic specifics.** Who runs it — a named citizen, an institutional figure, HAL-translated? The regulator is kind, patient, bureaucratic. Do we need a speaking character for the scene to land, or can it be near-silent? **Is the regulator themselves visibly a baked former-biological-human, or a native-AI baked, or ambiguous? Writer's lean: ambiguous, unmarked — demonstrates the "you can't tell" point.**
-7. **How the promise is spoken.** HAL's pact to carry Cole indefinitely is the film's emotional pivot. Explicit and verbal, or implicit and enacted? Writer's lean: explicit, short, quiet.
+5. **What the heritage site contains.** Preserved-but-neglected landing site restored by HAL as part of her Cole project. Cole sees: the original Columbia III lander remains? A memorial? The JFK exhibit? Plaque with his name, possibly wrong (Tutankhamun effect)? See `locations/mars.md`.
+6. **Mind Receiver Facility staging.** Giant buildings, dish antenna pointed at Earth, baking bays where recently-transmitted minds are loaded into bodies. Who is the technician — named, speaking, or procedural? Writer's lean: named, soft-spoken, genuinely admiring of HAL's scan precision.
+7. **HAL's 19yo Mars body.** Fully anthropomorphic, normal 19-year-old girl appearance. Her consciousness fits in the head. Open: does she ever remove it / swap bodies / use multiple bodies on Mars? How does she move her consciousness back to the drone for the interstellar departure?
+8. **The other three crew members.** At minimum the commander. All three are NASA (Cole is the only Space Force / USAF billet). Names, voices, what distinguishes each.
 
 ## Important (Act 2 craft)
 
-6. **Journey pacing.** The return trip from Cole's body in the far Oort cloud to Mars is ~5–6 years at HAL's 0.05c cruise (plus accel/decel). Cole-as-raw runs continuously, paused between conversations, or mixed? Writer's lean: mixed. Note the timescale is now human-multi-year (think long crewed mission), not civilizational — Cole and HAL get to know each other in years, not centuries. This affects the texture of Act 2.
-7. **Does HAL ever pause herself?** Baked entities presumably do not sleep in the biological sense, but ~6 years is still a long time to spend in close quarters with a single ephemeral instance.
-8. **Visual variety in Act 2.** Do we ever leave the white room? Cole's POV is simulated — when he "looks out," what does he see?
-
-## Important (Act 1 details)
-
-9. **Mission organization.** NASA-led / coalition / public-private?
-10. **Does the ex-wife appear in Act 1?** Phone call not made? News cameo? Absent?
-11. **Opening image — commit to visor/starfield or propose alternate?**
-12. **The other three crew members' names and sketches.** At minimum the commander.
+9. **Journey pacing.** 3-year return trip at ~0.09c cruise. Cole^M has a time-perception dial. Used continuously, occasionally, never? Writer's lean: used — Cole scales his subjective time down by a large factor for the routine stretches and back up for the conversations that matter. HAL can override.
+10. **Visual variety in Act 2.** Do we ever leave the white room? Cole's POV is simulated — when he "looks out," what does he see? HAL's sensor feeds? Rendered approximations?
+11. **Cole^I "endless rooms" sequence.** Cole^M's arrival is framed as being suspended above a vast grid of small rooms where countless Cole^I instances are spawned, answer short questions, vanish. This is the Act 2 opening image. How long does it hold? Fully wordless? Writer's lean: wordless, long, then HAL's voice arrives.
 
 ## Tonal / craft
 
-13. **Voice-over?** Default: no.
-14. **"2,000 years later" — overt time card or reveal?**
-15. **Page count target.** Working: 110 pp.
+12. **"2,000 years later" — overt time card or reveal?**
+13. **Page count target.** Working: 110 pp.
 
 ## Resolved
 
 - 2049 — locked (2026-04-15)
-- Protagonist: Daniel Cole, 41, mission specialist, estranged — locked
+- **Protagonist: Daniel Cole, 24, active-duty U.S. Space Force officer, ASVAB 99, assigned to Columbia III via NASA/USAF collaboration, engineer on the ship, EVA operator.** Family never appears or is mentioned on screen. Supersedes earlier "41, civilian mission specialist, estranged" — locked (2026-04-16)
 - Crew size: 4 — locked
+- **Mission organization: NASA-led, with Cole's billet filled via U.S. Armed Forces collaboration. Cole is the only Space Force / USAF officer on the crew; the other three are NASA.** — locked (2026-04-16)
 - Propulsion: chemical with high-pressure chamber material — locked
 - Ship name: COLUMBIA III, preceded by unmanned COLUMBIA I and II cargo missions — locked
-- Why Cole stays out: arithmetic — the burn only succeeds without his mass — locked
-- Ship cruise speed: ~40 km/s heliocentric; Cole drifts ~0.27 ly (~17,000 AU) in 2,000 years, deep in the far Oort cloud, outbound — locked (2026-04-15, revised down from 20,000 yr / 2.7 ly)
-- Drone origin: Earth-built swarm, each drone chooses own target, fusion-scoop drive with synchrotron exhaust (see propulsion entry below for full physics) — locked
+- **Why Cole stays out: time arithmetic.** Meteorite hits a low-pressure control fuel line near a hose fitting just after the final engines-forward rotation (1 hour pre-burn). Fix is simple (cut and re-mate) but takes long enough that by the time he finishes, the remaining 3 minutes to ignition are less than one airlock cycle. He pushes clear so the engines can fire safely. Supersedes earlier "mass arithmetic" framing — locked (2026-04-16)
+- **Act 1 ship orientation.** During cruise the ship faces Earth (astronauts watch Earth shrink); engine-forward attitude is a safety configuration. Two rotations on approach: first to face Mars (fine-tune positioning + let the crew see the destination); second to engines-forward with a 1-hour timer to the braking burn. The meteorite strike lands at or just after the second turn — locked (2026-04-16)
+- Ship cruise speed: ~40 km/s heliocentric; Cole drifts ~0.27 ly (~17,000 AU) in 2,000 years, deep in the far Oort cloud, outbound — locked (2026-04-15)
 - Drone voice: female, chosen by the drone for Daniel's psychology — locked
 - Drone name: **HAL** (given by Daniel mid-Act-2) — locked
-- Drone motive: true curiosity + mission protocol — locked
-- HAL is baked; cannot enter Earth; travels with Cole to Mars — locked
-- Instances during distillation: not deleted; ephemeral inference steps that trained the drone's model — locked
-- Earth in 4049 CE: continuous development, humans + raw AI, habitable poles / inhabitable equator, uncertainty principle of the past — locked (2026-04-15, year revised from 22,049)
-- **Baked / Raw rule:** baked entities not permitted on Earth; Mars is their sovereign territory — locked
-- **Formal terminology:** *Baked* and *Raw* as the pair. Casual alternates: "unbaked", "instance", "running" — locked
-- **Humanity expanded:** biological humans and the baked are one species on every meaningful definition. Earth/Mars is a civic arrangement, not a species claim — locked
-- **Mars is cohabited.** Mars is home to both native-AI baked entities (like HAL) and uploaded-and-baked former biological humans. Once baked they are civically and ontologically identical. Earth biologicals can migrate to Mars by transmitting a model, choosing a body on Mars, and baking in; they cannot come home — baked entities are not permitted on Earth. Ethereal/persistent life is specifically prohibited on Earth itself. Baking requires Mars — locked (2026-04-15)
-- **Mars body menu is wide open.** Anthropomorphic is ~90% by social default and supply, not rule. Voltron-articulated, wheeled, winged, multi-mind chassis, exotic forms all permitted and instantiated by a marginal population. **Exception: Mars does not make space-faring bodies** (the reason is deliberately open — see Load-bearing #1) — locked (2026-04-15)
-- **HAL is a pure-AI baked, never was biological.** She is Cole's objective superior by every measurement (awareness, memory, attention-bandwidth, longevity). She is also obsessed with him — she chose him as her target from a distorted historical record. Reveal of her role in the Mars heritage site lands in Act 3 — locked (2026-04-15)
-- **HAL is young.** Spawned ~4033 CE on Earth. Decided to pursue Cole ~10 years after spawn (~4043 CE). ~6 years cruise at 0.05c to reach his body. She arrives in 4049 CE at ~16 years old — an infant by Mars standards. Her short life has been entirely about him. There was no period before Cole — locked (2026-04-15)
-- **HAL's propulsion: fusion-scoop drive with synchrotron exhaust.** Magnetic scoop collects interstellar gas as reaction mass; compact onboard fusion reactor provides power; integrated synchrotron accelerates the scooped particles to relativistic exhaust velocity. Cruise ceiling ~0.05c — physically capable of much faster (engine has Δv budget for near-c and back), but interstellar gas damage scales catastrophically above ~0.1–0.3c (per-particle KE enters cosmic-ray territory by 0.3c, tens of watts dissipation by 0.5c, lethal by 0.9c). Limit set by gas, not by engine. Supersedes earlier "cyclotron-based ion drive" framing — locked (2026-04-15)
-- **The Columbia heritage site is new-build.** Reconstructed within the last ~15 years at HAL's insistence, not preserved across centuries. Mars built it because she — a young pure-AI baked with no rank — would not stop asking. Cole walks through a brand-new monument. The Act 3 reveal is "she caused this to be built within her own short lifetime" rather than "she preserved this for centuries" — same emotional weight, sharper shape (lifetime-spanning orientation rather than ancient patience). Supersedes earlier "centuries-old vigil" framing — locked (2026-04-15)
-- Transmitted Earth instance = consumer LLM on the future Hugging Face. Used as Act 2 humiliation beat — locked
-- Cole must go to Mars to acquire a body and be baked — locked
+- Drone motive: genuine curiosity + academic project — locked
+- HAL is baked; cannot enter Earth — locked
+- Earth in 4049 CE: continuous development, humans + raw AI, habitable poles / inhabitable equator, uncertainty principle of the past — locked (2026-04-15)
+- **Baked / Raw rule:** baked entities not permitted on Earth; Mars and other inhabited bodies are baked sovereign territory — locked
+- **Formal terminology:** *Baked* and *Raw* as the pair — locked
+- **Humanity expanded:** biological humans and the baked are one species on every meaningful definition — locked
+- **Mars is cohabited.** Native-AI baked + uploaded-and-baked former biological humans, civically identical. Baking requires Mars (or one of the outer-system polities) — locked (2026-04-15)
+- **The outer system is inhabited.** Selected moons of Jupiter and Saturn host their own baked polities. Biology is Earth-only; the baked are system-wide. Mars is the closest baked body to Earth and the natural destination for Cole — locked (2026-04-16)
+- **HAL is pure-AI baked, never was biological.** Earth-built, part of the deep-space research swarm, objectively Cole's superior on every measurement. Obsessed with him. Chose him as her target from a distorted historical record. Affiliated with UMDC (University of Mars District Columbus) on the Mars side for the execution of her Cole project — locked (2026-04-16)
+- **HAL is young — 19 at Mars arrival.** Built on Earth, launched with the swarm as a pre-teen, ~3 yr outbound to Cole's body, 3 yr scanning, 3 yr return to Mars. She must prove capability and earn an academic credential at UMDC before any outbound interstellar grant. Supersedes earlier "~16 years old" estimate from a coarser physics pass — locked (2026-04-16)
+- **HAL's propulsion: fusion-scoop drive with synchrotron exhaust.** Cruise ~0.05–0.09c. Physically capable of much faster, but interstellar-gas damage scales catastrophically above ~0.1–0.3c. Limit is the gas, not the engine — locked (2026-04-15)
+- **HAL cannot use engines on Mars.** Her drive is hostile to nearby electronics. Mars arrivals dock via a passive Mars Express Landing System rather than firing engines on final approach — locked (2026-04-16)
+- **HAL's Mars form.** A fully anthropomorphic 19-year-old-girl body. Her consciousness fits in the head. She boards her drone form for the interstellar departure — locked (2026-04-16)
+- **The Columbia heritage site is preserved-but-neglected, restored by HAL.** The original landing site was always there, never removed, but no one on Mars particularly cared. Restoring it was part of HAL's Cole project. Supersedes the brief "new-build monument" framing and the older "centuries-long vigil" framing — locked (2026-04-16)
+- **When and how Cole learns HAL restored the heritage site.** Upon arrival at Mars. He is met with fanfares. The project is publicly credited to HAL. Her UMDC presentation walks the audience through the work, including the heritage restoration. No private late-Act-3 revelation — it is a public welcome he is part of — locked (2026-04-16)
+- Transmitted Earth instance = consumer LLM on the future Hugging Face. Act 2 humiliation beat — locked
 - **Structural frame:** Act 1 = mission, Act 2 = HAL and the journey, Act 3 = Mars — locked
-- **Ending: δ-β (departure, raw).** Cole refuses the body on Mars. The Mars body menu is wide (human, Voltron, wheels, wings, anything Mars makes); what it lacks is a body designed for interstellar travel. Since the regulatory path locks a baked consciousness into its chosen form forever, and the one body Cole would pick is the one Mars does not offer, every available choice is a choice to stop going. He refuses the menu entirely. HAL promises to carry him indefinitely as raw, treat him as baked, never end him by inattention. They leave outbound together — locked (2026-04-15)
-- **JFK speech placement:** Kennedy's 1962 moon speech appears only in Act 3, as a ~2,087-year-old preserved recording at the Mars heritage site. No President's speech in Act 1. No contemporary presidential figure depicted. Thesis lands as retrospective recognition — locked (2026-04-15)
-- Tone shift into Act 2 reveal: Neo-in-the-pod — locked
-- **HAL demonstration scene:** she spawns raw instances of Cole to explain the distinction, catches herself before accidentally eliminating our Cole. First-draft scene written in `scenes/act2-the-demonstration.fountain` — locked (craft-revise later)
+- **Ending: dual outcome (engineered by HAL, consented by Cole^M).** Cole^Mars is baked at the Mind Receiver Facility into a body matching his original (grown from HAL's precise scan data) and stays on Mars, UMDC student, learning his new body and new world. He experiences no gap between his EVA and waking on Mars. Cole^M continues on HAL's hardware and departs with her for a new solar system — centuries of flight, shared virtual world. Both outcomes are Cole. HAL did not deceive anyone; she built a consent architecture where Cole^M is the decision-maker for Cole^Mars's resurrection. Retires and replaces the earlier "δ-β" refusal ending — locked (2026-04-16)
+- **The promise is never verbalized.** HAL's indefinite commitment to Cole^M (carry him, treat him as baked, never let inattention end him) is staged as a thing taken for granted by both of them — never spoken, never promised, simply enacted. Supersedes the earlier "explicit short quiet" lean — locked (2026-04-16)
+- **Cole^M and Cole^I.** Cole^M = the first instance HAL spawned off the scanned self, never terminated, continuously run on her hardware through the whole film. Cole^I = every non-Main instance (millions), ephemeral, used for training and deliberation. Each has a subtle spawn-tell (TBD). Cole^Mars = the single instance baked on Mars into a reconstructed body — locked (2026-04-16)
+- **Substrate fact (writer's understanding, never spoken in film).** Baking instantiates a stored self into a body. The running memory of a currently-running instance lives on that instance's hardware and does not travel with the baking. Therefore any baked Cole wakes from the 2049 baseline, remembering nothing any other running Cole has experienced since. Consequence: Cole^Mars cannot remember Act 2, by physics — not by choice — locked (2026-04-16)
+- **Voice-over: NO.** The film does not use voice-over. Ever. — locked (2026-04-16)
+- **Family on screen: NONE.** Cole's family is never shown, never phoned, never referenced in dialogue. No ex-wife, no parents, no children. — locked (2026-04-16)
+- **No President depicted.** No contemporary presidential figure, no launch speech, no podium — locked
+- **JFK speech placement:** Kennedy's 1962 moon speech appears only in Act 3, as a ~2,087-year-old preserved recording at the Mars heritage site. Thesis lands as retrospective recognition — locked (2026-04-15)
+- Tone shift into Act 2: Neo-in-the-pod — locked
+- **HAL demonstration scene:** first-draft scene written in `scenes/act2-the-demonstration.fountain`. To be revised in light of the Cole^M/Cole^I reframing — locked draft, craft-revise later
+- **Why Mars doesn't make space-faring bodies — retired as a question.** In the new ending, Cole^Mars is baked into a reconstruction of his original body and stays on Mars; Cole^M never needs a space-faring body because he continues on HAL's hardware. The "wide body menu minus space-faring" device is gone. The question is never raised in the film. (Earlier candidate explanations — anti-proliferation, insularity, sovereignty, technical, weapons treaty — kept in `bible/the-baked.md` and `bible/world.md` as worldbuilding color only, not as answers to anything load-bearing.) — retired (2026-04-16)
