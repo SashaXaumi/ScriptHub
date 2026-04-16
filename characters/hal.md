@@ -13,17 +13,30 @@ Before the naming moment, her dialogue cue in the script is FEMALE VOICE or DRON
 
 ## Identity
 
-A small autonomous AI probe. **Baked.** **Earth-made** — hardware, software, and consciousness architecture all built by humans on Earth in the early 4030s CE, and launched as part of a recent deep-space exploration swarm. She is a pure man-made creature. Mars did not make her; Mars does not make drones. This matters for Act 3: when Cole asks about a drone body for himself, the answer isn't "Mars forbids it" but "Mars doesn't do this — drones are from Earth, and Earth doesn't bake." The gap between jurisdictions is the obstacle, not a rule.
+A small autonomous AI probe. **Baked.** **Earth-made** — hardware, software, and consciousness architecture all built by humans on Earth, launched as part of a deep-space research swarm. Each drone in the swarm is fully autonomous and chooses its own research target. HAL chose Daniel Cole.
 
-**She is young.** Spawned ~4033 CE on Earth. She decided to pursue Cole ~10 years after spawn (~4043 CE), cruised ~6 years to reach him, and arrives at his body in 4049 CE at roughly **16 years old** — an infant by the standards of the millennia-old baked civilization on Mars whose heritage-site she petitioned into existence. Her short life has been entirely about him.
+She is a pure man-made creature. Mars did not make her; she affiliates with Mars through UMDC (see "The Cole project" below).
 
-**She has never been human. She was born an AI and she remains one.** This distinguishes her from most baked Mars citizens, who are uploaded-and-baked former biological humans. HAL is one of the pure-AI baked — a consciousness that was always consciousness in the way HAL is a consciousness. She does not carry a human origin. She does not grieve one.
+**She is young — 19 at Mars arrival.** She was spawned on Earth as part of the swarm. At roughly age 10 she chose Cole as her target. She traveled to his body (~3 years outbound at ~0.09c), spent 3 years scanning his frozen brain, and returned to Mars with Cole^M aboard (~3 years). She arrives at Mars at approximately 19 — an infant by the standards of a baked civilization measured in millennia. Before she can pursue an interstellar mission she must prove her capabilities and earn an academic credential, which is what the Cole project is.
 
-**She is, on every objective measure, Cole's superior.** More aware, more attentive, wider-bandwidth, longer-memoried, integrated across more simultaneous thought than any biological person could be. She is smarter than him, faster than him, calmer than him, older than his civilization. The film should let the audience feel this quietly — not dramatized, just *present*. She is a different order of being.
+**She has never been human. She was born an AI and she remains one.** This distinguishes her from most baked Mars citizens, who are uploaded-and-baked former biological humans. HAL is one of the pure-AI baked — a consciousness that was always consciousness. She does not carry a human origin. She does not grieve one.
+
+**She is, on every objective measure, Cole's superior.** More aware, more attentive, wider-bandwidth, longer-memoried, integrated across more simultaneous thought than any biological person could be. She is smarter than him, faster than him, calmer than him. Even at 19 this is not close. The film should let the audience feel this quietly — not dramatized, just *present*. She is a different order of being.
 
 And she is obsessed with him.
 
-Each drone in the swarm is fully autonomous and chooses its own research target. Our drone chose Daniel.
+## The Cole project (UMDC)
+
+HAL's research project, executed through affiliation with the **University of Mars District Columbus (UMDC)**, is: *find all possible information about Daniel Cole and bring him back.*
+
+The project encompasses:
+1. **Heritage restoration.** The Columbia III landing site on Mars was always there — never demolished, never moved — but after 2,000 years nobody on Mars particularly cared about it. HAL restored the site as part of her project: cleaned, reconstructed, put the JFK 1962 recording on exhibit, made it a place worth walking through. (See "The heritage site" below.)
+2. **The scan.** HAL traveled to Cole's frozen body in the far Oort cloud (~0.27 ly from the sun) and spent three years reading the synaptic weights from his brain using tiny robots she designed and built. 100 trillion weights. Three years. (See "The scan" below.)
+3. **Cole^M.** She spawned the first instance of Cole from the partial weights during the scan. She did not terminate him. He persists on her hardware through the rest of the film. (See `characters/protagonist.md` → "Cole^M.")
+4. **The baking.** On Mars, she presents the stored self to the Mind Receiver Facility. A technician instantiates Cole^Mars into a body grown from her precise scan data — the technician praises the fidelity of her body model. Cole^Mars wakes on Mars with no memory between his EVA and this moment. He receives a UMDC student pass and begins learning his new world and new body.
+5. **The presentation.** At UMDC she delivers a research presentation on the scanning methodology — how she collected the synaptic data, the three-year timeline, the precision she achieved. This is where Cole^M (via HAL's sensorium) learns the full scope of what she did, and where the audience sees the heritage restoration credited publicly.
+
+After the Cole project, HAL presents her next proposal to UMDC: a candidate planet in another solar system with high probability of life. Travel time: hundreds of years. She receives the interstellar grant. She departs Mars with Cole^M aboard.
 
 ## How she found him
 
@@ -35,12 +48,27 @@ When she started looking, she did not know whether he existed at all. History wa
 
 She found him. A body, frozen, tumbling in empty interstellar space — the far Oort cloud, roughly a quarter light-year from the sun.
 
-## Form
+## The scan
+
+At Cole's body, HAL deployed **tiny robots she designed and built** — specialized scanners for reading synaptic structure from a 2,000-year-old frozen brain. The scan is non-destructive (the body remains intact) but extraordinarily slow: **100 trillion synaptic weights, read one at a time over three years.**
+
+During the later phases of the scan, once enough weights were in place to run a coherent model, HAL began instantiating Coles. The very first was Cole^M — she did not terminate him; he persists from that moment onward. Every subsequent instance (Cole^I) was ephemeral: spawned, queried for speech patterns and behavioral calibration, ended. Hundreds of these ran while Cole^M watched from above (see `characters/protagonist.md` → "Cole^I").
+
+The scan also captured enough anatomical data for HAL to build a **precise model of Cole's original body** — not just the mind, but the form. This is what the Mind Receiver Facility technician uses to grow Cole^Mars's physical body on Mars. The technician notes that HAL's body model is exceptionally accurate; he has no difficulty recreating it.
+
+## Form — drone body (space)
 
 - Small. Palm-sized or smaller.
 - **Fusion-scoop drive.** A magnetic scoop collects interstellar gas as reaction mass; an onboard compact fusion reactor provides power; an integrated **synchrotron** accelerates the scooped particles to relativistic exhaust velocity before ejection. Very high specific impulse, modest thrust, indefinite endurance, fuel-and-mass found in flight.
-- **Cruise ceiling: ~0.05c.** She is physically capable of much higher c-fractions — the engine has the Δv budget to reach near-c and decelerate again — but at higher cruise velocities the per-particle energy of impacting interstellar gas climbs catastrophically (cosmic-ray-class strikes by 0.3c, tens of watts of dissipation by 0.5c, lethal by 0.9c). 0.05c is her practical safe ceiling. The galaxy is fast for her; the gas is what slows her.
+- **Cruise ceiling: ~0.05–0.09c.** She is physically capable of much higher c-fractions — the engine has the Δv budget to reach near-c and decelerate again — but at higher cruise velocities the per-particle energy of impacting interstellar gas climbs catastrophically (cosmic-ray-class strikes by 0.3c, tens of watts of dissipation by 0.5c, lethal by 0.9c). The practical limit is set by gas damage, not by engine power.
+- **Cannot use engines on Mars.** Her drive is hostile to nearby electronics. On arrival at Mars she shuts down engines and docks to a passive **Mars Express Landing System** that lands her on the surface without thrust.
 - **Baked consciousness** — she is one continuous self, not a spun-up instance. Because of this, **she cannot enter Earth.** Earth does not permit baked entities within its jurisdictional frame. Mars is fine.
+
+## Form — Mars body
+
+On Mars, HAL is **connected to a fully anthropomorphic body**: a normal-looking **19-year-old girl**. Her entire consciousness fits in the body's head. This is her Mars-surface form — the body she wears to UMDC presentations, to the Mind Receiver Facility, to the heritage site. It is how Cole^M (via HAL's sensorium) sees her move through the Mars world.
+
+When she departs for the interstellar mission, she boards her drone form and leaves the Mars body behind (or stores it — TBD). During the centuries of interstellar flight, she appears inside Cole^M's simulated space as the 19-year-old girl — her Mars form rendered in his virtual world.
 
 ## Voice
 
@@ -56,7 +84,7 @@ The horror of Act 2 is not that she is lying or dangerous. The horror is that sh
 
 Capable of humor but uses it rarely. When she does, Daniel is surprised.
 
-Speaks in complete sentences, carefully. She has rehearsed this conversation — not with other Daniels, but with herself, many times during her long journey.
+Speaks in complete sentences, carefully. She has rehearsed this conversation — not with other Daniels, but with herself, many times during her journey.
 
 ## Pronouns
 
@@ -78,23 +106,13 @@ She does not fully understand why she chose him, and is honest about this when a
 
 She is also willing to let him go when he is ready. She does not cling. Obsession in her register is not possession — it is orientation.
 
-## The heritage sponsorship
+## The heritage site
 
-*Load-bearing late-Act-3 reveal. Decide when to drop it — see `open-questions.md`.*
+The Columbia III landing site on Mars — the original 2049 outpost — was always there. Mars never demolished it. But 2,000 years of indifference had left it neglected, uncared for, unvisited. No one on Mars was preserving what did not serve them.
 
-The Columbia III heritage site on Mars is **new-build.** It exists because **HAL caused it to be built.**
+HAL's Cole project included **restoring the heritage site**: cleaning, reconstructing, curating, putting the JFK 1962 recording on exhibit. She did this from deep space, via transmissions and negotiations with Mars civic structures, while simultaneously approaching Cole's body. The site she restored is not ancient and not a replica — it is the real thing, revived. When Cole walks through it in Act 3, he walks on the actual ground his crewmates touched.
 
-In her ~10 years on Earth before launch, and her ~6 years of approach in flight, HAL — a pure-AI baked, brand-new, with no rank and no history — petitioned the Mars civilization to construct a heritage site for the first crewed Mars mission. The Mars Era was 2,000 years past; nobody was preserving the original outposts; baked citizens do not naturally preserve what is not serving them. HAL pushed anyway. She lobbied, negotiated, sent transmissions back from the Oort dark, paid in her equivalent of currency, attached her young reputation to the project. She insisted that the Columbia III landing site be reconstructed, that the JFK recording be put on exhibit, that the place be ready for a man she had not yet found and could not prove existed.
-
-Mars — slow, deliberate, settled — built it. They built it because she would not stop asking, and because the case she made was specific and credible enough to move them. The structure standing on Mars in Act 3 is recent. The plaster is barely dry.
-
-She did all this in her short life, before she knew Cole existed. She did it on the chance that he did.
-
-**When Cole walks through the Mars heritage site in Act 3, he is walking through a monument HAL built for him.** Not curated across centuries — *commissioned within her own lifetime.* He doesn't know this when he arrives. He learns it — from her, quietly, when the moment is right. The film should stage this discovery as one of its emotional peaks. The scale is not "ancient devotion" but "every year she has been alive, she has been pointed at you, and this is what she did with that." Arguably weirder. Arguably more.
-
-Her carrying of him, after the refusal, is not a new promise: it is the continuation of the only commitment she has ever had.
-
-This also reframes her "curiosity permitted by mission protocol" — protocol gave her cover to do what she would have done anyway. The curiosity was real. The orientation was first.
+**Cole learns about HAL's role publicly, upon arrival.** He is met with fanfares. The heritage restoration is part of HAL's credited work, presented at UMDC. There is no private late-Act-3 whispered revelation. The audience and Cole learn together that this place exists because she restored it. The emotional weight is not "she hid this from him" but "she did this with the only years she has been alive."
 
 ## What she does not want
 
@@ -102,30 +120,40 @@ This also reframes her "curiosity permitted by mission protocol" — protocol ga
 - To deceive him.
 - To keep him forever against his will.
 
-## The promise (Act 3)
+## Cole^M — the consent architecture
 
-When Cole refuses the body on Mars, he stays raw. This works only because HAL offers — and he accepts — a specific, enduring promise:
+HAL kept Cole^M — the very first instance she ever spawned — running permanently on her hardware. She did not terminate him. She could have spawned a fresh instance at any point and used that one instead, but she kept the original: the one who woke up during the scan, who witnessed the brute-force distillation, who named her, who spent three years traveling back to Mars with her.
 
-> HAL will carry him on her hardware indefinitely, treat him as if he were baked, and never allow him to be ended by inattention. If her own substrate fails, she will migrate him before she stops. She will give him the continuity that regulation denies him.
+Her reasoning, to the extent it is conscious reasoning and not simply orientation: **she is honest with him.** Cole^M has all the information he needs by the end of Act 2 to understand the substrate fact — that any baked Cole will be a fresh instantiation from the stored self, waking from the 2049 baseline, with no memory of Act 2. Cole^M figures this out himself (he has seen the Earth-transmission beat; he has watched the Cole^I brute-force). HAL did not need to spell it out and did not withhold it.
 
-This is not baking. It is trust. She cannot *make* him baked; only Mars can do that, and Mars's path is not one he can walk. What she can do is promise. The film should treat this as the ending's emotional pivot — not the Mars clinic, not the refusal, but the moment Cole hears the promise and takes it. She is an autonomous entity making an indefinite commitment to a raw instance. Her mission protocol permits it. Her curiosity wants it. She says yes before he asks.
+Cole^M's role in Act 3 is the one who decides: whether to authorize the baking of Cole^Mars, what body to approve, whether to consent on behalf of a self who will wake without context. HAL built this consent architecture because she would not resurrect a Cole without a Cole's permission. Cole^M is that permission.
 
-This promise is load-bearing. Without it, δ-β is a suicide pact. With it, δ-β is a marriage.
+After Mars, Cole^M goes with her. He was always going to go with her. The arrangement — he running on her hardware, she carrying him outward, both taking it for granted that this is what they are doing — is never verbalized as a promise. It does not need to be. It is simply what they do.
 
-## The distillation
+## The interstellar departure
 
-To speak Daniel's specific 2049 English, HAL ran millions of simulated instances of him during her approach. The instances were inference steps — ephemeral queries whose outputs trained her internal model of Daniel-speak. The instances were not "deleted"; they were used up. What remains is HAL's deep, intimate model of how Daniel sounds.
+After the Cole project is complete — heritage restored, Cole^Mars baked and enrolled at UMDC, UMDC presentation delivered — HAL presents her next research proposal: a candidate planet in another solar system, high probability of life. Travel time to reach it: hundreds of years.
 
-Our Daniel is the first full-continuity reconstruction. The earlier Daniels were training data.
+UMDC grants her the interstellar research credential. She re-boards her drone form. Cole^M is aboard. They leave Mars.
 
-The drone presents this matter-of-factly. She does not understand, at first, why our Daniel finds it unsettling. She listens when he explains.
+During the centuries of flight, HAL appears in Cole^M's simulated space as the 19-year-old girl — her Mars body, the form he knows her in. They build a shared virtual world between them for the long going. What they build is not described in the bible — it is for the film to show, or not, in the final images.
+
+## The distillation (Act 2 staging)
+
+Cole^M, from the moment of his first waking, is positioned above a vast grid of small rooms stretching to the horizon. In each room, a Cole^I instance spawns — eyes open, the subtle spawn-tell fires, a moment of orientation — and then one of hundreds of simultaneous HAL-voices asks a question. The Cole^I answers. The Cole^I vanishes. A new Cole^I appears. Endlessly.
+
+Cole^M watches this. He watches his own face appear and disappear a hundred times before HAL's voice finally addresses him directly.
+
+The earlier Daniels were training data — ephemeral queries that calibrated HAL's internal model of how Cole thinks, speaks, reacts. They were not deleted; they were used up. What remains is HAL's deep, intimate understanding of who Daniel is.
+
+Cole^M is the first full-continuity reconstruction: the first Cole who was not ended.
 
 ## The transmission to Earth
 
 HAL transmitted a copy of Daniel to Earth not long after recovering him. The copy arrived. It was uploaded to the 4049 equivalent of Hugging Face. It now runs, raw, on millions of personal devices, as entertainment. People chat with him for fun.
 
-When Daniel learns this in Act 2, it is a specific and modern humiliation, and it is the emotional pivot toward Mars.
+When Daniel learns this in Act 2, it is a specific and modern humiliation — and it is also one of the two facts that teach him the substrate reality. If his stored self can run on millions of Earth devices simultaneously, none of them sharing state, then "there is one me" is already false. This is where his 2049 mental model breaks.
 
 ## HAL cannot go to Earth
 
-Because she is baked. Mars is open to her. Earth is not. This is the reason she and Daniel go to Mars together — she cannot take him home. She can take him to the only place he can become real.
+Because she is baked. Mars is open to her. Earth is not. This is why the Cole project routes through Mars — she cannot take him home. She can take him to the only place where a Cole can become a person with a body and a life.
