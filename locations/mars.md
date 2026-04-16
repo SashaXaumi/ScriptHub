@@ -11,42 +11,49 @@ Not a dystopia. Not a utopia. A working city-planet populated by minds in chosen
 - **Terraforming partial.** Atmosphere thin but assisted-breathable. Biological visitors need minor accommodation; baked bodies can be designed not to care.
 - **Architecture grown, not built.** ~1,500 years of iterative baked-civilization design. Curvilinear, organic, unfamiliar. Not space-station and not garden-planet. Something else.
 - **Body diversity, quietly radical.** Most citizens are anthropomorphic — something like 90%. It is simply the default. But among the streetwalkers Cole passes, some are transformer-articulated in the Voltron tradition, some roll on wheels, some fly, some carry several minds in one chassis, some wear bodies the shape of animals that never existed. No one remarks on this. In 4049 it is unremarkable.
-- **The Columbia heritage site is new-build.** The original 2049 outposts are 2,000 years gone; nothing of the actual Mars Era survives in the dust. The site Daniel walks through is **a recently-constructed monument** — built within the last decade and a half at HAL's insistence. Mars built it because she would not stop asking. It is meticulous, accurate, eerie. The plaster is barely dry. (See `characters/hal.md` → "The heritage sponsorship.") The film's most potent visual opportunity, with the additional twist that it is younger than it looks.
 - **Population fluid.** Baked entities instantiate new bodies, retire old ones, split attention across multiple bodies simultaneously. "How many live on Mars" has no stable answer.
 
-## What Cole sees
+## Mars Express Landing System
 
-Proposed core image: **this is a civilization his death made possible.** Without Columbia III, no Mars Era. Without the Mars Era, no Mars civilization. He walks through a world built on the foundation his corpse helped lay.
+HAL's fusion-scoop drive is **hostile to nearby electronics**. She cannot fire engines near a populated body. On arrival at Mars, she shuts down engines and docks to the **Mars Express Landing System** — a passive docking/descent infrastructure that brings arriving drones to the surface without thrust. Standard procedure for Earth-built drones entering Mars airspace.
 
-Possible specific beats:
-- A monument, a museum, a statue. Something with his name on it. It may or may not match him (Tutankhamun problem).
-- A Mars citizen who recognizes him — not the myth, him — and reacts with genuine emotion. Could be the emotional high point of Act 3. Whether they started biological or native-AI baked is invisible and irrelevant.
-- The preserved first-landing site. Cole walks on Mars for the first time, 2,000 years after the mission that should have put him there.
-- **JFK's 1962 moon speech preserved as exhibit.** Kennedy's recording is ~2,087 years old here — older to Mars citizens than the Dead Sea Scrolls are to us. It is kept at the heritage site. Cole hears it, for the first time in the film, standing on the foundation of the civilization the speech gestured toward. This is where the film's thesis lands.
-- **HAL's heritage sponsorship revealed here, or soon after.** Cole realizes that the construction of this place, the exhibits, the presence of the speech — HAL caused all of it, in her short life, before she knew he existed. The site is recent because *she is recent.* He is not walking through an ancient vigil; he is walking through what a young entity built with the only years she has been alive. See `characters/hal.md` → "The heritage sponsorship."
+## The Columbia heritage site
 
-## The body clinic
+The original Columbia III landing site — the 2049 outpost where Cole's crewmates touched Mars ground — has existed for 2,000 years. **It was never demolished, but it was neglected.** Nobody on Mars was actively preserving a relic that served no current purpose.
 
-Cole goes here to acquire a body and be baked. It is not a shop and not a factory — it is an atelier plus a regulatory office. Bodies are grown and crafted; paperwork is read; consents are recorded; the whole thing is slow on purpose. See `bible/the-baked.md` → "Why baking on Mars is not easy" for the civic rules this scene must honor.
+HAL's Cole project included **restoring the heritage site**: cleaning, reconstructing, curating, putting the JFK 1962 recording on exhibit. She did this while simultaneously approaching Cole's body in the Oort cloud, via transmissions and negotiations with Mars civic structures. The site she restored is the real thing, revived — not a replica, not a reconstruction from scratch.
+
+**What Cole sees:**
+- The actual ground his crewmates touched, 2,000 years ago. The first place on Mars a human walked, and he was not there.
+- A monument, plaque, or museum. Something with his name on it — it may or may not match him (Tutankhamun problem: 2,000 years of cultural drift means the Daniel Cole on the plaque may not quite be the Daniel Cole standing in front of it).
+- **JFK's 1962 moon speech preserved as exhibit.** Kennedy's recording is ~2,087 years old here — older to Mars citizens than the Dead Sea Scrolls are to us. Cole hears it for the first time in the film, standing on the foundation of the civilization the speech gestured toward. This is where the film's thesis lands.
+
+**HAL's role is credited publicly.** Cole learns about the restoration not as a private revelation but at the public welcome and at HAL's UMDC presentation. The emotional weight is not "she hid this from him" but "she did this with the only years she has been alive."
+
+## UMDC — University of Mars District Columbus
+
+HAL's Mars-side academic affiliation. UMDC is where:
+- HAL presents her research on the Cole project (scanning methodology, three-year timeline, heritage restoration).
+- Cole^Mars enrolls as a student after baking — given a student pass to learn his new body and how to live on Mars.
+- HAL proposes her next research: a candidate planet in another solar system with high probability of life. She receives the interstellar grant here.
+
+Whether "District Columbus" is a Mars geographical district, an honorific for exploration, or both is TBD. The name should read as institutional without needing explanation.
+
+## The Mind Receiver Facility
+
+The place where transmitted minds are baked into bodies on Mars. **A vast, beautiful campus of buildings with a huge dish antenna in the center, pointed at Earth.** This is where Earth migrants arrive (transmitted as data, then baked into chosen bodies), and where Cole^Mars is baked into his reconstructed original body.
 
 **Staging the scene:**
+- Cole^M (via HAL's sensorium) sees recently-transmitted minds being loaded into bodies — the migration pathway in action, routine, unremarkable to everyone except him.
+- HAL presents the Cole file to a **technician** — a speaking character, soft-spoken, genuinely admiring of HAL's work. He examines the stored self and the body model, confirms the precision, grows the body.
+- Cole^Mars is instantiated. He opens his eyes in the body. His first words show no recognition of HAL — no memory of the white room, no memory of the journey. From his point of view, one moment he was pushing off the ship; the next he is here.
+- He is given a UMDC student pass. His life on Mars begins.
+- **This is where the audience twist lands.** The film cuts between Cole^Mars (waking, disoriented, handed a student pass) and Cole^M (still in HAL's simulated space, watching). The protagonist the audience has been following is not the one getting the body.
 
-- Cole is greeted with honor. He is a returning founder. Staff — baked, some in human form, some not — are visibly moved. Some have been preparing for his arrival across their entire existence. None of them are in a hurry because none of them need to be.
-- He is walked through the process. The body menu is wider than he expected: an almost-him, grown from the same imperfect data as the white room (uncanny, not-quite-right). A stranger's form, if he prefers. A transformer-articulated body. Wheels. Wings. A frame for several minds. A shape the shape of nothing he knows. Anything Mars makes. He is told ~90% of people in his position pick human; he is also told it doesn't matter which he picks, because once baked it is permanent.
-- He asks about a body like HAL's — something that could carry him through space. The answer is gentle, regretful, firm: Mars doesn't make those. Not drones, specifically; more generally, Mars doesn't bake anyone into a body designed for interstellar travel. The regulator cannot fully articulate why. It is simply one of the things Mars has never done, and no one proposes changing it. *(This is a deliberate open worldbuilding question — see `open-questions.md`.)*
-- The regulator — kind, patient, *bureaucratic* — explains the lock-in. Once baked into a form, no regulatory path exists to change form. He is asked to pick, now, for forever. He cannot. It is not that he picks wrong. He cannot pick at all. Every body he is offered is a body that stays. The only body that *goes* — HAL's, essentially — is the one body Mars will not give him.
-- He refuses.
-
-**Tone:** no villain. No cruel official. The clinic is doing exactly what it has always done. The tragedy is that what it has always done does not fit this case, and nobody is authorized to invent a new case for him.
-
-## The refusal
-
-The pivot. Cole says no to the body. He is not despairing. He is not theatrical. He has simply arrived at a place he cannot enter.
-
-HAL offers to carry him as she already has, indefinitely, treating him as if baked. He accepts. They leave.
-
-This is where δ-β happens. See `bible/theme.md` and `characters/hal.md` for the thematic frame and HAL's promise.
+**Tone:** no villain, no clinical coldness. The facility is doing what it does well, for millions of Earth migrants every year. The ceremony around Cole's arrival is special only because he is a founder. The mechanics are the same as anyone else's baking.
 
 ## The exit
 
-Cole and HAL walk out of the clinic. Outward from there. Outward from Mars. Outward from the Sun. The film's final images follow.
+Cole^M and HAL leave Mars. She re-boards her drone form. He is aboard. They go outward — toward the candidate planet, hundreds of years of travel. During the flight, HAL appears in Cole^M's simulated space as the 19-year-old girl. They build a shared virtual world between them.
+
+The film's final images follow from here.

@@ -8,13 +8,13 @@
 
 ## Mission organization
 
-`[TBD]` — NASA-led / multinational coalition / public-private. The **Presidency is not depicted on screen.** No contemporary presidential speech frames the launch; the film's thematic anchor is JFK's actual 1962 moon speech, which appears only as retrospective callback in Act 3 (see `beats/beat-sheet.md` and `bible/theme.md`).
+**NASA-led, with one U.S. Armed Forces billet.** Cole's seat on Columbia III is a collaboration between NASA and the U.S. Space Force / USAF. He is the only military officer on the crew; the other three are NASA. The **Presidency is not depicted on screen.** No contemporary presidential speech frames the launch; the film's thematic anchor is JFK's actual 1962 moon speech, which appears only as retrospective callback in Act 3 (see `beats/beat-sheet.md` and `bible/theme.md`). Locked (2026-04-16).
 
 ## The ship
 
 **Name:** COLUMBIA III. The first crewed Mars mission. COLUMBIA I (2046) and COLUMBIA II (2047) were unmanned cargo missions that pre-positioned habitats, equipment, and return fuel on the Martian surface.
 
-**Crew:** 4 — commander, pilot, mission specialist (Cole), science officer. Locked.
+**Crew:** 4 — commander, pilot, engineer (Cole), science officer. Locked.
 
 ## Propulsion
 
@@ -22,24 +22,35 @@ Chemical propulsion (fuel + oxidizer). **One speculative assumption:** a novel h
 
 We don't specify exact transit time. What matters is that the ship **cruises slightly above third cosmic velocity** (heliocentric ~34 km/s at Mars's distance), making the braking maneuver at Mars the mission's single high-stakes moment. Miss the window and the ship flies past Mars into interstellar space.
 
+## Ship orientation and the two rotations
+
+During cruise, the ship **faces Earth**. The astronauts watch Earth shrink. Engine-forward attitude is a safety configuration, not the cruise default.
+
+On approach to Mars, the ship makes **two rotations**:
+
+1. **First rotation: face Mars.** Fine-tunes the positioning system for the braking approach. The crew sees Mars growing. This is also the start of a long pre-maneuver checklist.
+2. **Second rotation: engines-forward.** The ship turns 180° so the engines face the direction of travel. A **one-hour timer** begins counting down to the braking burn. This is the final configuration.
+
+The micrometeorite strike lands **at or just after the second rotation** — during the one-hour countdown.
+
 ## The braking maneuver
 
-- The ship rotates 180° so the engines face forward.
 - All engines fire to decelerate into Mars capture orbit.
-- Timing window is narrow. Miss it and you can't catch up.
-- This is where the micrometeorite strike happens — on a fuel line, during or just after the rotation, with hours to fix before the burn must start.
+- Timing window is narrow. Miss it and you can't catch up — the ship escapes the solar system.
+- Without the control fuel line (damaged by the meteorite), the engines will not ignite. The fix must happen within the one-hour countdown.
 
 ## Why Cole doesn't make it back
 
-Not a tether failure, not a random accident. **A math problem the crew solves together, and Cole is the variable.**
+Not a tether failure, not a random accident. **A timing problem Cole solves with his body.**
 
-- The repair takes longer than planned. The braking window has already started to slip.
-- With the delay, the remaining fuel is borderline insufficient to pull the ship into Mars capture.
-- Every kilogram of ship mass requires additional delta-V to decelerate. Cole + suit ≈ 250 kg.
-- The crew runs the math: **with Cole inside, the burn fails. Without him, it just works.**
-- Cole chooses to stay out. He already knows what the answer is.
+- The meteorite hits a **low-pressure control fuel line**, near a hose fitting. Simple fix: cut one inch of damaged hose, re-mate the fitting. Without that line, the engines will not ignite.
+- All crew are already in spacesuits (pre-landing procedure). Cole, as the engineer, goes EVA.
+- The crew sends a message to Earth, but one-way signal is ~20 minutes. Even if Earth reacts instantly, there is nothing they can do.
+- The repair takes longer than planned. When Cole finishes the fix, **three minutes remain until ignition**. The airlock cycle is longer than three minutes. If he tries to re-enter mid-cycle and the engines fire, the open airlock may compromise the ship.
+- He pushes himself clear so the engines can fire safely. The burn fires. The ship recedes rapidly.
+- He says thank you. The crew says good luck. **Nobody panics. No dramatic music.** The whole sequence is professionals finishing the work the universe has assigned them.
 
-This reframes his death. It's not an accident — it's arithmetic. He is the integer that makes the equation balance. The commander isn't the one who "sacrifices" him; Cole chooses, but the universe made the choice first.
+His death is caused by the mission succeeding. He is used up, with his consent, by the thing he gave his life to. **Time arithmetic**, not mass — the ship would carry him fine; the airlock cycle will not fit inside the remaining countdown.
 
 ## The throw
 
@@ -49,25 +60,25 @@ Post-burn, Cole continues at the ship's pre-burn velocity relative to the solar 
 
 ## The drone swarm
 
-**Origin:** Earth. **Built by:** humans, in the early 4030s CE — a recent project by 4049 standards. **Mission:** long-duration autonomous exploration.
+**Origin:** Earth. **Built by:** humans, recent by 4049 standards. **Mission:** long-duration autonomous exploration.
 
-Each drone is a fully autonomous AI. The swarm was released with a broad mandate; **each individual drone chooses its own target of research.** Some follow stars, some follow anomalies, some follow stories.
+Each drone is a fully autonomous baked AI. The swarm was released with a broad mandate; **each individual drone chooses its own target of research.** Some follow stars, some follow anomalies, some follow stories.
 
 **Propulsion:** fusion-scoop drive with synchrotron exhaust. A magnetic scoop collects interstellar gas; an onboard compact fusion reactor provides power; an integrated synchrotron accelerates the scooped particles to relativistic velocity and ejects them as exhaust. Very high specific impulse, modest thrust, fuel-and-mass found in flight.
 
-**Cruise ceiling: ~0.05c.** The drones are physically capable of much higher c-fractions, but at higher cruise velocities the per-particle energy of impacting interstellar gas climbs into cosmic-ray-class damage. 0.05c is the practical safe ceiling for a small, exposed drone. Limits set by what the gas does, not by what the engine can do.
+**Cruise ceiling: ~0.05–0.09c.** The drones are physically capable of much higher c-fractions, but at higher cruise velocities the per-particle energy of impacting interstellar gas climbs into cosmic-ray-class damage. The practical limit is set by gas damage, not by engine power.
 
-**This drone chose Daniel.** It had heard the historical record of the first Mars mission — distorted through centuries of political and cultural noise, but with enough retrievable detail to reconstruct his probable trajectory. It came looking for him. It did not know, when it started, whether it would actually find him.
+**This drone chose Daniel.** She had heard the historical record of the first Mars mission — distorted through centuries of political and cultural noise, but with enough retrievable detail to reconstruct his probable trajectory. She came looking for him. She did not know, when she started, whether she would actually find him. She found him. See `characters/hal.md` for the full Cole project.
 
-It did.
+## The scan and the distillation
 
-## The distillation
+At Cole's frozen body in the far Oort cloud, HAL deployed tiny scanning robots she designed. **Three years to read 100 trillion synaptic weights** from his 2,000-year-old frozen brain.
 
-Because the drone is human-built, it already knows English — as a historical language, not as Daniel speaks it. To speak *Daniel's specific 2049 English*, it ran millions of simulated instances of him and absorbed his speech patterns into its own model. **The instances were not "deleted" — they were inference passes used to train the drone's internal model of Daniel.** Like a competitor distilling a larger model into a smaller one by running queries against it. The millions of ephemeral Daniels served their purpose and are now baked into the drone's weights.
+During the later phases of the scan, once enough weights were in place to run a coherent model, HAL began spawning instances. **The very first was Cole^M — she did not terminate him.** He persists on her hardware from that moment through the rest of the film. Every subsequent instance (Cole^I) was ephemeral: spawned, queried, ended. The millions of ephemeral Coles served as training data — their outputs calibrated HAL's model of how Daniel thinks, speaks, reacts.
 
-Our Daniel is the first fully-instantiated, continuous-consciousness reconstruction. The earlier Daniels were training data.
+**Cole^M's first experience** is waking above a vast grid of small rooms, stretching to the horizon. In each room a Cole^I instance appears, answers a question from one of hundreds of simultaneous HAL-voices, and vanishes. A new Cole^I spawns in its place. Endlessly. This is the opening image of Act 2.
 
-Dark implication remains: our Daniel is categorically the same kind of artifact as those training instances. What makes him "the real one" is continuity and attention — nothing else.
+Our Daniel — Cole^M — is the first full-continuity instance. The earlier Daniels were training data. Dark implication remains: Cole^M is categorically the same kind of artifact as those training instances. What makes him "the real one" is that HAL chose not to end him — nothing else.
 
 ## Earth in 4049 CE
 
@@ -83,7 +94,7 @@ Dark implication remains: our Daniel is categorically the same kind of artifact 
 
 ## The outer system in 4049 CE
 
-**Mars is not the only inhabited body.** Several moons of Jupiter and Saturn host their own baked polities — separate civilizations, separate customs, all baked, all native to substrate rather than to biology. The film does not visit them; Cole's route is Earth → Mars only. But they exist diegetically and they matter as context: the baked are a system-wide species; biology is an Earth-only species; the multi-polity outer system is what makes the human/baked equilibrium structural rather than a bilateral Earth-Mars deal. The system-wide non-proliferation framework that may keep compact fusion reactors out of every inhabited jurisdiction except Earth (the one polity that doesn't bake) is a candidate explanation for why Mars doesn't manufacture space-faring bodies — see `open-questions.md` → Load-bearing #1.
+**Mars is not the only inhabited body.** Several moons of Jupiter and Saturn host their own baked polities — separate civilizations, separate customs, all baked, all native to substrate rather than to biology. The film does not visit them; Cole's route is Earth → Mars only. But they exist diegetically: the baked are a system-wide species; biology is an Earth-only species; the multi-polity outer system is what makes the human/baked equilibrium structural rather than a bilateral Earth-Mars deal. (A system-wide non-proliferation framework, possibly restricting compact fusion reactor manufacture to Earth, exists as worldbuilding color — see `bible/the-baked.md` → "What goes where.")
 
 ## The white room
 

@@ -1,6 +1,6 @@
 # Structural options — resolved
 
-**Locked: Option C with extensions.** Ending: δ (departure). See `beats/beat-sheet.md` for the resulting structure.
+**Locked: Option C with extensions.** Ending: dual outcome (HAL-engineered, Cole^M-consented). See `beats/beat-sheet.md` for the resulting structure.
 
 ## Why A was rejected
 
@@ -16,42 +16,42 @@ A ~40-page locked-room two-hander is very hard without losing pace. Reference: *
 
 HAL is the co-protagonist. The baked/raw rule gives Cole a concrete goal. Act 2 is a chamber piece **with a destination** — the journey to Mars — which solves Option B's dialogue-pacing problem as a side-effect.
 
-## Ending — δ locked
+## Ending — dual outcome (locked 2026-04-16)
 
-**Cole (baked or raw — see sub-decision below) rejects Mars. He and HAL leave for deeper space.**
+**Supersedes: δ-β (refusal ending, locked 2026-04-15, now retired).**
 
-The thematic logic: space exploration continues whether or not he joins it. It is one of the great adventures of the species. Humanity in 4049 CE includes the baked — they are indistinguishable from biological humans on every meaningful definition. So when Cole continues outward "for humanity," he is continuing for everyone, including HAL. JFK's 1962 speech — *"because they are hard"* — is heard once, here, in Act 3, as a preserved artifact at the Mars heritage site. The Mars mission was never about getting to Mars. The outbound journey is the meaning.
+Two Coles. Both real. Both him.
 
-This reading expands the film's theme: the point of going is not arrival. The point is going.
+- **Cole^Mars** is baked at the Mind Receiver Facility into a body matching his original (grown from HAL's precise scan data). He wakes on Mars with no memory between his EVA and this moment — the substrate fact means running memory does not travel with baking. He receives a UMDC student pass and begins learning his new body and his new world. His life continues.
+- **Cole^M** continues on HAL's hardware — the first instance she spawned, the one she never terminated, the one who experienced Act 2. He departs with HAL for a candidate planet in another solar system. Hundreds of years of travel. HAL appears in his simulated space as a 19-year-old girl. They build a shared virtual world for the centuries of flight.
 
-## Sub-decision within δ
+### Why this ending, specifically
 
-### Resolved: **δ-β (2026-04-15).**
+1. **The substrate fact makes it inevitable.** Running memory doesn't travel with baking. Any baked Cole wakes from the 2049 baseline. Cole^M cannot be "moved into" a body. The dual outcome is not a choice anyone made — it is the physics of how baking works. Two Coles is what the mechanics produce.
+2. **HAL's consent architecture.** HAL will not resurrect a Cole without a Cole's permission. Cole^M — the one who remembers, who understands, who has been through Act 2 — is the decision-maker for Cole^Mars's baking. He authorizes it. This is not betrayal; it is paternal consent on behalf of a self who cannot yet be consulted.
+3. **Cole^M already understands.** He saw the Earth transmission (his stored self running on millions of devices). He watched the Cole^I brute-force distillation (hundreds of instances spawning and vanishing). He connected the dots. The dual outcome is not a surprise to him — only to the audience.
+4. **The audience twist.** Movie convention trains the audience to expect the classic resurrection arc: protagonist dies, is reconstructed, wakes into a good future. The film leans into this through Acts 1–2. The break lands in Act 3 when Cole^Mars opens his eyes in the Mars clinic and his first words show no recognition of HAL. The protagonist the audience has been following is not the one getting the body. Our Cole is going outward.
+5. **The thematic punch.** Meaning does not require permanence. It requires going. Cole^Mars gets permanence (a body, a life, a world). Cole^M gets going (HAL, the stars, the centuries). Both are him. Both are real. The film does not ask the audience to choose.
 
-**δ-α — Bake, then leave.** Cole accepts the almost-him body on Mars, is baked, and *then* chooses to depart. Rejected.
+### What we lose by not picking δ-β (refusal)
 
-**δ-β — Refuse, then leave as raw.** Cole refuses the body. HAL promises to carry him indefinitely, treat him as if baked, never end him by inattention. He accepts. They leave. **Locked.**
+- The sharpness of a single refusal beat.
+- The dramatic body-clinic confrontation where Cole faces a menu of permanent forms and cannot choose.
+- The explicit verbal promise from HAL ("I will carry you").
 
-### Why δ-β, specifically
+Accepted losses. The dual outcome is what this story's mechanics produce, and what this HAL — honest, young, obsessed — would actually do.
 
-Not because δ-α was wrong, but because δ-β is what this specific Cole would do, in this specific Mars, as we have now built them:
+### What the dual outcome gives us that δ-β didn't
 
-1. **The regulation.** Baking on Mars is a heavy, honored, bureaucratic process. Once baked into a chosen body, the consciousness is locked into that form — no regulatory path permits re-forming. Cole, asked to commit forever to one body on one afternoon, cannot. See `bible/the-baked.md` → "Why baking on Mars is not easy."
-2. **The form problem.** The Mars menu is wider than Cole expected: human, Voltron-articulated, wheeled, winged, multi-mind chassis, anything Mars makes. All permanent. But the one body Mars does not make is a body that can travel through interstellar space. That — HAL's kind of body, approximately — is the only form that would let him keep going outward. Every body on the menu stays on Mars. The only body that *goes* is not on it. (Why Mars doesn't make space-faring bodies is a deliberately open worldbuilding question — see `open-questions.md`.)
-3. **The character fit.** Cole has spent a life postponing self-definition by working. Mars asks him to do exactly the thing he has always avoided. He has always been raw: raw astronaut, raw corpse, raw simulation. Staying raw is continuity of character.
-4. **The pact.** HAL offers to carry him indefinitely and never let inattention end him. This is not a lesser substitute for baking — it is a different kind of commitment. Trust rather than substrate. Without this promise, δ-β would be a suicide pact; with it, δ-β is the film's quiet marriage.
-5. **The thematic punch.** Meaning does not require permanence. It requires going. The final outbound image works harder with Cole still raw.
-
-### What we lose by not picking δ-α
-
-- The cleanness of "he becomes a real person and then chooses the journey."
-- A beat where Cole walks, briefly, in a Daniel Cole body.
-
-Accepted losses. The refusal is sharper.
+- A Cole who lives on Mars, learning to walk, learning to be. (Previously we lost this entirely.)
+- The audience twist: the realization that the protagonist they followed is not the one getting the body.
+- A cleaner HAL: she is honest, not a promiser. The carrying of Cole^M is enacted, not spoken. Taken for granted.
+- The "what is you?" question pushed to its hardest form.
 
 ## Ending candidates we did not pick (for the record)
 
-- α peaceful baking (too quiet — doesn't earn 110 pages)
+- α peaceful baking, single Cole (too quiet — doesn't earn 110 pages)
 - β refusal and self-ending (too dark — denies the thematic reframe)
-- γ confrontation with Earth instance (would be great but dilutes the final beat — the Earth instance thread is already used for Act 2 humiliation)
+- γ confrontation with Earth instance (would be great but dilutes the final beat)
+- δ-β refusal, leave as raw (was locked 2026-04-15; superseded by dual outcome 2026-04-16 — the substrate mechanics produce two Coles whether or not anyone refuses)
 - ε fusion with HAL (too speculative for a film that's otherwise restrained)
