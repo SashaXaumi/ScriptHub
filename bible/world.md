@@ -92,6 +92,8 @@ Our Daniel — Cole^M — is the first full-continuity instance. The earlier Dan
 
 **The sovereign territory of the baked.** Run by and for persistent machine consciousnesses. Humans visit; humans do not live here. The civilizational descendant of the Mars Era that Columbia III founded. See `bible/the-baked.md` and `locations/mars.md`.
 
+**Why Mars specifically:** baked bodies run on quantum computers with superconducting circuits. Superconductors require extreme cold. Mars's surface temperature (~−60°C average) is not a compromise — it is a physical requirement. Even if a baked entity reached Earth, the body would malfunction in Earth's habitable latitudes. The cooling systems necessary to keep a quantum substrate coherent on Earth are massive and environmentally hostile. **The physics enforces the law.** See `bible/the-baked.md` → "The body runs on quantum computing."
+
 ## The outer system in 4049 CE
 
 **Mars is not the only inhabited body.** Several moons of Jupiter and Saturn host their own baked polities — separate civilizations, separate customs, all baked, all native to substrate rather than to biology. The film does not visit them; Cole's route is Earth → Mars only. But they exist diegetically: the baked are a system-wide species; biology is an Earth-only species; the multi-polity outer system is what makes the human/baked equilibrium structural rather than a bilateral Earth-Mars deal. (A system-wide non-proliferation framework, possibly restricting compact fusion reactor manufacture to Earth, exists as worldbuilding color — see `bible/the-baked.md` → "What goes where.")

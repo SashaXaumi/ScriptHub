@@ -101,6 +101,8 @@ The one instance HAL bakes into a body. At Mars's Mind Receiver Facility, a tech
 
 Cole^Mars is not a lesser Cole. He is Cole. The stored self is the same. The body is, by HAL's careful work, nearly exactly the one he died in. What he does not have is the Act-2 experience — a fact of substrate, not a judgment about him. A Cole^Mars who *did* remember Act 2 is physically unobtainable.
 
+**His horizon.** Mars does manufacture interstellar-capable bodies — they are not forbidden, they are credentialed. To qualify, a baked citizen must demonstrate that their proposed interstellar mission is a valuable contribution, which requires catching up on ~2,000 years of scientific development. Cole^Mars, arriving at UMDC as a student, has that path ahead of him — years of study, then possibly an interstellar body and a mission of his own. The film does not stage this. It is the implicit future: if Cole^Mars does the work, he could eventually follow HAL outward. Both Coles may end up among the stars, by different routes.
+
 ### Cole^M already understands (the twist is for the audience, not for him)
 
 Cole^M does not need a late-film beat where he realizes the baking won't put him into the Mars body. He has already figured it out by the end of Act 2, from two pieces of evidence the film has shown him:

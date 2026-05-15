@@ -134,7 +134,7 @@ After Mars, Cole^M goes with her. He was always going to go with her. The arrang
 
 After the Cole project is complete — heritage restored, Cole^Mars baked and enrolled at UMDC, UMDC presentation delivered — HAL presents her next research proposal: a candidate planet in another solar system, high probability of life. Travel time to reach it: hundreds of years.
 
-UMDC grants her the interstellar research credential. She re-boards her drone form. Cole^M is aboard. They leave Mars.
+UMDC grants her the interstellar research credential — the same qualification process that governs access to interstellar-capable bodies for any baked citizen. HAL already has her drone form, which is interstellar-capable by design (Earth-built, compact fusion reactor). What the credential gives her is the institutional authorization to go. She re-boards her drone form. Cole^M is aboard. They leave Mars.
 
 During the centuries of flight, HAL appears in Cole^M's simulated space as the 19-year-old girl — her Mars body, the form he knows her in. They build a shared virtual world between them for the long going. What they build is not described in the bible — it is for the film to show, or not, in the final images.
 

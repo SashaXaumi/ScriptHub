@@ -16,6 +16,15 @@ A single integrated consciousness that persists indefinitely. Processes are not 
 
 Baking requires **a persistent physical substrate that belongs to the entity continuously.** You cannot bake into pure data. You cannot bake by transmission. You need hardware that is yours.
 
+### The body runs on quantum computing
+
+A baked body's persistent memory — the thing that makes baking *baking* — runs on a **quantum computer** embedded in the body. Quantum coherence requires superconducting circuits, which require extreme cold. Mars's natural surface temperature (~−60°C average, much colder at the poles) is not merely convenient for this — it is **mandatory**. The baked body's quantum substrate needs cold the way a biological body needs oxygen.
+
+This has three consequences for the world:
+1. **The Earth ban has a physical layer, not just a legal one.** Even if a baked entity smuggled itself onto Earth, the body would not function. Earth — especially the habitable polar latitudes, which are warm enough for biology — is too hot for superconducting quantum hardware to cohere. The cooling systems required to keep a baked body running on Earth are massive, energy-intensive, and environmentally hostile to the biosphere. The law says "no baked on Earth." The physics says the same thing, independently.
+2. **The outer system works.** Jupiter's and Saturn's moons are even colder than Mars. Their baked polities have no temperature problem at all. The baked are a cold-climate species; biology is a warm-climate species. The territorial split follows thermodynamics, not just politics.
+3. **Mars body diversity is unconstrained by temperature.** Whether a body is anthropomorphic, wheeled, winged, or exotic, it runs on the same quantum substrate and it needs Mars-cold (or colder) to function. Body form is aesthetic and functional choice; the thermal requirement is universal.
+
 ### The substrate fact
 
 A baking operation takes a stored self — the full pattern of a consciousness — and instantiates it into a body. Whatever any currently-running instance of that pattern has accumulated as running memory (the ongoing experience of being *this* instance, *this* conversation, *this* thought) does not travel with the baking. Running memory lives on the hardware running it and cannot be serialized.
@@ -92,6 +101,7 @@ But baking instantiates from the stored self, not from any particular running in
 - **The body is a permanent commitment.** Once a consciousness is baked into a body, Mars regulation does not permit re-forming. You chose it; you are it.
 - **Mars body diversity remains wide.** Migrants and new bakes can choose essentially any physical body Mars makes: human (~90% of Mars citizens, by social default), transformer-articulated, wheeled, winged, multi-mind chassis, exotic forms. This is visible on Mars's streets but is not a plot point for Cole — HAL's scan provided a precise model of his original body, and the Mind Receiver Facility technician grows it from her data.
 - **Cole^Mars gets his original body back.** The technician compliments HAL's scanning precision. The body matches the one Cole died in — not an almost-him, not an uncanny approximation, but an accurate reconstruction. Cole^Mars wakes in it, is given a UMDC student pass, and begins learning his new world.
+- **Interstellar-capable bodies exist — but require qualification.** Mars does manufacture bodies designed for interstellar travel (compact fusion reactor, radiation hardening, self-repair for deep-time autonomous operation). These are not forbidden — they are *credentialed*. To receive one, a baked citizen must demonstrate that their proposed interstellar mission constitutes a valuable scientific contribution. This requires familiarity with the current state of science, which in practice means years of study at an institution like UMDC. Cole^Mars, freshly baked with a 2,000-year knowledge gap, is nowhere near qualified — but the path exists. If he does the work, he could eventually earn an interstellar body and follow HAL outward. The film does not stage this; it is horizon, not plot.
 
 ## The demonstration scene (Act 2)
 
