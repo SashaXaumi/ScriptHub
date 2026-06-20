@@ -16,28 +16,35 @@ Workflow for a new render: download the result locally, then `rclone copy <file>
 
 ## Stills — Posters
 
-### poster-003-the-visor (v2, fal)
+### poster-003-the-visor (v3, fal) — CURRENT
+- **Provider:** fal
+- **Request ID:** `019ee3c6-4300-70b1-a8d2-721199e9b568`
+- **Key:** `stills/poster-003-the-visor-v3-fal.png`
+- **Model:** fal-ai/nano-banana-pro/edit (image-to-image)
+- **Edited from:** v1 (`stills/poster-003-the-visor-fal.png`)
+- **Aspect:** 2:3
+- **Resolution:** 2K (1696×2528)
+- **Date:** 2026-06-19
+- **Concept:** v1's exact look, **edited** (not regenerated) to fix its two issues — a proportionate suited body added below the helmet, and the visor planet turned into unmistakable **Mars** (rust-red, dark markings). His serene closed-eye face, the starfield reflection, and v1's photographic feel are preserved. Echoes the planned opening and closing images.
+- **Register:** Eerie / elegiac / mythic — Solaris, 2001, Beyond the Aquila Rift, Gravity.
+- **Why an edit:** v2 (fresh text-to-image gen) lost v1's quality — read as composited/photoshopped, head disproportionate to the suit, Mars not reading as a reflection. Editing v1 directly kept the look that worked and changed only the two things that were wrong.
+
+### poster-003-the-visor (v2, fal — REJECTED)
 - **Provider:** fal
 - **Request ID:** `019ee3b7-e7f0-76e0-9f09-9d2594f27a13`
 - **Key:** `stills/poster-003-the-visor-v2-fal.png`
 - **Model:** fal-ai/nano-banana-pro
-- **Aspect:** 2:3
-- **Resolution:** 2K (1696×2528)
-- **Date:** 2026-06-19
-- **Concept:** A lone astronaut (Cole) in the 2049 white EVA suit, drifting, framed chest-up. His serene closed-eye face inside the helmet; the visor reflects a starfield and the red-ochre limb of **Mars** low in the glass. Echoes the planned opening and closing images.
-- **Register:** Eerie / elegiac / mythic — Solaris, 2001, Beyond the Aquila Rift, Gravity.
-- **Supersedes:** v1 — v1 was a disembodied floating helmet and the reflected planet read as Earth (blue). v2 gives him a body and makes the planet unmistakably Mars.
+- **Aspect:** 2:3 · **Resolution:** 2K · **Date:** 2026-06-19
+- **Concept:** Fresh text-to-image attempt at "body + Mars." Had the right elements but lost v1's quality: composited/photoshopped feel, head too small for the suit, Mars not reading as a reflection.
+- **Superseded by:** v3 (the v1 edit). Kept for record.
 
-### poster-003-the-visor (v1, fal — superseded)
+### poster-003-the-visor (v1, fal — base for v3)
 - **Provider:** fal
 - **Request ID:** `019ee399-017b-7172-97b9-624693901566`
 - **Key:** `stills/poster-003-the-visor-fal.png`
 - **Model:** fal-ai/nano-banana-pro
-- **Aspect:** 2:3
-- **Resolution:** 2K (1696×2528)
-- **Date:** 2026-06-19
-- **Concept:** A single empty 2049-era EVA helmet adrift in the starfield, a faint serene face held inside.
-- **Superseded by:** v2. Two fixes: no body (disembodied helmet) and the reflected planet read as Earth, not Mars. Kept for record.
+- **Aspect:** 2:3 · **Resolution:** 2K · **Date:** 2026-06-19
+- **Concept:** The original — best-looking visor render, but a disembodied floating helmet and the visor planet read as Earth. Its look was strong enough to keep and edit (→ v3) rather than discard.
 
 ### poster-004-heritage-site (v3, fal)
 - **Provider:** fal

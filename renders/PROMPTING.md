@@ -20,6 +20,10 @@ Work top-down, concrete to abstract:
 8. **Composition & negative space.** Say where things sit and how much emptiness: *"Vast empty negative space dominates the composition — mostly black."*
 9. **State the emotional intent.** One line on what the image is *for*: *"The scale contrast is the entire emotional point: a thing the size of his head, looking for him across two thousand years."*
 
+## Fixing a render: edit, don't regenerate
+
+When a render is *mostly right* and needs a targeted fix (add/remove an element, change a colour, adjust one object), **edit the existing image** instead of writing a new prompt — a fresh text-to-image roll will lose the look that was working. Use the image-to-image endpoint `fal-ai/nano-banana-pro/edit`: pass the current render's bucket URL in `image_urls` and a prompt that (a) explicitly says to keep the face/composition/style EXACTLY, and (b) names only the specific changes. (Example: poster-003 v2 was a fresh gen and came out composited and mis-proportioned; v3 edited v1 directly and kept its quality.) Only go back to text-to-image when the concept itself is wrong.
+
 ## Watch-outs
 
 - **Stray descriptors leak.** Loose wording produces off-canon motifs — the fal test invented a red HAL-9000 visor glow because the prompt wasn't tight. Say only what you mean.
