@@ -28,7 +28,19 @@ Workflow for a new render: download the result locally, then `rclone copy <file>
 - **Register:** Eerie / elegiac / mythic — Solaris, Sunshine, Beyond the Aquila Rift.
 - **Notes:** First render written to the PROMPTING.md house style. Text control held (no junk typography). Face came out slightly more present than the "barely-there ghost" brief — could push fainter next pass.
 
-### poster-004-heritage-site (v2, fal)
+### poster-004-heritage-site (v3, fal)
+- **Provider:** fal
+- **Request ID:** `019ee3b1-76bb-7e33-951f-2c4b020541f0`
+- **Key:** `stills/poster-004-heritage-site-v3-fal.png`
+- **Model:** fal-ai/nano-banana-pro
+- **Aspect:** 2:3
+- **Resolution:** 2K (1696×2528)
+- **Date:** 2026-06-19
+- **Concept:** Heritage site with the **canon-correct lander**: a NASA DRA-style **Mars descent stage** — broad blunt aeroshell body, four splayed legs, scorched/weathered hull, faded NASA + US markings, empty ascent-vehicle ring on top, retropropulsion engines beneath. HAL's crisp engraved JFK wall beside it; embedded in the grown Mars city (curvilinear architecture, distant spires, pink-ochre sky); lone figure dwarfed at a landing leg.
+- **Register:** Reverent / monumental but grounded — 2001, Interstellar, For All Mankind, Blade Runner 2049.
+- **Supersedes:** v2 — v2's lander read as an Apollo Moon LM (spindly, gold-foil), wrong for a Mars-atmosphere entry vehicle. Drove the lander lock in `locations/the-spaceship.md` (NASA DRA descent/ascent vehicle).
+
+### poster-004-heritage-site (v2, fal — OFF-CANON lander)
 - **Provider:** fal
 - **Request ID:** `019ee3a6-adb4-77d0-86ea-8799fd4d8bd9`
 - **Key:** `stills/poster-004-heritage-site-v2-fal.png`
@@ -36,9 +48,8 @@ Workflow for a new render: download the result locally, then `rclone copy <file>
 - **Aspect:** 2:3
 - **Resolution:** 2K (1696×2528)
 - **Date:** 2026-06-19
-- **Concept:** Canon-matched heritage site. Hero object is the **real weathered 2049 Columbia III lander** (gold-foil descent stage on legs, dust-scoured), with HAL's **crisp new engraving** of the JFK line on a clean low wall beside it, all **embedded in the grown Mars city** by District Columbus / UMDC — flowing organic architecture, distant spires, pink-ochre sky. A lone figure dwarfed at the lander's feet.
-- **Register:** Reverent / monumental but grounded — 2001, Interstellar, For All Mankind, Blade Runner 2049.
-- **Supersedes:** v1 (`stills/poster-004-heritage-site-fal.png`) — v1 was a generic ancient stone monolith in empty wilderness, which contradicted locked canon (real preserved lander, not a monument; embedded in the city, not dunes; the weathering belongs on the relic). Drove the bible lock in `locations/mars.md` (2026-06-19).
+- **Concept:** Correct site/placement/engraving (grown city, crisp JFK wall), but the hero lander rendered as a gold-foil Apollo-style Moon lander.
+- **Superseded by:** v3. **Off-canon** only on the lander (a Moon LM, not a Mars descent stage). Kept for record; the placement/city/engraving were all right and carried into v3.
 
 ### poster-004-heritage-site (v1, fal — OFF-CANON)
 - **Provider:** fal

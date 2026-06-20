@@ -34,3 +34,14 @@
 
 - Lived-in. Five years of design, a year of build, half a year of crew familiarization. The ship has scuffs. The crew has a favorite coffee pouch.
 - Quiet. Apollo-era ships were loud; this one isn't. Whoever designed it cared about sleep.
+
+## The Mars lander (surface element)
+
+Columbia III (the long-axis transit ship above) stays in **Mars orbit**. The crew reaches the surface in a separate **descent/ascent vehicle**, modeled on **NASA's Design Reference Architecture (DRA 5.0)** — the official reference for a crewed Mars landing. This is *not* a Moon lander; it is built to survive an atmosphere. (Locked 2026-06-19.)
+
+- **Entry:** behind a large blunt **aeroshell / heat shield** (Mars has air; the Moon doesn't — this is the single biggest visual difference from an Apollo LM). Parachutes plus **supersonic retropropulsion** for final descent.
+- **Scale:** huge — multi-story, tens of tonnes. A person stands no taller than one landing leg.
+- **Architecture matches our own canon:** Columbia I (2046) and II (2047) pre-positioned the surface habitat and return fuel, exactly as DRA pre-deploys cargo and runs in-situ propellant production. The crew lands near that pre-placed infrastructure.
+- **Two stages, Apollo-pattern.** When the surface mission ended, the **ascent stage lifted the crew back to Mars orbit**; the **descent stage stayed on the surface**. That squat, broad, multi-legged descent stage — engine cluster beneath, the empty cradle on top where the ascent vehicle once sat, faded NASA / U.S. markings — is what remains 2,000 years later. **It is the hero relic at the Columbia heritage site** (see `locations/mars.md`). The weathering lives on this object.
+
+**Carry-through:** the same DRA-style descent/ascent vehicle should appear in the Act-1 mission visuals (the landing, the outpost) so the relic in Act 3 reads as the same craft. Starship-style single-stage was considered and rejected — even current Moon plans keep a dedicated landing module, and a single-stage vehicle would leave no relic behind.
