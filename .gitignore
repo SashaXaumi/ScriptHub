@@ -1,0 +1,5 @@
+# Renders are stored in the Cloudflare R2 bucket `script-hub`, not in git.
+# renders/manifest.md is the committed index; the actual image/video files
+# live in the bucket (and locally here as an untracked cache).
+renders/stills/
+renders/motion/
