@@ -58,8 +58,10 @@ The scan also captured enough anatomical data for HAL to build a **precise model
 
 ## Form — drone body (space)
 
-- Small. Palm-sized or smaller.
-- **Fusion-scoop drive.** A magnetic scoop collects interstellar gas as reaction mass; an onboard compact fusion reactor provides power; an integrated **synchrotron** accelerates the scooped particles to relativistic exhaust velocity before ejection. Very high specific impulse, modest thrust, indefinite endurance, fuel-and-mass found in flight.
+- **Shape: a ring.** HAL's physical drone body is a single thin matte-black torus — a complete circular synchrotron with all systems (reactor, scoop, compute, sensors) integrated into the loop itself. No hull extending fore or aft. No protruding antennas or instruments. The ring *is* the drone.
+- **Diameter: roughly that of a human head** (~18–20 cm). She is small. The scale contrast — a thing the size of his head, looking for him across a quarter light-year and two thousand years — is a deliberate emotional beat, not incidental design.
+- **Fusion-scoop drive.** A magnetic scoop (the ring itself) collects interstellar gas as reaction mass; an onboard compact fusion reactor provides power; the same ring, doubling as a **synchrotron**, accelerates the scooped particles to relativistic exhaust velocity before ejection. Very high specific impulse, modest thrust, indefinite endurance, fuel-and-mass found in flight.
+- **Visual signature when active:** a faint warm-orange glow tracing the inner circumference of the ring (the synchrotron loop interior); a faint synchrotron-exhaust shimmer trailing aft along the ring's normal axis. When coasting, she is nearly invisible against the void — matte-black ring, no glow.
 - **Cruise ceiling: ~0.05–0.09c.** She is physically capable of much higher c-fractions — the engine has the Δv budget to reach near-c and decelerate again — but at higher cruise velocities the per-particle energy of impacting interstellar gas climbs catastrophically (cosmic-ray-class strikes by 0.3c, tens of watts of dissipation by 0.5c, lethal by 0.9c). The practical limit is set by gas damage, not by engine power.
 - **Cannot use engines on Mars.** Her drive is hostile to nearby electronics. On arrival at Mars she shuts down engines and docks to a passive **Mars Express Landing System** that lands her on the surface without thrust.
 - **Baked consciousness** — she is one continuous self, not a spun-up instance. Because of this, **she cannot enter Earth.** Earth does not permit baked entities within its jurisdictional frame. Mars is fine.
