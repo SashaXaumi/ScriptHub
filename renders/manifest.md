@@ -6,7 +6,7 @@ Authoritative index. Newest first. One entry per render.
 
 Workflow for a new render: download the result locally, then `rclone copy <file> r2:script-hub/<key>` (e.g. `rclone copy poster-003.png r2:script-hub/stills/`), then add an entry here with its `Key:`. Local files under `renders/stills/` and `renders/motion/` are gitignored — they're just a working cache. Fetch any render back with `rclone copy r2:script-hub/<key> <dest>`.
 
-**Public preview URL:** the bucket is served at `https://script.nnole.com/<key>` — e.g. `https://script.nnole.com/stills/poster-002-hal-finds-the-body-v2.png`. Use these for shareable links.
+**Public preview URL:** the bucket is served at `https://script.nnole.com/<key>` — e.g. `https://script.nnole.com/stills/poster-002-hal-finds-the-body-v2.png`. Use these for shareable links. **Upload to the bucket *before* fetching the public URL** — Cloudflare caches 404s for ~4h, so probing a key before its object exists poisons the cache (workaround until it expires: append `?v=1` to bust it).
 
 **Prompting:** see [`PROMPTING.md`](PROMPTING.md) before writing an image prompt.
 
@@ -15,6 +15,30 @@ Workflow for a new render: download the result locally, then `rclone copy <file>
 ---
 
 ## Stills — Posters
+
+### poster-003-the-visor (fal)
+- **Provider:** fal
+- **Request ID:** `019ee399-017b-7172-97b9-624693901566`
+- **Key:** `stills/poster-003-the-visor-fal.png`
+- **Model:** fal-ai/nano-banana-pro
+- **Aspect:** 2:3
+- **Resolution:** 2K (1696×2528)
+- **Date:** 2026-06-19
+- **Concept:** A single empty 2049-era EVA helmet adrift in the starfield. The visor mirrors a sharp starfield; behind it, dark and empty except a faint serene closed-eye face held inside — the man who drifted two thousand years. Echoes the planned opening and closing images.
+- **Register:** Eerie / elegiac / mythic — Solaris, Sunshine, Beyond the Aquila Rift.
+- **Notes:** First render written to the PROMPTING.md house style. Text control held (no junk typography). Face came out slightly more present than the "barely-there ghost" brief — could push fainter next pass.
+
+### poster-004-heritage-site (fal)
+- **Provider:** fal
+- **Request ID:** `019ee399-79e7-77b0-8ec1-816148f5e2b3`
+- **Key:** `stills/poster-004-heritage-site-fal.png`
+- **Model:** fal-ai/nano-banana-pro
+- **Aspect:** 2:3
+- **Resolution:** 2K (1696×2528)
+- **Date:** 2026-06-19
+- **Concept:** The restored Columbia III heritage site on Mars, year 4049. A weathered stone monolith etched with JFK's 1962 line — "NOT BECAUSE THEY ARE EASY, BUT BECAUSE THEY ARE HARD" — a single figure dwarfed at its base. The Act-3 thesis-landing image. Quiet, mythic.
+- **Register:** Monumental / reverent — 2001 monolith, Dune, Blade Runner 2049.
+- **Notes:** Carved quote rendered correctly and complete (nano-banana-pro handles in-image text well).
 
 ### poster-002-hal-finds-the-body (fal)
 - **Provider:** fal
