@@ -6,6 +6,10 @@ Authoritative index. Newest first. One entry per render.
 
 Workflow for a new render: download the result locally, then `rclone copy <file> r2:script-hub/<key>` (e.g. `rclone copy poster-003.png r2:script-hub/stills/`), then add an entry here with its `Key:`. Local files under `renders/stills/` and `renders/motion/` are gitignored — they're just a working cache. Fetch any render back with `rclone copy r2:script-hub/<key> <dest>`.
 
+**Public preview URL:** the bucket is served at `https://script.nnole.com/<key>` — e.g. `https://script.nnole.com/stills/poster-002-hal-finds-the-body-v2.png`. Use these for shareable links.
+
+**Prompting:** see [`PROMPTING.md`](PROMPTING.md) before writing an image prompt.
+
 **Each entry must name its source.** Add a `Provider:` field (`Higgsfield` or `fal`). For Higgsfield, `Job ID:` is the Higgsfield job UUID. For fal, record `Request ID:` (fal queue request id). Entries without a `Provider:` field predate this convention and are Higgsfield.
 
 ---
