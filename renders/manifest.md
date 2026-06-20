@@ -28,7 +28,19 @@ Workflow for a new render: download the result locally, then `rclone copy <file>
 - **Register:** Eerie / elegiac / mythic — Solaris, Sunshine, Beyond the Aquila Rift.
 - **Notes:** First render written to the PROMPTING.md house style. Text control held (no junk typography). Face came out slightly more present than the "barely-there ghost" brief — could push fainter next pass.
 
-### poster-004-heritage-site (fal)
+### poster-004-heritage-site (v2, fal)
+- **Provider:** fal
+- **Request ID:** `019ee3a6-adb4-77d0-86ea-8799fd4d8bd9`
+- **Key:** `stills/poster-004-heritage-site-v2-fal.png`
+- **Model:** fal-ai/nano-banana-pro
+- **Aspect:** 2:3
+- **Resolution:** 2K (1696×2528)
+- **Date:** 2026-06-19
+- **Concept:** Canon-matched heritage site. Hero object is the **real weathered 2049 Columbia III lander** (gold-foil descent stage on legs, dust-scoured), with HAL's **crisp new engraving** of the JFK line on a clean low wall beside it, all **embedded in the grown Mars city** by District Columbus / UMDC — flowing organic architecture, distant spires, pink-ochre sky. A lone figure dwarfed at the lander's feet.
+- **Register:** Reverent / monumental but grounded — 2001, Interstellar, For All Mankind, Blade Runner 2049.
+- **Supersedes:** v1 (`stills/poster-004-heritage-site-fal.png`) — v1 was a generic ancient stone monolith in empty wilderness, which contradicted locked canon (real preserved lander, not a monument; embedded in the city, not dunes; the weathering belongs on the relic). Drove the bible lock in `locations/mars.md` (2026-06-19).
+
+### poster-004-heritage-site (v1, fal — OFF-CANON)
 - **Provider:** fal
 - **Request ID:** `019ee399-79e7-77b0-8ec1-816148f5e2b3`
 - **Key:** `stills/poster-004-heritage-site-fal.png`
@@ -36,9 +48,9 @@ Workflow for a new render: download the result locally, then `rclone copy <file>
 - **Aspect:** 2:3
 - **Resolution:** 2K (1696×2528)
 - **Date:** 2026-06-19
-- **Concept:** The restored Columbia III heritage site on Mars, year 4049. A weathered stone monolith etched with JFK's 1962 line — "NOT BECAUSE THEY ARE EASY, BUT BECAUSE THEY ARE HARD" — a single figure dwarfed at its base. The Act-3 thesis-landing image. Quiet, mythic.
-- **Register:** Monumental / reverent — 2001 monolith, Dune, Blade Runner 2049.
-- **Notes:** Carved quote rendered correctly and complete (nano-banana-pro handles in-image text well).
+- **Concept:** A weathered stone monolith etched with the JFK line, single figure at its base, empty ochre desert.
+- **Superseded by:** v2 above. Kept for record. **Off-canon:** a monument (canon is the real lander), eroded stone (the words are a recent engraving + an audio recording), and wilderness (the site sits in the grown city). The mismatch prompted the worldbuilding pass that locked the site's placement and hero object.
+- **Notes:** Still useful as proof nano-banana-pro renders in-image text correctly.
 
 ### poster-002-hal-finds-the-body (fal)
 - **Provider:** fal

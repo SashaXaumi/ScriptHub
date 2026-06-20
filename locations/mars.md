@@ -23,10 +23,14 @@ The original Columbia III landing site — the 2049 outpost where Cole's crewmat
 
 HAL's Cole project included **restoring the heritage site**: cleaning, reconstructing, curating, putting the JFK 1962 recording on exhibit. She did this while simultaneously approaching Cole's body in the Oort cloud, via transmissions and negotiations with Mars civic structures. The site she restored is the real thing, revived — not a replica, not a reconstruction from scratch.
 
+**Placement.** The site is **embedded in the grown baked city, adjacent to District Columbus and UMDC** — a curated heritage precinct inside a living civilization, not an enclave in the wilderness. The organic, curvilinear Mars architecture rings it; citizens pass through; the university is nearby. The visual point is continuity: this spot is the seed the whole city grew from. (Not isolated dunes — Mars is built-out. Locked 2026-06-19.)
+
+**The hero object: the real 2049 lander.** The centerpiece is the **actual Columbia III descent stage / outpost** — genuine 2049 human hardware, dust-scoured and weathered by two thousand years, standing on the original ground. *The age and weathering live here, on the real relic — not on any monument.* Everything HAL added during restoration is by contrast **recent and crisp**: clean walkways, the exhibit, interpretive elements. Two eras read in one frame — ancient hardware, new curation. (Locked 2026-06-19.)
+
 **What Cole sees:**
 - The actual ground his crewmates touched, 2,000 years ago. The first place on Mars a human walked, and he was not there.
-- A monument, plaque, or museum. Something with his name on it — it may or may not match him (Tutankhamun problem: 2,000 years of cultural drift means the Daniel Cole on the plaque may not quite be the Daniel Cole standing in front of it).
-- **JFK's 1962 moon speech preserved as exhibit.** Kennedy's recording is ~2,087 years old here — older to Mars citizens than the Dead Sea Scrolls are to us. Cole hears it for the first time in the film, standing on the foundation of the civilization the speech gestured toward. This is where the film's thesis lands.
+- The weathered Columbia III lander itself, and HAL's crisp new exhibit around it. A plaque or display with his name — it may or may not match him (Tutankhamun problem: 2,000 years of cultural drift means the Daniel Cole on the plaque may not quite be the Daniel Cole standing in front of it).
+- **JFK's 1962 moon speech, preserved as a recording, is the exhibit's centerpiece.** Kennedy's audio is ~2,087 years old here — older to Mars citizens than the Dead Sea Scrolls are to us. Cole **hears** it for the first time in the film, standing on the foundation of the civilization the speech gestured toward. As part of HAL's restoration, the key line — *"…not because they are easy, but because they are hard"* — is also **restrainedly engraved** into the exhibit (new, clean lettering, not eroded). The thesis lands by ear and by eye. This is where the film's thesis lands. (Form locked 2026-06-19; closes open-question #2.)
 
 **HAL's role is credited publicly.** Cole learns about the restoration not as a private revelation but at the public welcome and at HAL's UMDC presentation. The emotional weight is not "she hid this from him" but "she did this with the only years she has been alive."
 
