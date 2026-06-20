@@ -16,7 +16,19 @@ Workflow for a new render: download the result locally, then `rclone copy <file>
 
 ## Stills — Posters
 
-### poster-003-the-visor (fal)
+### poster-003-the-visor (v2, fal)
+- **Provider:** fal
+- **Request ID:** `019ee3b7-e7f0-76e0-9f09-9d2594f27a13`
+- **Key:** `stills/poster-003-the-visor-v2-fal.png`
+- **Model:** fal-ai/nano-banana-pro
+- **Aspect:** 2:3
+- **Resolution:** 2K (1696×2528)
+- **Date:** 2026-06-19
+- **Concept:** A lone astronaut (Cole) in the 2049 white EVA suit, drifting, framed chest-up. His serene closed-eye face inside the helmet; the visor reflects a starfield and the red-ochre limb of **Mars** low in the glass. Echoes the planned opening and closing images.
+- **Register:** Eerie / elegiac / mythic — Solaris, 2001, Beyond the Aquila Rift, Gravity.
+- **Supersedes:** v1 — v1 was a disembodied floating helmet and the reflected planet read as Earth (blue). v2 gives him a body and makes the planet unmistakably Mars.
+
+### poster-003-the-visor (v1, fal — superseded)
 - **Provider:** fal
 - **Request ID:** `019ee399-017b-7172-97b9-624693901566`
 - **Key:** `stills/poster-003-the-visor-fal.png`
@@ -24,9 +36,8 @@ Workflow for a new render: download the result locally, then `rclone copy <file>
 - **Aspect:** 2:3
 - **Resolution:** 2K (1696×2528)
 - **Date:** 2026-06-19
-- **Concept:** A single empty 2049-era EVA helmet adrift in the starfield. The visor mirrors a sharp starfield; behind it, dark and empty except a faint serene closed-eye face held inside — the man who drifted two thousand years. Echoes the planned opening and closing images.
-- **Register:** Eerie / elegiac / mythic — Solaris, Sunshine, Beyond the Aquila Rift.
-- **Notes:** First render written to the PROMPTING.md house style. Text control held (no junk typography). Face came out slightly more present than the "barely-there ghost" brief — could push fainter next pass.
+- **Concept:** A single empty 2049-era EVA helmet adrift in the starfield, a faint serene face held inside.
+- **Superseded by:** v2. Two fixes: no body (disembodied helmet) and the reflected planet read as Earth, not Mars. Kept for record.
 
 ### poster-004-heritage-site (v3, fal)
 - **Provider:** fal
