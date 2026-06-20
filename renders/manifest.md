@@ -1,6 +1,8 @@
 # Renders manifest
 
-Authoritative index. Newest first. One entry per render. Job IDs are Higgsfield.
+Authoritative index. Newest first. One entry per render.
+
+**Each entry must name its source.** Add a `Provider:` field (`Higgsfield` or `fal`). For Higgsfield, `Job ID:` is the Higgsfield job UUID. For fal, record `Request ID:` (fal queue request id) and/or `Output URL:` (the hosted result). Entries without a `Provider:` field predate this convention and are Higgsfield.
 
 ---
 
