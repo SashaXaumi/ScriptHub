@@ -142,7 +142,16 @@ Workflow for a new render: download the result locally, then `rclone copy <file>
 
 ## Motion — Trailer
 
-### trailer-001-draft — CURRENT
+### trailer-002-we-choose — CURRENT (XPRIZE submission cut)
+- **Provider:** fal (all assets)
+- **Key:** `motion/trailer-002-we-choose.mp4` (master, 1080p24 H.264+AAC, 1:59.5) · 720p preview at `motion/trailer-002-we-choose-720p.mp4`
+- **Date:** 2026-07-02
+- **Structure / VO script / rationale:** [`trailer-002.md`](trailer-002.md) — optimistic reframe for the Future Vision XPRIZE, HAL-narrated, "warm circle in the dark" visual grammar, title **WE CHOOSE**
+- **Assets (all in bucket):** keyframes `stills/tr2-s01..s11*.png` (nano-banana-pro, 16:9 2K; S5 face-matched to Cole via /edit, S6/S7 ring slimmed via /edit), clips `motion/tr2-s01..s11.mp4` (kling-video/v3/pro i2v, 24fps, no native audio), VO `audio/tr2-vo01..10.mp3` (minimax speech-02-hd, Calm_Woman), score `audio/tr2-music.mp3` (elevenlabs/music, 150s instrumental; first attempt content-flagged for film-title refs — resubmitted with fal's suggested rewrite)
+- **Known deviations:** HAL's ring reads slightly thicker than canon-thin in S6/S7/S11 (accepted for motion legibility); S5 scan robots read as tiny winged fireflies (charming, kept); S9 lander shows NASA insignia (flag for rights check before broadcast use)
+- **Submission still needed:** replace end-slate placeholder with official sponsor end card, upload unlisted to YouTube with #FutureVisionXPRIZE, submit via competition Slack with `submission/cover-sheet.md` + `submission/treatment.md` (deadline 2026-08-15)
+
+### trailer-001-draft — superseded by trailer-002
 - **Provider:** fal (all assets)
 - **Key:** `motion/trailer-001-draft.mp4` (final cut, 1080p H.264, 48.2s, music mixed)
 - **Date:** 2026-07-02
