@@ -6,6 +6,8 @@ Authoritative index. Newest first. One entry per render.
 
 Workflow for a new render: download the result locally, then `rclone copy <file> r2:script-hub/<key>` (e.g. `rclone copy poster-003.png r2:script-hub/stills/`), then add an entry here with its `Key:`. Local files under `renders/stills/` and `renders/motion/` are gitignored — they're just a working cache. Fetch any render back with `rclone copy r2:script-hub/<key> <dest>`.
 
+**rclone quirks (2026-07-02):** the R2 token is bucket-scoped and can't HeadBucket, so the `r2` remote now has `no_check_bucket = true` persisted in its config (uploads got 403 AccessDenied without it). Uploads also 501 on the first attempt (unsupported checksum header) and succeed on rclone's automatic retry — the errors are noise, check the exit code.
+
 **Public preview URL:** the bucket is served at `https://script.nnole.com/<key>` — e.g. `https://script.nnole.com/stills/poster-002-hal-finds-the-body-v2.png`. Use these for shareable links. **Upload to the bucket *before* fetching the public URL** — Cloudflare caches 404s for ~4h, so probing a key before its object exists poisons the cache (workaround until it expires: append `?v=1` to bust it).
 
 **Prompting:** see [`PROMPTING.md`](PROMPTING.md) before writing an image prompt.
@@ -140,7 +142,30 @@ Workflow for a new render: download the result locally, then `rclone copy <file>
 
 ## Motion — Trailer
 
-*(none yet)*
+### trailer-001-draft — CURRENT
+- **Provider:** fal (all assets)
+- **Key:** `motion/trailer-001-draft.mp4` (final cut, 1080p H.264, 48.2s, music mixed)
+- **Date:** 2026-07-02
+- **Shot list / structure:** [`trailer-001.md`](trailer-001.md)
+- **Concept:** Draft teaser (~48s). 6 animated shots (visor / burn / ring / grid / heritage / outbound) + minimalist white-on-black title cards + sparse elegiac score. Placeholder title card: **INSTANCE** (not locked).
+- **Pipeline:** keyframes `fal-ai/nano-banana-pro`(/edit) 16:9 2K → motion `fal-ai/kling-video/v2.5-turbo/pro/image-to-video` 5s/shot → music `fal-ai/stable-audio-25/text-to-audio` 50s → ffmpeg assembly on the Pi (PIL cards, fades, concat, AAC mix).
+- **Per-shot clips** (5s each, keys `motion/trailer-001-s*.mp4`, kling Request IDs):
+  - S1 visor — `019f2570-209a-7600-a561-8be1e8d13ce1` — animated the full poster-003 v3, then cropped the video to a 16:9 face close-up locally (see note)
+  - S2 burn — `019f256a-6f29-7b40-b507-8a3c0a10de96`
+  - S3 ring — `019f256a-7fbe-74d3-b84d-b1e5743cccfb`
+  - S4 grid — `019f256a-a086-7e51-bc6d-f9d84b83918c`
+  - S5 heritage — `019f256a-a7f6-7a91-99a3-70476a27a0a2`
+  - S6 outbound — `019f256a-b0b6-7300-87a9-7eb274e3783f`
+- **Keyframes** (keys `stills/trailer-001-k*.png`, nano-banana-pro Request IDs):
+  - K1 visor 16:9 — local crop of poster-003 v3 (no fal job; see note)
+  - K2 burn (new t2i) — `019f2567-bfe3-7a20-8490-d7b3e9f3cd07` — Columbia III braking burn near Mars, Cole drifting clear (beat 10)
+  - K3 ring (edit of poster-002-fal) — `019f2567-cf91-7ab3-87c4-b9e4eb36e7dd` — junk title + red visor glow removed, recomposed 16:9
+  - K4 grid (edit of poster-001) — `019f2567-dc59-7c81-9d41-81cd7a7a622e`
+  - K5 heritage (edit of poster-004 v3) — `019f2567-ebad-7e43-91bb-aa256d191ec0`
+  - K6 outbound (new t2i) — `019f2567-fc1e-7af0-bc8c-ec78701cd9b0` — final-image proposal (beat 29): two figures from behind, virtual space, unfamiliar stars
+- **Music:** `motion/trailer-001-music.wav` — `019f2568-0cfd-75e2-887f-6ac52f4a90a7` (stable-audio-25, 50s, sparse elegiac cue)
+- **Register:** the film's two registers in sequence — procedural (Act 1 shots) pivoting to eerie/elegiac (grid onward).
+- **Notes:** `fal-ai/nano-banana-pro/edit` refused to outpaint poster-003 v3 twice (422 "could not generate", requests `019f2567-a97e-…`, `019f256b-ad57-…` — likely the photoreal face). Workaround: animate the original 2:3 poster with kling, crop the video to 16:9 in ffmpeg. Canon guardrails: no VO, no JFK wording (reserved for Act 3), ring is matte-black (no red eye).
 
 ## Motion — Beats
 
