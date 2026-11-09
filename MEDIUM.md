@@ -21,7 +21,7 @@ The model should be able to talk about the world's ideas about the future, not r
 - Civilization lives not as physical matter but as information about itself.
 - The past becomes less certain the harder it is investigated.
 
-The existing bible, characters, locations and scenes stay as source material. The ideas need to be pulled out of them and written down on their own, without character names and in a form that holds up without the plot. That collection does not exist yet; it will be added to this repo later.
+The existing bible, characters, locations and scenes stay as source material. The ideas need to be pulled out of them and written down on their own, without character names and in a form that holds up without the plot. That collection is being started in `ideas/`: so far `civilization-and-transmission.md` (civilization as a conceptual surface, why we must always transmit our knowledge into space) and `alien-internet-dump.md` (how a mind that shares no language with us could understand such a transmission).
 
 ## Why the form fits the story
 

@@ -14,6 +14,7 @@ A story being co-written by a human writer and Claude inside this git repo. It b
 - `bible/theme.md` — what this story is *about*
 - `bible/earth-future.md` — the 4049 CE Earth concept
 - `bible/the-baked.md` — the baked/raw rule, the political geography, the word for the AI
+- `ideas/` — the world's ideas about the future, written down on their own, without plot or characters. What the model tells.
 - `characters/` — character bios (`.md`). One file per major character.
 - `locations/` — settings (`.md`). One file per significant location.
 - `beats/beat-sheet.md` — structural skeleton (acts, sequences, beats)
