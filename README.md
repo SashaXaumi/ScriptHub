@@ -1,6 +1,8 @@
-# [WORKING TITLE — TBD]
+# The Instance
 
-A feature-length screenplay being co-written by a human writer and Claude inside this git repo.
+A story being co-written by a human writer and Claude inside this git repo. It began as a feature-length screenplay.
+
+> **Read `MEDIUM.md` first.** As of 2026-11-08 this is no longer a movie: it is a story written to be told by a small language model whose weights will be printed on canvas. The screenplay material below remains as source.
 
 ## What lives where
 
