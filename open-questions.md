@@ -2,7 +2,18 @@
 
 *Don't draft a scene that depends on an unresolved question. Resolved items at the bottom.*
 
-## Load-bearing
+## The model (opened 2026-11-11)
+
+*The work is now a small language model that is the Earth instance of Cole. See `model/the-earth-instance.md`. These decide what gets trained.*
+
+A. **Does he wake cold, or briefed?** Cold: every conversation starts at three minutes to ignition and the visitor has to tell him everything. Briefed: a letter from HAL sits in the context and he already knows what he is. Claude's suggestion: train for both, since the letter is context and not weights, and decide per exhibition.
+B. **Where do the world's ideas live?** Cole cannot state anything later than 2049. Candidates: a 4049 registry page for the Cole file (the wall text), HAL's letter, the visitor.
+C. **The transmitted copy is a distillation.** Canon says 100 trillion weights; the printed model will be a few million. Proposed canon: HAL sent Earth a distilled copy. Confirm.
+D. **Spawn-tell in text.** Proposed: every instance's first reply opens with the same one-beat pause. Would settle #3 below for this medium.
+E. **His last memory.** Canon for Cole^Mars is "pushing clear at three minutes to ignition." The scanned brain would also hold the drift afterwards, until the suit ran out. Keep the clean cut, or let some instances remember the drift?
+F. **Size and canvas.** Parameter count, and whether this is a new canvas or a second state of *Confabulating Mind*.
+
+## Load-bearing (screenplay)
 
 1. **Final image specifics.** Current proposal: rhymes with opening — starfield reflected in Cole's visor, his face, his breath. In the new ending (Cole^M + HAL outbound to a new solar system) the visor image maps to Cole^M's simulated POV inside HAL. Confirm or replace.
 2. ✅ **RESOLVED (2026-06-19) — JFK speech staging at the heritage site (Act 3).** Cole **hears** the preserved ~2,087-year-old recording at the site (the canonical form), and HAL's restoration also **engraves the key line** — *"…not because they are easy, but because they are hard"* — in clean, new lettering as part of the exhibit. Heard and seen. See `locations/mars.md` → heritage site. (Locked below.)

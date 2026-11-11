@@ -17,4 +17,4 @@
 ## Not yet decided
 
 - Is there a co-lead? (e.g., an Earth-side character whose POV anchors the time jump)
-- Is the transmitted-instance on Earth its own character?
+- ~~Is the transmitted-instance on Earth its own character?~~ Yes (2026-11-11): Cole^E is the model that carries the work. See `model/the-earth-instance.md`.
