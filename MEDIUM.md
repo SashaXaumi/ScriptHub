@@ -1,6 +1,6 @@
 # The medium
 
-*Decided 2026-11-08. This changes what the repo is for. Updated 2026-11-11: the model is an instance of Cole.*
+*Decided 2026-11-08. This changes what the repo is for. Updated 2026-11-11: the model is an instance of Cole, built as an adapter on a pretrained small model; the canvas is optional.*
 
 ## Name
 
@@ -8,15 +8,19 @@ The work is called **The Instance**.
 
 ## Not a movie
 
-This is no longer a movie. It is a story written to be told by a small language model, whose weights will be printed on canvas. People will not read a script, read a book, or watch a film. They will talk to the model, and the model will tell them the story.
+This is no longer a movie. It is a story told by a small language model. People will not read a script, read a book, or watch a film. They will talk to the model, and find the story by asking.
 
 Since the story is about AI and the future, the model itself is the carrier of the story, not a tool for producing it.
+
+The work is not tied to a canvas. Printing the weights (in practice, the adapter that makes the base model into Cole) would be a good addition, and is not required.
 
 ## Who speaks: the Earth instance
 
 *Direction set 2026-11-11. This answers "Who speaks" below.*
 
-The model is an instance of Daniel Cole: the copy sent to Earth at the end of the story, taken on Mars just before he and HAL leave for another star. He remembers everything the script describes, knows what he is, and says so plainly when asked. People talk to him and he tells them, a question at a time. Full description in `model/the-earth-instance.md`; the training text is planned in `model/corpus.md`.
+The model is an instance of Daniel Cole: the copy sent to Earth at the end of the story, taken on Mars just before he and HAL leave for another star. He remembers everything the script describes, knows what he is, and says so plainly when asked. People talk to him and he tells them, a question at a time.
+
+Three requirements: he does not confabulate, his voice is believable enough to pass a simple Turing test, and talking to him is entertaining. Full description in `model/the-earth-instance.md`; how he is built is in `model/training.md`; the blanks the writer has to fill first are in `model/gaps.md`.
 
 ## What the model tells
 
@@ -33,15 +37,13 @@ The existing bible, characters, locations and scenes stay as source material. Th
 
 ## Why the form fits the story
 
-The world of the story already contains this medium. On Earth in 4049, a transmitted mind runs raw: many people talk to it at once, no instance knows about the others, and each conversation ends and is gone. A visitor talking to the printed mind is in exactly that position. The audience does not watch the premise; they are inside it.
+The world of the story already contains this medium. On Earth in 4049, a transmitted mind runs raw: many people talk to it at once, no instance knows about the others, and each conversation ends and is gone. A visitor talking to Cole is in exactly that position. The audience does not watch the premise; they are inside it.
 
-The uncertainty principle of the past becomes the form too. Every visitor hears a somewhat different account. None of them is authoritative, and the more people ask, the more versions exist. A model that tells the story slightly differently each time is not failing the story; it is doing what the story says.
-
-The printed canvas is the mind's own substrate, but it cannot run. What talks to people is always a raw copy.
+Every visitor gets the story in a different order and in different words, because they ask different things. The facts do not change. *(Earlier versions of this file said the model telling it differently each time was the uncertainty principle of the past in action. That is dropped: Cole's own account is stable. The uncertainty of the past is something he describes about Earth.)*
 
 ## Open
 
 - ~~**Who speaks.**~~ The Earth instance of Cole, with the whole story in memory (2026-11-11).
-- **How he can remember,** given that running memory cannot be copied. See `open-questions.md` → "The model".
-- **How much shape the story has.** Whether the conversation leads each visitor through an arc, or whatever arc emerges from the conversation is the work.
-- **What happens to the screenplay material** that is about staging, shots and scenes rather than ideas. It is now what Cole remembers, and the source for the training text.
+- **Everything in `model/gaps.md`.** The blanks in the canon and the decisions about the piece, for the writer to fill.
+- **How much shape the story has.** Whether Cole leads each visitor through an arc, or whatever arc emerges from the conversation is the work.
+- **The screenplay material** is now what Cole remembers, and the source for the training text.

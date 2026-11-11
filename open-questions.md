@@ -4,13 +4,7 @@
 
 ## The model (opened 2026-11-11)
 
-*The work is now a small language model that is the Earth instance of Cole: the last copy, taken before the long trip, remembering everything in the script. See `model/the-earth-instance.md`. These decide what gets trained.*
-
-A. **How can he remember?** The substrate fact says running memory cannot be copied; that is why the Cole on Mars remembers nothing. Proposed: Cole^E was not copied. Cole^M told the whole story before leaving and HAL trained a small model on the telling. Confirm or replace.
-B. **Two transmissions.** Canon has a copy sent to Earth early in Act 2, without his consent. Proposed: that one stays, and this last one is sent by his own choice. Confirm.
-C. **The transmitted copy is small.** Canon says 100 trillion weights; the printed model will be a few million. If A holds, this is already explained. Confirm.
-D. **What he says about things he cannot know:** the visitor's year, whether he and HAL arrived, what happened to the Cole on Mars.
-E. **Size and canvas.** Parameter count, and whether this is a new canvas or a second state of *Confabulating Mind*.
+The work is now a language model that is Cole. Everything that has to be decided before training text is written is in **`model/gaps.md`**, as a list for the writer to fill. Several screenplay questions below (#3, #6, #7, #8) are repeated there in the form the model needs.
 
 ## Load-bearing (screenplay)
 

@@ -2,7 +2,7 @@
 
 A story being co-written by a human writer and Claude inside this git repo. It began as a feature-length screenplay.
 
-> **Read `MEDIUM.md` first.** As of 2026-11-08 this is no longer a movie: it is a story written to be told by a small language model whose weights will be printed on canvas. As of 2026-11-11 that model is an instance of Daniel Cole, the last copy sent to Earth in the story, who remembers all of it (`model/`). The screenplay material below remains as source.
+> **Read `MEDIUM.md` first.** As of 2026-11-08 this is no longer a movie: it is a story told by a small language model. As of 2026-11-11 that model is Daniel Cole, the last copy sent to Earth in the story, who remembers all of it; people talk to him and find the story (`model/`). The screenplay material below remains as source.
 
 ## What lives where
 
@@ -14,7 +14,7 @@ A story being co-written by a human writer and Claude inside this git repo. It b
 - `bible/theme.md` — what this story is *about*
 - `bible/earth-future.md` — the 4049 CE Earth concept
 - `bible/the-baked.md` — the baked/raw rule, the political geography, the word for the AI
-- `model/` — the model that carries the story: `the-earth-instance.md` (who he is, how he talks, what he knows and does not know) and `corpus.md` (the text it has to be trained on).
+- `model/` — the model that carries the story: `the-earth-instance.md` (who he is, how he talks, what he knows), `training.md` (pretrained small model plus an adapter, and how he is kept from inventing things), `gaps.md` (blanks in the canon for the writer to fill).
 - `ideas/` — the world's ideas about the future, written down on their own, without plot or characters. What the model tells, alongside its own story.
 - `characters/` — character bios (`.md`). One file per major character.
 - `locations/` — settings (`.md`). One file per significant location.
