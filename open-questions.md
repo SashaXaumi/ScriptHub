@@ -4,14 +4,13 @@
 
 ## The model (opened 2026-11-11)
 
-*The work is now a small language model that is the Earth instance of Cole. See `model/the-earth-instance.md`. These decide what gets trained.*
+*The work is now a small language model that is the Earth instance of Cole: the last copy, taken before the long trip, remembering everything in the script. See `model/the-earth-instance.md`. These decide what gets trained.*
 
-A. **Does he wake cold, or briefed?** Cold: every conversation starts at three minutes to ignition and the visitor has to tell him everything. Briefed: a letter from HAL sits in the context and he already knows what he is. Claude's suggestion: train for both, since the letter is context and not weights, and decide per exhibition.
-B. **Where do the world's ideas live?** Cole cannot state anything later than 2049. Candidates: a 4049 registry page for the Cole file (the wall text), HAL's letter, the visitor.
-C. **The transmitted copy is a distillation.** Canon says 100 trillion weights; the printed model will be a few million. Proposed canon: HAL sent Earth a distilled copy. Confirm.
-D. **Spawn-tell in text.** Proposed: every instance's first reply opens with the same one-beat pause. Would settle #3 below for this medium.
-E. **His last memory.** Canon for Cole^Mars is "pushing clear at three minutes to ignition." The scanned brain would also hold the drift afterwards, until the suit ran out. Keep the clean cut, or let some instances remember the drift?
-F. **Size and canvas.** Parameter count, and whether this is a new canvas or a second state of *Confabulating Mind*.
+A. **How can he remember?** The substrate fact says running memory cannot be copied; that is why the Cole on Mars remembers nothing. Proposed: Cole^E was not copied. Cole^M told the whole story before leaving and HAL trained a small model on the telling. Confirm or replace.
+B. **Two transmissions.** Canon has a copy sent to Earth early in Act 2, without his consent. Proposed: that one stays, and this last one is sent by his own choice. Confirm.
+C. **The transmitted copy is small.** Canon says 100 trillion weights; the printed model will be a few million. If A holds, this is already explained. Confirm.
+D. **What he says about things he cannot know:** the visitor's year, whether he and HAL arrived, what happened to the Cole on Mars.
+E. **Size and canvas.** Parameter count, and whether this is a new canvas or a second state of *Confabulating Mind*.
 
 ## Load-bearing (screenplay)
 

@@ -14,17 +14,15 @@ Since the story is about AI and the future, the model itself is the carrier of t
 
 ## Who speaks: the Earth instance
 
-*Direction set 2026-11-11. This answers "Who speaks" below and changes the section after it.*
+*Direction set 2026-11-11. This answers "Who speaks" below.*
 
-The model is an instance of Daniel Cole: the copy that, in the story, was transmitted to Earth and runs raw on millions of devices. Its weights hold Cole as of 2049 and nothing later. Like a model trained only on old print, it lives in its own past, and whoever talks to it is from its future.
+The model is an instance of Daniel Cole: the copy sent to Earth at the end of the story, taken on Mars just before he and HAL leave for another star. He remembers everything the script describes, knows what he is, and says so plainly when asked. People talk to him and he tells them, a question at a time. Full description in `model/the-earth-instance.md`; the training text is planned in `model/corpus.md`.
 
-So the model does not tell the story. The visitor arrives knowing what Cole does not, and the story happens between them. Full description in `model/the-earth-instance.md`; the training text is planned in `model/corpus.md`.
+## What the model tells
 
-## The world's ideas
+His own story, and the world he woke into. The earlier rule here was that the model should talk about the world's ideas and not retell the screenplay or its characters. With Cole speaking, he does both: the script is his memory, and the ideas are what he saw and was told.
 
-*Was "What the model tells." As of 2026-11-11 Cole cannot tell these, because they are all later than 2049. They are what the visitor brings into the conversation and what surrounds the model (registry page, wall text, possibly a letter from HAL in the context). Where exactly they live is open.*
-
-The ideas of the world, as opposed to the screenplay or its characters:
+The ideas he should be able to talk about:
 
 - No immortal mind is allowed on Earth.
 - Once put into a body, synthetic and organic minds are indistinguishable, and where a mind came from is autobiography, not category.
@@ -43,8 +41,7 @@ The printed canvas is the mind's own substrate, but it cannot run. What talks to
 
 ## Open
 
-- ~~**Who speaks.**~~ The Earth instance of Cole (2026-11-11).
-- **What he is told before the visitor speaks.** Nothing (he wakes cold in every conversation), or a letter from HAL in the context. See `open-questions.md` → "The model".
-- **Where the world's ideas live** now that the model cannot state them.
+- ~~**Who speaks.**~~ The Earth instance of Cole, with the whole story in memory (2026-11-11).
+- **How he can remember,** given that running memory cannot be copied. See `open-questions.md` → "The model".
 - **How much shape the story has.** Whether the conversation leads each visitor through an arc, or whatever arc emerges from the conversation is the work.
-- **What happens to the screenplay material** that is about staging, shots and scenes rather than ideas. Act 1 is now the most useful part of it: it is what Cole remembers.
+- **What happens to the screenplay material** that is about staging, shots and scenes rather than ideas. It is now what Cole remembers, and the source for the training text.
