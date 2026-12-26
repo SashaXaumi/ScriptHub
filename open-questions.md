@@ -22,6 +22,16 @@
 10. **Visual variety in Act 2.** Do we ever leave the white room? Cole's POV is simulated — when he "looks out," what does he see? HAL's sensor feeds? Rendered approximations?
 11. **Cole^I "endless rooms" sequence.** Cole^M's arrival is framed as being suspended above a vast grid of small rooms where countless Cole^I instances are spawned, answer short questions, vanish. This is the Act 2 opening image. How long does it hold? Fully wordless? Writer's lean: wordless, long, then HAL's voice arrives.
 
+## The six rules and the singularity (raised 2026-12-26)
+
+*From `ideas/the-six-rules.md`. Nothing in the bible has been changed.*
+
+- **Why the baked are banned from Earth.** `bible/the-baked.md` says fear of the baked's competence and a negotiated settlement about 1,500 years ago. The new version is a war. Replace it, or keep both as competing accounts under the uncertainty principle of the past?
+- **"No collapse. No recovery."** `bible/world.md` describes 2,000 years of continuous development. Can a singularity and a war with forty million dead fit inside that?
+- **Where the restoration technology went.** In the new history it is a relic nobody understands. In canon, scanning and baking are understood, regulated and common on Mars.
+- **The Guest rule and the transmitted copy.** The copy sent to Earth runs raw, so it can talk to everyone and decide nothing. Is that this rule in practice?
+- **When the singularity happened.** Presumably after 2049, so that the Columbia III mission predates it.
+
 ## Tonal / craft
 
 12. **"2,000 years later" — overt time card or reveal?**
