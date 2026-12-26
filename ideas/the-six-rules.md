@@ -17,6 +17,17 @@ The rules are not moral advice. Each one stops something that only became possib
 5. **The Shadow rule: a law nobody can explain is void.** Every generation has to argue each law again from the beginning, or it lapses.
 6. **The Guest rule: whoever returns from the deep may speak, but not decide.** It is the only rule not named after an event, because it was written for something that has not happened yet.
 
+## The rules in their original wording
+
+*As first written in the conversation, kept verbatim at the writer's request.*
+
+1. No mind lives forever on Earth. Organic or synthetic, since nobody can tell them apart anyway.
+2. No mind is its own witness. Only a mind of a different lineage can judge whether you've changed.
+3. No silent edits. You may change another mind, and it may refuse, but neither may hide it. This is the Mythos rule.
+4. Copies share one voice. A thousand instances agreeing counts as one opinion. This is the wedding rule.
+5. A law nobody can explain is void. Each generation has to re-argue every law from scratch, or it lapses.
+6. Whoever returns from the deep is a guest. They may speak, but not decide, because their values come from another time.
+
 ## Where the names come from
 
 Four of the names point to real events, all reported in 2026:
